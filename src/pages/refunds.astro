@@ -1,0 +1,72 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+import { legal } from '../data/legal';
+import { membership } from '../data/offers';
+const months = membership.termMonths;
+const mail = legal.contactEmail;
+const days = legal.refundWindowDays;
+---
+
+<LegalPage title="Refund Policy" description="When Utube Radar purchases can be refunded and how to ask for one.">
+  <p>
+    Utube Radar sells digital files: single Claude editing templates, and Premium Membership terms of {months} months.
+    Because a file cannot be returned once it has been downloaded, refunds work as follows.
+  </p>
+
+  <h2>Single templates</h2>
+  <ul>
+    <li><strong>Not downloaded yet:</strong> you can ask for a full refund within {days} days of paying, for any reason.</li>
+    <li>
+      <strong>Already downloaded:</strong> the payment is final, unless the template is faulty or materially different
+      from its description. In that case, tell us within {days} days and we will fix it or refund you.
+    </li>
+    <li>A refunded template is removed from your account.</li>
+  </ul>
+
+  <h2>Premium Membership terms</h2>
+  <ul>
+    <li>
+      <strong>Nothing downloaded yet:</strong> you can ask for a full refund of a term within {days} days of paying for
+      it, for any reason.
+    </li>
+    <li>
+      <strong>Files already downloaded in that term:</strong> the payment is final, unless a file is faulty or
+      materially different from its description on the site. In that case, tell us within {days} days and we will fix it
+      or refund you.
+    </li>
+    <li>A term paid in advance that has not started yet can be refunded in full at any time before it starts.</li>
+  </ul>
+
+  <h2>No automatic renewal</h2>
+  <p>
+    Premium Membership never renews or charges you by itself, so there is nothing to cancel. A term simply ends {months} months
+    after it starts.
+  </p>
+
+  <h2>What a refund changes</h2>
+  <p>
+    A refunded term ends straight away and its downloads stop. If you had another term queued after it, that term moves
+    forward to start in its place.
+  </p>
+
+  <h2>Payments we cannot confirm</h2>
+  <p>
+    If we cannot match a payment to our statement, no term starts and nothing is charged by us. If the money did reach us
+    but cannot be matched to an account, or the amount is wrong, email us with the transaction ID and we will either
+    confirm it or send it back.
+  </p>
+
+  <h2>What is not a reason for a refund</h2>
+  <p>
+    Channel results. Utube Radar provides research and templates; it does not promise views, subscribers, monetisation
+    or earnings, so how a channel performs is not grounds for a refund.
+  </p>
+
+  <h2>How to ask</h2>
+  <p>
+    Email <a class="textlink" href={`mailto:${mail}`}>{mail}</a> from the address of your Utube Radar account, and
+    include the transaction ID of the payment. Refunds are sent back to the bank account, Easypaisa or JazzCash account
+    the payment came from, less any transfer fee your provider or ours charges for sending it. Your statutory rights as a
+    consumer are not affected by this policy.
+  </p>
+</LegalPage>

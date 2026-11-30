@@ -1,0 +1,211 @@
+---
+/**
+ * "You bring the topic, Claude builds the scenes" explainer.
+ * Generic on the library page; on a template page it names the template and
+ * shows its worked example (storyboard or preview clip) when one exists.
+ */
+import type { Template } from '../data/types';
+
+interface Props {
+  template?: Template;
+}
+const { template: t } = Astro.props;
+const demo = t?.status === 'demo';
+const tool = t?.worksWith.join(' or ') ?? 'Claude';
+const steps = [
+  [
+    t ? 'Get the template' : 'Choose a style',
+    t
+      ? t.access === 'free'
+        ? 'It is free: sign in and download it from your account.'
+        : 'Buy it once and download it from your account. It is also included in Premium Membership.'
+      : 'Each template is a complete video style with everything Claude needs to make it.',
+  ],
+  ['Bring your topic', `Load it into ${tool} and give it a question, a fact or a story you want to tell.`],
+  ['Claude builds the scenes', 'It writes the script, storyboards it and builds every scene in the template’s style. You review, adjust and publish.'],
+];
+const sample = t?.example ?? {
+  topic: 'Why do we yawn?',
+  beats: ['Hook: you might yawn reading this', 'The old oxygen theory, and why it fails', 'The brain-cooling idea', 'Payoff: the yawn you just did'],
+};
+---
+
+<section class="csteps glass" aria-labelledby="csteps-h" style={t ? `--hue:${t.hue}` : undefined}>
+  <div class="csteps__head">
+    <span class="eyebrow">How it works</span>
+    <h2 id="csteps-h">You bring the topic. <span class="grad">Claude builds the scenes.</span></h2>
+  </div>
+
+  <div class="csteps__grid">
+    <ol class="csteps__list">
+      {
+        steps.map(([title, text], i) => (
+          <li>
+            <span class="csteps__n mono">{i + 1}</span>
+            <div>
+              <strong>{title}</strong>
+              <p class="muted">{text}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+
+    {
+      t?.video ? (
+        <figure class="csteps__demo">
+          <video src={t.video} controls muted playsinline preload="metadata" />
+          <figcaption class="muted">Made with {t.name}.</figcaption>
+        </figure>
+      ) : t && !t.example ? null : (
+        <figure class="csteps__demo csteps__board">
+          <figcaption>
+            <span class="mono">{!t || demo ? 'Illustrative storyboard' : 'Example storyboard'}</span>
+            <strong>“{sample.topic}”</strong>
+          </figcaption>
+          <ol>
+            {sample.beats.map((b) => (
+              <li>{b}</li>
+            ))}
+          </ol>
+          <span class="csteps__ready mono">Storyboard ready · building scenes</span>
+        </figure>
+      )
+    }
+  </div>
+
+  <p class="csteps__fine muted">
+    You need your own Claude account; it is not included. Claude’s output is a draft: check every fact before you
+    publish. No views or results are guaranteed.
+  </p>
+</section>
+
+<style>
+  .csteps {
+    display: grid;
+    gap: 28px;
+    padding: clamp(24px, 4vw, 40px);
+    border-radius: 24px;
+    background:
+      radial-gradient(60% 80% at 100% 0%, hsla(var(--hue, 262), 90%, 60%, 0.16), transparent 70%),
+      rgba(10, 13, 24, 0.75);
+  }
+  .csteps__head {
+    display: grid;
+    gap: 12px;
+  }
+  .csteps__head h2 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 400;
+  }
+  .csteps__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(20px, 4vw, 48px);
+    align-items: start;
+  }
+  .csteps__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 18px;
+  }
+  .csteps__list li {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 14px;
+  }
+  .csteps__list p {
+    font-size: 0.92rem;
+    margin-top: 4px;
+  }
+  .csteps__n {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid hsla(var(--hue, 262), 80%, 72%, 0.55);
+    color: hsl(var(--hue, 262), 85%, 78%);
+    font-size: 0.85rem;
+  }
+  .csteps__demo {
+    margin: 0;
+    border-radius: 18px;
+    border: 1px solid var(--line-strong);
+    background: rgba(255, 255, 255, 0.03);
+    overflow: hidden;
+  }
+  .csteps__demo video {
+    display: block;
+    width: 100%;
+    max-height: 460px;
+    background: #000;
+  }
+  .csteps__demo > figcaption {
+    padding: 10px 16px;
+    font-size: 0.82rem;
+  }
+  .csteps__board {
+    padding: 20px 22px;
+    display: grid;
+    gap: 14px;
+  }
+  .csteps__board figcaption {
+    padding: 0;
+    display: grid;
+    gap: 4px;
+  }
+  .csteps__board figcaption .mono,
+  .csteps__ready {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .csteps__ready {
+    color: var(--ev-verified);
+  }
+  .csteps__board figcaption strong {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.2rem;
+  }
+  .csteps__board ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: beat;
+    display: grid;
+    gap: 8px;
+  }
+  .csteps__board li {
+    counter-increment: beat;
+    display: grid;
+    grid-template-columns: 26px 1fr;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+  .csteps__board li::before {
+    content: counter(beat);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: hsl(var(--hue, 262), 85%, 76%);
+  }
+  .csteps__fine {
+    font-size: 0.82rem;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 860px) {
+    .csteps__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

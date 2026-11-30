@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import Subscribe from './Subscribe.astro';
 const year = new Date().getFullYear();
 ---
 
@@ -13,16 +14,17 @@ const year = new Date().getFullYear();
         </a>
         <p class="footer__tag">Discover Smarter. Create Better.</p>
         <p class="muted">
-          Premium YouTube niches. Professional editing resources. Independent execution.
+          Free niche research. Claude editing templates. Independent execution.
         </p>
+        <div class="footer__sub"><Subscribe source="footer" compact /></div>
       </div>
 
       <nav aria-label="Explore">
         <h2 class="footer__h">Explore</h2>
         <ul>
-          <li><a href="/niches/">Premium niches</a></li>
-          <li><a href="/templates/">Editing templates</a></li>
-          <li><a href="/access/">Membership &amp; access</a></li>
+          <li><a href="/niches/">Niches</a></li>
+          <li><a href="/templates/">Claude templates</a></li>
+          <li><a href="/access/">Premium Membership</a></li>
         </ul>
       </nav>
 
@@ -31,6 +33,7 @@ const year = new Date().getFullYear();
         <ul>
           <li><a href="/about/">About</a></li>
           <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/account/">Account</a></li>
           <li><a href="/about/#standards">Research standards</a></li>
         </ul>
       </nav>
@@ -46,6 +49,12 @@ const year = new Date().getFullYear();
 
     <div class="footer__bottom">
       <p>© {year} Utube Radar</p>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="/terms/">Terms</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/refunds/">Refunds</a>
+        <a href="mailto:hello@utuberadar.com">hello@utuberadar.com</a>
+      </nav>
       <p>
         An independent service. Not affiliated with, endorsed by or sponsored by YouTube or Google LLC.
         YouTube is a trademark of Google LLC.
@@ -87,6 +96,17 @@ const year = new Date().getFullYear();
   .footer__brand .muted {
     max-width: 36ch;
     font-size: 0.92rem;
+  }
+  .footer__sub {
+    margin-top: 22px;
+  }
+  .footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+  }
+  .footer__legal a:hover {
+    color: var(--accent-hi);
   }
   .footer__h {
     font-family: var(--font-mono);

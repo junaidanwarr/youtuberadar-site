@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import Notice from './Notice.astro';
+import { legal } from '../data/legal';
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const missing = [!legal.operator && 'the operator’s legal name', !legal.country && 'the governing country'].filter(Boolean);
+---
+
+<Base title={title} description={description}>
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">{title}</span>
+      </nav>
+      <h1>{title}</h1>
+      <p class="mono muted">Last updated <time datetime={legal.lastUpdated}>{legal.lastUpdated}</time></p>
+    </div>
+  </section>
+
+  <article class="wrap legal">
+    {
+      !legal.reviewed && (
+        <Notice>
+          <strong>Draft.</strong> This page has not yet been finalised
+          {missing.length > 0 && <> and does not yet name {missing.join(' or ')}</>}. Questions:{' '}
+          <a class="textlink" href={`mailto:${legal.contactEmail}`}>{legal.contactEmail}</a>.
+        </Notice>
+      )
+    }
+    <slot />
+  </article>
+</Base>
+
+<style>
+  .legal {
+    max-width: 780px;
+    padding-bottom: 90px;
+    color: var(--ink-soft);
+    line-height: 1.75;
+  }
+  .legal :global(h2) {
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--ink);
+    margin: 44px 0 12px;
+  }
+  .legal :global(p),
+  .legal :global(ul) {
+    margin: 0 0 14px;
+  }
+  .legal :global(ul) {
+    padding-left: 20px;
+    list-style: disc;
+  }
+  .legal :global(li) {
+    margin-bottom: 6px;
+  }
+  .legal :global(strong) {
+    color: var(--ink);
+  }
+  .legal :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    margin-bottom: 14px;
+  }
+  .legal :global(th),
+  .legal :global(td) {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px 10px 0;
+    border-top: 1px solid var(--line);
+  }
+  .legal :global(th) {
+    color: var(--ink);
+    font-weight: 500;
+  }
+</style>

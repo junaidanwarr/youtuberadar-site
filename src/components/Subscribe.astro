@@ -1,0 +1,127 @@
+---
+/**
+ * Email sign-up for publication updates. Hidden until the newsletter backend
+ * reports it is available, so it never appears as a dead form.
+ * The consent sentence must match CONSENT_TEXT in functions/api/subscribe.ts.
+ */
+interface Props {
+  source: string;
+  compact?: boolean;
+}
+const { source, compact = false } = Astro.props;
+---
+
+<form class:list={['sub', compact && 'sub--compact']} data-subscribe data-source={source} novalidate hidden>
+  {!compact && <p class="sub__title">Get notified when new niches and templates are published.</p>}
+  <div class="sub__row">
+    <label class="field">
+      <span class="visually-hidden">Email address</span>
+      <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+    </label>
+    <button class="btn btn--primary" type="submit">Notify me</button>
+  </div>
+  <label class="sub__consent">
+    <input type="checkbox" name="consent" required />
+    <span>Email me when new niches and templates are published. I can unsubscribe at any time.</span>
+  </label>
+  <!-- Honeypot: hidden from people, filled in by bots. -->
+  <label class="sub__hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+  <p class="sub__msg" data-msg role="status" aria-live="polite"></p>
+  <p class="sub__fine muted">Updates only. See the <a class="textlink" href="/privacy/">privacy policy</a>.</p>
+</form>
+
+<script>
+  import { getStatus, postJson, message } from '../scripts/session';
+
+  const forms = document.querySelectorAll<HTMLFormElement>('[data-subscribe]');
+  if (forms.length) {
+    getStatus().then((s) => {
+      if (!s.newsletter) return;
+      forms.forEach((form) => {
+        form.hidden = false;
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const msg = form.querySelector<HTMLElement>('[data-msg]')!;
+          const btn = form.querySelector('button')!;
+          const get = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+          if (!get('consent').checked) {
+            msg.textContent = message('consent_required');
+            return;
+          }
+          btn.disabled = true;
+          const res = await postJson('/api/subscribe', {
+            email: get('email').value.trim(),
+            consent: true,
+            source: form.dataset.source,
+            website: get('website').value,
+          });
+          btn.disabled = false;
+          if (res.ok) {
+            form.querySelector('.sub__row')!.remove();
+            form.querySelector('.sub__consent')!.remove();
+            msg.textContent = 'You’re on the list. We’ll email you when something new is published.';
+          } else msg.textContent = message(res.error);
+        });
+      });
+    });
+  }
+</script>
+
+<style>
+  .sub {
+    display: grid;
+    gap: 12px;
+    width: min(100%, 560px);
+    text-align: left;
+  }
+  .sub[hidden] {
+    display: none;
+  }
+  .sub__title {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+  }
+  .sub__row {
+    display: flex;
+    gap: 10px;
+  }
+  .sub__row .field {
+    flex: 1;
+    min-width: 0;
+  }
+  .sub__consent {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    cursor: pointer;
+  }
+  .sub__consent input {
+    margin-top: 3px;
+    accent-color: var(--accent);
+  }
+  .sub__hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .sub__msg {
+    min-height: 1.2em;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .sub__fine {
+    font-size: 0.78rem;
+  }
+  .sub--compact .sub__fine {
+    display: none;
+  }
+  @media (max-width: 520px) {
+    .sub__row {
+      flex-direction: column;
+    }
+  }
+</style>

@@ -1,0 +1,21 @@
+# Cloudflare Pages project configuration.
+# With this file present, bindings and variables below are the source of truth;
+# secrets are still set in the dashboard (Settings -> Variables and Secrets).
+name = "youtuberadar"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE_URL = "https://utuberadar.com"
+EMAIL_FROM = "Utube Radar <login@utuberadar.com>"
+EMAIL_REPLY_TO = "hello@utuberadar.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "utuberadar"
+database_id = "7b285693-b788-4f34-85cc-e263dac52869"
+
+# Enable once R2 is turned on for the account and the bucket exists:
+# [[r2_buckets]]
+# binding = "FILES"
+# bucket_name = "utuberadar-files"

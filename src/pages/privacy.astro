@@ -1,0 +1,51 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+import { legal, operatorName } from '../data/legal';
+const mail = legal.contactEmail;
+---
+
+<LegalPage title="Privacy Policy" description="What personal data Utube Radar collects, why, who processes it, and how to have it removed.">
+  <p>
+    This policy explains what personal data utuberadar.com collects and what happens to it. The site is run
+    by {operatorName()} (“we”). Contact: <a class="textlink" href={`mailto:${mail}`}>{mail}</a>.
+  </p>
+
+  <h2>What we collect</h2>
+  <table>
+    <thead><tr><th>Data</th><th>When</th><th>Why</th><th>Kept for</th></tr></thead>
+    <tbody>
+      <tr><td>Email address</td><td>You create an account or sign in</td><td>To send sign-in links and link purchases to your account</td><td>Until you ask us to delete the account</td></tr>
+      <tr><td>Sign-in session</td><td>You sign in</td><td>To keep you signed in (one essential cookie, <code>ur_session</code>)</td><td>30 days, or until you sign out</td></tr>
+      <tr><td>One-time sign-in links</td><td>You request one</td><td>To sign you in without a password</td><td>Deleted within a day of expiring</td></tr>
+      <tr><td>Payment records: email, payment method, transaction ID, the name and account or mobile number you paid from, payment date, price, term dates, status, and the payment screenshot if you attach one</td><td>You submit a payment for a Premium Membership term</td><td>To give you access for the term you paid for, and for our accounts</td><td>As long as accounting law requires</td></tr>
+      <tr><td>Download log: which file and when</td><td>You download a file</td><td>To handle refund requests fairly (see the refund policy)</td><td>As long as the purchase record</td></tr>
+      <tr><td>Newsletter email and the consent wording you agreed to</td><td>You join the update list</td><td>To email you when new niches and templates are published</td><td>Until you unsubscribe</td></tr>
+      <tr><td>A one-way hash of your IP address</td><td>You submit the sign-in or sign-up form</td><td>To limit abuse (rate limiting); the hash cannot be turned back into the IP</td><td>About an hour of relevance; overwritten on later use</td></tr>
+    </tbody>
+  </table>
+  <p>We do not sell personal data, show advertising, or use tracking cookies.</p>
+
+  <h2>Who processes it for us</h2>
+  <ul>
+    <li><strong>Cloudflare</strong> hosts the site and stores the account, purchase and newsletter data, and provides privacy-focused visitor statistics that use no cookies and do not identify you.</li>
+    <li><strong>Your bank, Easypaisa or JazzCash</strong> processes the payment you send. We see what appears on our own statement (such as the amount, transaction ID and sender name) and the details you submit on the payment page. Your provider’s own terms and privacy policy apply to the transfer.</li>
+    <li><strong>Resend</strong> delivers our sign-in and payment-status emails.</li>
+  </ul>
+  <p>These services may process data outside your country, under their own safeguards.</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li>Unsubscribe from updates at any time by emailing <a class="textlink" href={`mailto:${mail}`}>{mail}</a>.</li>
+    <li>Ask for a copy of your data, a correction, or deletion of your account by emailing the same address. Deleting an account removes access to purchased downloads.</li>
+    <li>Depending on where you live, you may have further rights, including complaining to your data-protection authority.</li>
+  </ul>
+
+  <h2>Cookies</h2>
+  <p>
+    We set one cookie, <code>ur_session</code>, only after you sign in. It is required for the account to work, so
+    no consent banner is shown. The statistics we use are cookie-free.
+  </p>
+
+  <h2>Changes</h2>
+  <p>We will update the date at the top of this page when this policy changes.</p>
+</LegalPage>

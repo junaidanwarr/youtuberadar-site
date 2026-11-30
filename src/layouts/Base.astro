@@ -18,7 +18,7 @@ const { title, description, schema, noindex = false } = Astro.props;
 const site = Astro.site ?? new URL('https://utuberadar.com');
 const canonical = new URL(Astro.url.pathname, site).href;
 const fullTitle = title.includes('Utube Radar') ? title : `${title} — Utube Radar`;
-const ogImage = new URL('/og.svg', site).href;
+const ogImage = new URL('/og.png', site).href;
 
 const orgSchema = {
   '@context': 'https://schema.org',

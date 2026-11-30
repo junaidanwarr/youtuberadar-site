@@ -1,5 +1,7 @@
-node_modules
-dist
 .astro
-.env
 .claude
+.dev.vars
+.env
+.wrangler
+dist
+node_modules

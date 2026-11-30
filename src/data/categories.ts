@@ -118,6 +118,15 @@ export const categories: Category[] = [
     hue: 280,
     glyph: 'play',
   },
+  {
+    slug: 'plants',
+    name: 'Plants',
+    description: 'Houseplants, gardening, botany and the remarkable lives of plants.',
+    hue: 112,
+    glyph: 'leaf',
+    sourcingNote:
+      'Plant niches touching on edible, medicinal or toxic plants are researched against botanical and horticultural sources. Nothing here is medical or foraging advice.',
+  },
 ];
 
 export const categoryBySlug = (slug: string) => categories.find((c) => c.slug === slug);

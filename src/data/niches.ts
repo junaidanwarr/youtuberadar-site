@@ -152,7 +152,7 @@ const demoNiches: Niche[] = [
       'Health is a crowded category with large established channels. Differentiation is more likely to come from sourcing discipline than from topic selection.',
     monetizationNote:
       'Health content is subject to specific YouTube policies and advertiser guidelines. Read them before planning sponsorships or product mentions.',
-    relatedTemplates: ['citation-lower-thirds', 'diagram-explainer-kit'],
+    relatedTemplates: ['source-cards', 'blueprint'],
   }),
   demoNiche({
     slug: 'strength-standards-explained',
@@ -180,7 +180,7 @@ const demoNiches: Niche[] = [
       'Presenter-led fitness channels dominate. A graphics-led, data-framed approach occupies a different lane.',
     monetizationNote:
       'Supplement and equipment sponsorships are common in fitness and carry disclosure obligations. Earnings depend on execution and are not predictable from the niche alone.',
-    relatedTemplates: ['tier-ladder-system', 'counter-and-stat-pack'],
+    relatedTemplates: ['level-climb', 'big-number'],
   }),
   demoNiche({
     slug: 'financial-fraud-case-files',
@@ -208,7 +208,7 @@ const demoNiches: Niche[] = [
       'Violent-crime storytelling is saturated. Document-driven financial cases appear less densely covered, but that needs sampling before it is stated as fact.',
     monetizationNote:
       'True crime can attract limited advertising depending on how it is handled. The advertiser-friendly guidelines are the reference point.',
-    relatedTemplates: ['case-file-timeline', 'citation-lower-thirds'],
+    relatedTemplates: ['case-file', 'source-cards'],
   }),
   demoNiche({
     slug: 'everyday-life-in-past-eras',
@@ -237,7 +237,7 @@ const demoNiches: Niche[] = [
       'There are established channels in this space. The topic supply is very large, which leaves room for narrowly defined angles.',
     monetizationNote:
       'History is generally compatible with advertising. Image licensing is the main cost and risk to plan for.',
-    relatedTemplates: ['archive-documentary-kit', 'map-route-animator'],
+    relatedTemplates: ['archive-reel', 'route-line'],
   }),
   demoNiche({
     slug: 'career-arc-retrospectives',
@@ -265,7 +265,7 @@ const demoNiches: Niche[] = [
       'Gossip-led celebrity content is abundant. Sourced, career-focused analysis is a narrower and more defensible position.',
     monetizationNote:
       'Third-party footage and music raise copyright claims that can redirect or remove revenue. Plan the edit around that constraint.',
-    relatedTemplates: ['tier-ladder-system', 'case-file-timeline'],
+    relatedTemplates: ['level-climb', 'case-file'],
   }),
   demoNiche({
     slug: 'engineering-failures-and-recalls',
@@ -293,7 +293,7 @@ const demoNiches: Niche[] = [
       'Review and vlog formats dominate automotive. Engineering explainers are a distinct and more evergreen lane.',
     monetizationNote:
       'Automotive attracts tool, parts and insurance advertisers in general terms; what any single channel earns is not something this page will estimate without data.',
-    relatedTemplates: ['diagram-explainer-kit', 'citation-lower-thirds'],
+    relatedTemplates: ['blueprint', 'source-cards'],
   }),
   demoNiche({
     slug: 'how-infrastructure-works',
@@ -322,7 +322,7 @@ const demoNiches: Niche[] = [
       'Several high-production channels cover infrastructure. Quality expectations are high, which raises the bar for entry.',
     monetizationNote:
       'Technology topics are generally advertiser-friendly. Production cost per video is the constraint to model.',
-    relatedTemplates: ['map-route-animator', 'diagram-explainer-kit'],
+    relatedTemplates: ['route-line', 'blueprint'],
   }),
   demoNiche({
     slug: 'economic-history-explained',
@@ -350,7 +350,7 @@ const demoNiches: Niche[] = [
       'Finance is competitive, but much of it targets investing and personal finance. History-led explanation is a calmer corner.',
     monetizationNote:
       'Finance content is often described as commanding strong advertising rates. That is a general industry observation, not a measured figure for this niche, and it guarantees nothing.',
-    relatedTemplates: ['animated-chart-builder', 'map-route-animator'],
+    relatedTemplates: ['data-pulse', 'route-line'],
   }),
   demoNiche({
     slug: 'company-rise-and-fall-teardowns',
@@ -378,7 +378,7 @@ const demoNiches: Niche[] = [
       'A popular format with capable incumbents. Lesser-covered regions and industries are the obvious places to look.',
     monetizationNote:
       'Business audiences are attractive to software and service advertisers in general. No earnings figure is implied.',
-    relatedTemplates: ['animated-chart-builder', 'case-file-timeline'],
+    relatedTemplates: ['data-pulse', 'case-file'],
   }),
   demoNiche({
     slug: 'deep-ocean-exploration',
@@ -406,7 +406,7 @@ const demoNiches: Niche[] = [
       'Depth-journey videos are a well-known format. Rigor and fresh source material are the differentiators.',
     monetizationNote:
       'Science is broadly advertiser-friendly. Footage licensing determines both cost and what can be monetised.',
-    relatedTemplates: ['counter-and-stat-pack', 'archive-documentary-kit'],
+    relatedTemplates: ['big-number', 'archive-reel'],
   }),
   demoNiche({
     slug: 'watchmaking-craft',
@@ -434,7 +434,7 @@ const demoNiches: Niche[] = [
       'Dealer and collector channels are numerous. Educational, mechanism-first content is less common.',
     monetizationNote:
       'Luxury audiences are small but commercially interesting to brands. That is a general observation and not an income projection.',
-    relatedTemplates: ['diagram-explainer-kit', 'cinematic-title-sequences'],
+    relatedTemplates: ['blueprint', 'gallery-light'],
   }),
   demoNiche({
     slug: 'abandoned-megaprojects',
@@ -462,7 +462,7 @@ const demoNiches: Niche[] = [
       'High-production documentary channels set expectations here. Under-covered regions are the opening.',
     monetizationNote:
       'Long-form documentary can support mid-roll advertising. Research cost per episode is significant and should be planned for.',
-    relatedTemplates: ['archive-documentary-kit', 'map-route-animator', 'cinematic-title-sequences'],
+    relatedTemplates: ['archive-reel', 'route-line', 'gallery-light'],
   }),
 ];
 

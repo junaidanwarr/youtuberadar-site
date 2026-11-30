@@ -13,7 +13,7 @@
  * The contract is documented in CONTENT-INTEGRATION.md.
  */
 import { categories } from './categories';
-import type { Evidence, Niche, NicheSection, Source, Statement, Template } from './types';
+import type { Evidence, Niche, NicheSection, Source, Statement, Template, TemplateExample } from './types';
 
 const EVIDENCE: Evidence[] = ['verified', 'estimate', 'editorial', 'pending'];
 const SECTION_IDS: NicheSection['id'][] = [
@@ -150,6 +150,27 @@ function parseNiche(path: string, raw: Raw, index: number): Niche {
   };
 }
 
+const MEDIA = /^(https:\/\/|\/)/;
+
+function parseExample(path: string, raw: unknown): TemplateExample | undefined {
+  if (raw === undefined || raw === null) return undefined;
+  const c = new Checker(`${path} example`);
+  if (typeof raw !== 'object' || Array.isArray(raw)) c.fail('must be an object with "topic" and "beats"');
+  const e = raw as Raw;
+  const beats = c.list(e, 'beats');
+  if (beats.length < 2 || beats.length > 8) c.fail('"beats" must have 2 to 8 items');
+  if (beats.some((x) => x.length > 140)) c.fail('each beat must be 140 characters or fewer');
+  return { topic: c.str(e, 'topic', { max: 120 }), beats };
+}
+
+function parsePrice(c: Checker, raw: Raw): number | undefined {
+  if (raw.price === undefined || raw.price === null) return undefined;
+  if (typeof raw.price !== 'number' || !Number.isInteger(raw.price) || raw.price < 1 || raw.price > 1_000_000)
+    c.fail('"price" must be a whole number of PKR, e.g. 1500');
+  if (raw.access === 'free') c.fail('a free template cannot have a "price"');
+  return raw.price as number;
+}
+
 function parseTemplate(path: string, raw: Raw, index: number): Template {
   const c = new Checker(path);
   const slug = slugFromPath(path);
@@ -165,17 +186,27 @@ function parseTemplate(path: string, raw: Raw, index: number): Template {
   const hue = typeof raw.hue === 'number' ? raw.hue : (categories.find((x) => x.slug === cats[0])?.hue ?? 262);
   if (hue < 0 || hue > 360) c.fail('"hue" must be between 0 and 360');
 
+  const video = c.str(raw, 'video', { optional: true, max: 500 });
+  if (video && !MEDIA.test(video)) c.fail('"video" must be an https:// URL or a site path starting with /');
+  const worksWith = c.list(raw, 'worksWith');
+  if (!worksWith.length) c.fail('"worksWith" needs at least one entry, e.g. ["Claude Code"]');
+
   return {
     slug,
-    name: c.str(raw, 'name', { max: 80 }),
+    name: c.str(raw, 'name', { max: 60 }),
+    tagline: c.str(raw, 'tagline', { max: 90 }),
     description: c.str(raw, 'description', { max: 600 }),
     categories: cats,
     format: c.oneOf(raw, 'format', FORMATS) as Template['format'],
     style: c.str(raw, 'style', { max: 40 }),
-    intendedUse: c.str(raw, 'intendedUse', { max: 80 }),
-    software: c.list(raw, 'software'),
+    bestFor: c.str(raw, 'bestFor', { max: 80 }),
+    access: c.oneOf(raw, 'access', ['free', 'premium'] as const),
+    price: parsePrice(c, raw),
+    worksWith,
+    needs: c.list(raw, 'needs'),
     includes: c.list(raw, 'includes'),
-    fileFormats: c.list(raw, 'fileFormats'),
+    example: parseExample(path, raw.example),
+    video: video || undefined,
     status: c.oneOf(raw, 'status', ['demo', 'published'] as const),
     preview: raw.preview === undefined ? 'title' : (c.oneOf(raw, 'preview', PREVIEWS) as Template['preview']),
     image: image || undefined,

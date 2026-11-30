@@ -3,7 +3,9 @@ import Base from '../../layouts/Base.astro';
 import Notice from '../../components/Notice.astro';
 import TemplatePreview from '../../components/TemplatePreview.astro';
 import AccessPanel from '../../components/AccessPanel.astro';
+import { formatPkr } from '../../data/offers';
 import NicheCard from '../../components/NicheCard.astro';
+import ClaudeSteps from '../../components/ClaudeSteps.astro';
 import { templates } from '../../data/templates';
 import { niches } from '../../data/niches';
 import { categoryBySlug } from '../../data/categories';
@@ -22,7 +24,7 @@ const usedBy = niches.filter((n) => n.relatedTemplates.includes(t.slug));
 const tbc = demo ? ' (indicative)' : '';
 ---
 
-<Base title={`${t.name} — Editing template`} description={t.description} noindex={demo}>
+<Base title={`${t.name} — Claude editing template`} description={`${t.tagline} ${t.description}`} noindex={demo}>
   <article style={`--hue:${t.hue}`}>
     <header class="page-head td-head">
       <div class="wrap td-grid">
@@ -32,11 +34,19 @@ const tbc = demo ? ' (indicative)' : '';
             <a href="/templates/">Templates</a>
           </nav>
           <h1>{t.name}</h1>
+          <p class="td-tag">{t.tagline}</p>
           <p class="lede">{t.description}</p>
           <div class="td-meta">
             <span class="pill">{t.style}</span>
             <span class="pill">{t.format}</span>
+            {t.access === 'free' ? <span class="pill pill--free">Free</span> : <span class="pill pill--pack">✦ Premium</span>}
             {demo && <span class="pill pill--demo"><span class="dot" />Demo record</span>}
+          </div>
+          <div class="td-buy">
+            <a class="btn btn--primary" href="#buy">
+              {t.access === 'free' ? 'Get it free' : t.price ? `Buy for ${formatPkr(t.price)}` : 'How to get it'} <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            {t.access !== 'free' && <span class="muted">One-time payment, or included in Premium Membership</span>}
           </div>
         </div>
         <div class="td-preview tilt glass" data-tilt="6">
@@ -49,28 +59,29 @@ const tbc = demo ? ' (indicative)' : '';
       {
         demo && (
           <Notice>
-            <strong>Demonstration record.</strong> The preview is an illustration of the concept, not a
-            screenshot of a finished file. Details below are indicative and are confirmed at publication.
+            <strong>Demonstration record.</strong> The preview is an illustration of the style, not a frame
+            from a finished video. Requirements, contents and the storyboard are indicative and are confirmed at
+            publication.
           </Notice>
         )
       }
 
       <dl class="spec">
         <div class="glass">
-          <dt>Intended use</dt>
-          <dd>{t.intendedUse}</dd>
+          <dt>Best for</dt>
+          <dd>{t.bestFor}</dd>
         </div>
         <div class="glass">
-          <dt>Compatible software{tbc}</dt>
-          <dd><ul class="tags">{t.software.map((s) => <li>{s}</li>)}</ul></dd>
+          <dt>Works with</dt>
+          <dd><ul class="tags">{t.worksWith.map((s) => <li>{s}</li>)}</ul></dd>
         </div>
         <div class="glass">
-          <dt>Included resources{tbc}</dt>
+          <dt>In the download{tbc}</dt>
           <dd><ul class="bullets">{t.includes.map((s) => <li>{s}</li>)}</ul></dd>
         </div>
         <div class="glass">
-          <dt>File formats{tbc}</dt>
-          <dd><ul class="tags">{t.fileFormats.map((s) => <li class="mono">{s}</li>)}</ul></dd>
+          <dt>You need{tbc}</dt>
+          <dd><ul class="bullets">{t.needs.map((s) => <li>{s}</li>)}</ul></dd>
         </div>
         <div class="glass">
           <dt>Content categories</dt>
@@ -81,13 +92,15 @@ const tbc = demo ? ' (indicative)' : '';
           </dd>
         </div>
         <div class="glass">
-          <dt>What you need</dt>
+          <dt>Not included</dt>
           <dd>
-            A licensed copy of the editing software and working knowledge of it. Installation help and
-            technical assistance are not provided.
+            A Claude subscription, setup help or technical assistance. You run the template with your own Claude
+            account and computer.
           </dd>
         </div>
       </dl>
+
+      <ClaudeSteps template={t} />
 
       {
         usedBy.length > 0 && (
@@ -98,12 +111,22 @@ const tbc = demo ? ' (indicative)' : '';
         )
       }
 
-      <AccessPanel kind="template" name={t.name} demo={demo} />
+      <AccessPanel slug={t.slug} name={t.name} demo={demo} free={t.access === 'free'} price={t.price} />
     </div>
   </article>
 </Base>
 
 <style>
+  .td-buy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 24px;
+  }
+  .td-buy .muted {
+    font-size: 0.88rem;
+  }
   .td-head::before {
     content: '';
     position: absolute;
@@ -114,6 +137,22 @@ const tbc = demo ? ' (indicative)' : '';
   }
   .td-head {
     position: relative;
+  }
+  .td-tag {
+    margin-top: 10px;
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    color: hsl(var(--hue), 85%, 80%);
+  }
+  .pill--free {
+    color: var(--ev-verified);
+    border-color: rgba(88, 224, 176, 0.5);
+    background: rgba(88, 224, 176, 0.1);
+  }
+  .pill--pack {
+    color: hsl(var(--hue), 90%, 80%);
+    border-color: hsla(var(--hue), 80%, 70%, 0.5);
+    background: hsla(var(--hue), 80%, 55%, 0.12);
   }
   .td-grid {
     display: grid;

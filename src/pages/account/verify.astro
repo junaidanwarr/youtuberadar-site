@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base title="Finish signing in" description="Complete your Utube Radar sign-in." noindex>
+  <section class="vf wrap">
+    <div class="vf__card glass" data-verify>
+      <span class="eyebrow">Sign in</span>
+      <h1>Finish signing in</h1>
+      <p class="muted">Confirm it’s you to open your account on this device.</p>
+      <button class="btn btn--primary" type="button" data-go>Continue to my account</button>
+      <p class="vf__msg" data-msg role="status" aria-live="polite"></p>
+      <a class="textlink" href="/account/" data-retry hidden>Request a new sign-in link</a>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { postJson, message } from '../../scripts/session';
+
+  const card = document.querySelector<HTMLElement>('[data-verify]')!;
+  const params = new URLSearchParams(location.search);
+  const token = params.get('token') ?? '';
+  const next = params.get('next') && /^\/(?!\/)[a-z0-9/_?=:.%-]*$/i.test(params.get('next')!) ? params.get('next')! : '/account/';
+  // Keep the token out of the address bar and browser history.
+  history.replaceState(null, '', location.pathname);
+
+  const btn = card.querySelector<HTMLButtonElement>('[data-go]')!;
+  const msg = card.querySelector<HTMLElement>('[data-msg]')!;
+  if (!token) {
+    btn.hidden = true;
+    msg.textContent = message('link_invalid_or_expired');
+    card.querySelector<HTMLElement>('[data-retry]')!.hidden = false;
+  }
+  btn.addEventListener('click', async () => {
+    btn.disabled = true;
+    msg.textContent = 'Signing you in…';
+    const res = await postJson('/api/auth/verify', { token });
+    if (res.ok) {
+      location.href = next;
+      return;
+    }
+    btn.hidden = true;
+    msg.textContent = message(res.error);
+    card.querySelector<HTMLElement>('[data-retry]')!.hidden = false;
+  });
+</script>
+
+<style>
+  .vf {
+    min-height: 80svh;
+    display: grid;
+    place-items: center;
+    padding-block: 140px 80px;
+  }
+  .vf__card {
+    display: grid;
+    gap: 16px;
+    justify-items: start;
+    width: min(100%, 480px);
+    padding: clamp(28px, 5vw, 44px);
+  }
+  .vf__card h1 {
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+  }
+  .vf__msg {
+    min-height: 1.4em;
+    color: var(--ink-soft);
+  }
+  .vf [hidden] {
+    display: none;
+  }
+</style>

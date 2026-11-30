@@ -2,73 +2,94 @@
 import Base from '../layouts/Base.astro';
 import Notice from '../components/Notice.astro';
 import Glyph from '../components/Glyph.astro';
-import { offers, commerceLive } from '../lib/access';
+import { membership, formatAmount, paymentMethodNames } from '../data/offers';
 
-const anyPlaceholder = offers.some((o) => o.placeholder);
-const fmt = (o: (typeof offers)[number]) =>
-  o.price
-    ? new Intl.NumberFormat('en-US', { style: 'currency', currency: o.price.currency }).format(o.price.amount)
-    : null;
+const m = membership;
+const amount = formatAmount(m);
 
 const expect = [
-  ['What you receive', 'The niche research files and editing templates included in the option you choose, with their sources and research dates.'],
-  ['How you receive it', 'Digital access. The delivery method is confirmed when checkout goes live.'],
-  ['What happens next', 'You plan, produce and publish on your own. There is no onboarding call, review or follow-up.'],
+  ['What you receive', 'Every published premium Claude editing template for the length of your term. Niche research is free for everyone, member or not.'],
+  ['Only need one or two?', 'Buy templates one at a time instead. Each has its own price on its page, is paid once, and stays in your library for good.'],
+  ['When it starts', `The moment we confirm your payment. The term then runs for exactly ${m.termMonths} calendar months.`],
+  ['When it ends', `Automatically, ${m.termMonths} months after it starts. Nothing renews or charges you again unless you choose to pay for another term.`],
+  ['Renewing early', 'Pay before your term ends and the new term starts the moment the current one finishes, so no paid days are lost.'],
+  ['How you pay', 'By bank transfer, Easypaisa or JazzCash. Send the amount, enter your transaction ID on the payment page, and we check it against our statement.'],
+  ['How you receive it', 'Download templates from your Utube Radar account while your term is active.'],
   ['What is not included', 'Coaching, video production, channel management, consulting, technical assistance and ongoing customer support.'],
   ['What is not promised', 'Views, subscribers, monetisation, earnings or any other result.'],
 ];
 ---
 
 <Base
-  title="Membership & Access"
-  description="How access to Utube Radar niches and editing templates is structured, what you receive, and what to expect."
+  title="Premium Membership"
+  description={`Utube Radar Premium Membership: every premium Claude editing template for one ${m.termMonths}-month term${amount ? `, ${amount} per term` : ''}. Starts when your payment is confirmed, no automatic renewal.`}
 >
   <section class="page-head">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Access</span>
+        <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Premium Membership</span>
       </nav>
-      <h1>Membership &amp; <span class="grad">access</span></h1>
+      <h1>Every premium template. <span class="grad">One price.</span></h1>
       <p class="lede">
-        Access is designed to be flexible: single resources, bundles, or membership to the full library.
+        Want more than a few styles? Premium Membership unlocks every premium Claude editing template for {m.termMonths}
+        months. It starts when your payment is confirmed and does not renew by itself. Only need one?{' '}
+        <a class="textlink" href="/templates/">Buy templates one at a time</a>.
       </p>
     </div>
   </section>
 
-  <section class="wrap" style="padding-bottom:40px">
-    {
-      anyPlaceholder && (
-        <Notice>
-          <strong>Placeholder structure.</strong> The options below illustrate how access can be
-          arranged. Names, contents and prices have not been decided, nothing here is on sale, and no
-          payment can be taken on this page.
-        </Notice>
-      )
-    }
+  <section class="wrap mship">
+    <div data-soon hidden>
+      <Notice>
+        <strong>Premium Membership opens soon.</strong> Payments are not being taken yet.
+      </Notice>
+    </div>
 
-    <div class="offers">
-      {
-        offers.map((o, i) => (
-          <article class:list={['offer glass tilt reveal', o.kind === 'membership' && 'offer--key']} style={`--i:${i}`} data-tilt="4">
-            <header>
-              <span class="mono offer__kind">{o.kind.replace('-', ' ')}</span>
-              {o.placeholder && <span class="pill pill--demo"><span class="dot" />Placeholder</span>}
-            </header>
-            <h2>{o.name}</h2>
-            <p class="muted">{o.blurb}</p>
-            <p class="offer__price">
-              {fmt(o) ?? <span class="offer__tbd">Price to be announced</span>}
-              {o.price?.interval && o.price.interval !== 'once' && <small> / {o.price.interval}</small>}
-            </p>
-            <ul>
-              {o.includes.map((x) => <li><Glyph name="check" size={16} />{x}</li>)}
-            </ul>
-            <button class="btn btn--ghost" type="button" disabled data-offer={o.id}>
-              {commerceLive && !o.placeholder ? 'Choose' : 'Not yet available'}
-            </button>
-          </article>
-        ))
-      }
+    <div class="mship__grid">
+      <article class="plan glass reveal">
+        <header>
+          <span class="mono plan__kind">Premium Membership · {m.termMonths}-month term</span>
+        </header>
+        <p class="plan__price">
+          {amount ? <>{amount}<small>per {m.termMonths}-month term</small></> : <span class="plan__tbd">Price to be announced</span>}
+        </p>
+        <p class="muted">{m.blurb}</p>
+        <ul>
+          {m.includes.map((x) => <li><Glyph name="check" size={16} />{x}</li>)}
+        </ul>
+
+        <div class="plan__status" data-member-status hidden></div>
+
+        <button class="btn btn--primary plan__buy" type="button" disabled data-buy>
+          Checking…
+        </button>
+        <p class="plan__msg" data-buy-msg role="status" aria-live="polite"></p>
+        <p class="plan__fine muted">Pay by {paymentMethodNames.join(', ').replace(/, ([^,]*)$/, ' or $1')}. No automatic renewal.</p>
+      </article>
+
+      <aside class="term glass reveal" style="--i:1" aria-labelledby="term-h">
+        <h2 id="term-h">How a term works</h2>
+        <ol class="term__line">
+          <li>
+            <span class="term__dot"></span>
+            <strong>You pay and we confirm it</strong>
+            <span class="muted" data-ex-start>Your term starts the moment your payment is confirmed.</span>
+          </li>
+          <li>
+            <span class="term__dot term__dot--mid"></span>
+            <strong>{m.termMonths} months of access</strong>
+            <span class="muted">Download any premium template, including new ones published during your term.</span>
+          </li>
+          <li>
+            <span class="term__dot term__dot--end"></span>
+            <strong>Term ends</strong>
+            <span class="muted" data-ex-end>Exactly {m.termMonths} calendar months later. Access stops until you pay for a new term.</span>
+          </li>
+        </ol>
+        <p class="term__note muted">
+          Months are counted on the calendar: a term paid on 31 October ends on the last day of February.
+        </p>
+      </aside>
     </div>
   </section>
 
@@ -93,77 +114,212 @@ const expect = [
   </section>
 
   <section class="wrap" style="padding-bottom:80px;display:flex;flex-wrap:wrap;gap:12px">
-    <a class="btn btn--primary" href="/niches/">Browse the niche library <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn btn--primary" href="/templates/">Browse the templates <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn btn--ghost" href="/niches/">Explore niches free</a>
     <a class="btn btn--ghost" href="/faq/">Questions? Read the FAQ</a>
   </section>
 </Base>
 
+<script define:vars={{ termMonths: m.termMonths }}>
+  // Worked example using today's date, so the dates are always current.
+  const addMonths = (d, n) => {
+    const last = new Date(d.getFullYear(), d.getMonth() + n + 1, 0).getDate();
+    return new Date(d.getFullYear(), d.getMonth() + n, Math.min(d.getDate(), last));
+  };
+  const f = (d) => d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+  const today = new Date();
+  document.querySelector('[data-ex-start]').textContent = `If your payment is confirmed today, ${f(today)}, your term starts today.`;
+  document.querySelector('[data-ex-end]').textContent = `That term would end on ${f(addMonths(today, termMonths))}. Access then stops until you pay for a new term.`;
+</script>
+
+<script>
+  import { getStatus, getMe, goToPayment, fmtDate } from '../scripts/session';
+
+  const btn = document.querySelector<HTMLButtonElement>('[data-buy]')!;
+  const msg = document.querySelector<HTMLElement>('[data-buy-msg]')!;
+  const statusBox = document.querySelector<HTMLElement>('[data-member-status]')!;
+
+  Promise.all([getStatus(), getMe()]).then(([status, me]) => {
+    const m = me.membership;
+    if (me.user && m) {
+      if (m.active && m.current) {
+        statusBox.hidden = false;
+        const until = m.paidThrough ?? m.current.end;
+        statusBox.innerHTML = `<strong>You are a Premium Member until ${fmtDate(until)}.</strong> Every premium template is already unlocked for you, so there is nothing to buy. You only need to pay again when your access is about to end.`;
+      } else if (m.current) {
+        statusBox.hidden = false;
+        statusBox.innerHTML = `<strong>Your next term starts ${fmtDate(m.current.start)}</strong> and runs until ${fmtDate(m.current.end)}.`;
+      }
+    }
+
+    const pending = me.claims?.find((c) => c.status === 'pending' && c.item === 'membership');
+    if (pending) {
+      statusBox.hidden = false;
+      statusBox.innerHTML += `${statusBox.innerHTML ? '<br>' : ''}<strong>Payment under review.</strong> We are checking your ${pending.method} transaction ${pending.reference.replace(/[<>&]/g, '')}. Your term starts when it is confirmed.`;
+    }
+
+    const live = status.payments && status.offersOnSale.includes('membership');
+    if (!live) {
+      document.querySelector<HTMLElement>('[data-soon]')!.hidden = false;
+      btn.textContent = 'Not yet available';
+      return;
+    }
+    btn.disabled = false;
+    if (m?.active && !pending) {
+      // Already covered: the main action is to use it, renewing early is a small optional link.
+      btn.textContent = 'Go to your library';
+      btn.addEventListener('click', () => (location.href = '/account/'));
+      const until = m.paidThrough ?? m.current!.end;
+      msg.innerHTML = `Want to renew early? <a class="textlink" href="/pay/">Pay for the next term</a>. It starts on ${fmtDate(until)}, so you lose no days.`;
+      return;
+    }
+    btn.textContent = !me.user ? 'Sign in to join' : pending ? 'View payment details' : m?.current ? 'View your membership' : 'Become a Premium Member';
+    btn.addEventListener('click', () => {
+      btn.disabled = true;
+      if (m?.current && !pending) location.href = '/account/';
+      else goToPayment();
+    });
+  });
+</script>
+
 <style>
-  .offers {
+  .mship {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-    margin-top: 24px;
+    gap: 24px;
+    padding-bottom: 40px;
   }
-  .offer {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    padding: 28px;
+  .mship__grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 20px;
+    align-items: start;
   }
-  .offer--key {
+  .plan {
+    display: grid;
+    gap: 16px;
+    padding: clamp(24px, 4vw, 36px);
     border-color: rgba(240, 170, 255, 0.45);
     background:
       radial-gradient(90% 60% at 50% 0%, rgba(214, 70, 255, 0.22), transparent 70%),
-      linear-gradient(180deg, rgba(20, 25, 44, 0.8), rgba(10, 13, 24, 0.8));
+      linear-gradient(180deg, rgba(26, 20, 40, 0.85), rgba(12, 9, 20, 0.85));
   }
-  .offer header {
+  .plan header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 8px;
+    flex-wrap: wrap;
   }
-  .offer__kind {
+  .plan__kind {
     text-transform: uppercase;
     letter-spacing: 0.14em;
     font-size: 0.68rem;
     color: var(--accent-hi);
   }
-  .offer h2 {
-    font-size: 1.8rem;
-    font-weight: 400;
-  }
-  .offer__price {
+  .plan__price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 12px;
     font-family: var(--font-display);
-    font-size: 2rem;
+    font-size: clamp(2.2rem, 5vw, 3rem);
     font-weight: 300;
-    padding: 14px 0;
-    border-block: 1px solid var(--line);
+    letter-spacing: -0.03em;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
   }
-  .offer__tbd {
+  .plan__price small {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+  .plan__tbd {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--ev-estimate);
   }
-  .offer ul {
+  .plan ul {
     display: grid;
     gap: 10px;
-    margin-bottom: 8px;
-    flex: 1;
-    align-content: start;
   }
-  .offer li {
+  .plan li {
     display: flex;
     gap: 10px;
-    font-size: 0.93rem;
     color: var(--ink-soft);
   }
-  .offer li :global(svg) {
+  .plan li :global(svg) {
     flex: none;
     margin-top: 4px;
     color: var(--ev-verified);
+  }
+  .plan__status {
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(88, 224, 176, 0.35);
+    background: rgba(88, 224, 176, 0.06);
+    color: var(--ink-soft);
+    font-size: 0.93rem;
+  }
+  .plan__status[hidden] {
+    display: none;
+  }
+  .plan__buy {
+    width: 100%;
+    min-height: 52px;
+  }
+  .plan__msg {
+    min-height: 1.2em;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+  }
+  .plan__fine {
+    font-size: 0.82rem;
+    margin-top: -8px;
+  }
+  .term {
+    padding: clamp(24px, 4vw, 36px);
+    display: grid;
+    gap: 18px;
+  }
+  .term h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+  .term__line {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 26px;
+    border-left: 1px solid var(--line-strong);
+    display: grid;
+    gap: 24px;
+  }
+  .term__line li {
+    position: relative;
+    display: grid;
+    gap: 4px;
+  }
+  .term__dot {
+    position: absolute;
+    left: -32px;
+    top: 5px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--accent-hi);
+    box-shadow: 0 0 12px var(--accent);
+  }
+  .term__dot--mid {
+    background: var(--accent);
+  }
+  .term__dot--end {
+    background: var(--accent2);
+    box-shadow: 0 0 12px var(--accent2);
+  }
+  .term__note {
+    font-size: 0.85rem;
   }
   .expect {
     display: grid;
@@ -190,7 +346,7 @@ const expect = [
     color: var(--muted);
   }
   @media (max-width: 900px) {
-    .offers,
+    .mship__grid,
     .expect {
       grid-template-columns: 1fr;
     }

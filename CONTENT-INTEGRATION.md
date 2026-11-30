@@ -4,25 +4,43 @@ How a separate data repository publishes niches and templates to this website.
 
 ## How it works
 
-1. The data repo holds one JSON file per record in `niches/` and `templates/`.
-2. On push, its GitHub Action copies those files into this repo's `content/niches/` and
-   `content/templates/`, builds the site to validate them, and commits.
-3. The commit to this repo triggers the host (Vercel, Netlify, Cloudflare Pages) to rebuild and publish.
+1. The data repository, **Moshsin1991/utube-radar** (private), holds one JSON file per record in
+   `niches/` and `templates/`.
+2. Every **Monday at 09:00 Pakistan time**, this repo's Action `.github/workflows/pull-data.yml`
+   copies those files into `content/niches/` and `content/templates/`, builds the site to check
+   them, and commits only if the build passes.
+3. That commit makes Cloudflare Pages rebuild and publish the site.
 
-The Action to copy into the data repo is `docs/examples/push-to-site.yml`. It needs one secret,
-`SITE_REPO_TOKEN`: a fine-grained personal access token scoped to this repository only, with
-**Contents: Read and write**.
+If any file is invalid, nothing is committed, the live site keeps last week's content, and the run
+fails, so GitHub emails the owner of this repo the error (it names the file and field). Fix the file
+in the data repo, then either wait for next Monday or run it now: **Actions -> Weekly data update ->
+Run workflow**.
 
 The sync is a mirror. A file deleted in the data repo is deleted here, and its page disappears.
+
+### One-time setup
+
+The data repo is private, so this repo needs permission to read it:
+
+1. Someone with access to `Moshsin1991/utube-radar` creates a fine-grained personal access token:
+   GitHub -> Settings -> Developer settings -> Fine-grained tokens -> Generate new token.
+   Resource owner: `Moshsin1991`. Repository access: only `utube-radar`.
+   Permissions: **Contents: Read-only** (nothing else). Pick an expiry and note the date.
+2. In this repo: Settings -> Secrets and variables -> Actions -> New repository secret.
+   Name `DATA_REPO_TOKEN`, value the token.
+3. Only if the data repo uses other folder names or branch: on the Variables tab add
+   `DATA_NICHES_DIR`, `DATA_TEMPLATES_DIR` or `DATA_BRANCH`.
+
+When the token expires, the weekly run fails with a "not found" error until a new token is saved.
 
 ## Everything pushed is public
 
 This is a static site with no login. Every field in every pushed file is published and can be read
 by anyone, including in the page source. **Push only what should be visible without paying.**
 
-Paid material (the full research file, the template project files) must not go through this
-channel. It belongs in private storage, delivered through the access provider described in
-`src/lib/access.ts` once checkout is connected.
+Paid material (the full research file, the Claude template files) must
+not go through this channel. It belongs in the private R2 bucket (see `STORE-SETUP.md`), where
+Premium Members download it from their account.
 
 ## Demo records
 
@@ -63,29 +81,43 @@ Each statement is `{ "text": "...", "evidence": "...", "source": 0 }`.
 
 ## Template file: `content/templates/<slug>.json`
 
-Full example: `docs/examples/template.example.json`.
+A template is a **Claude editing template**: a video style packaged so Claude can turn a member's
+topic into a script, a storyboard and finished scenes. It is not a project file for editing
+software. Full example: `docs/examples/template.example.json`.
 
 | Field | Required | Notes |
 | --- | --- | --- |
-| `name` | yes | Up to 80 characters |
+| `name` | yes | Up to 60 characters |
 | `status` | yes | `published` or `demo` |
+| `tagline` | yes | One line that sums up the look, up to 90 characters |
 | `description` | yes | Up to 600 characters |
 | `categories` | yes | One or more category slugs |
 | `format` | yes | `Long-form`, `Shorts` or `Both` |
-| `style` | yes | e.g. `Archival`, `Data-forward` |
-| `intendedUse` | yes | Short phrase |
-| `software` | yes | Array of software names; these become the software filter |
-| `includes` | yes | Array of included assets |
-| `fileFormats` | yes | Array, e.g. `.prproj` |
+| `style` | yes | Look label, e.g. `Archival`, `Investigative` |
+| `bestFor` | yes | The kind of video it suits, up to 80 characters |
+| `access` | yes | `free` (any signed-in account can download it) or `premium` (bought on its own, or included in Premium Membership) |
+| `price` | premium only | Whole PKR, e.g. `1500`: the one-time price to buy this template on its own. Leave it out and the template shows "Not on sale yet". Not allowed on free templates |
+| `worksWith` | yes | Where it runs, e.g. `["Claude Code"]`; becomes the "Works with" filter |
+| `needs` | yes | What the member needs, e.g. `"A paid Claude plan that includes Claude Code"` |
+| `includes` | yes | What is in the download, e.g. `"Claude skill (SKILL.md)"` |
+| `example` | no | `{ "topic": "...", "beats": [...] }`: a real storyboard the template produced, 2 to 8 beats of up to 140 characters. Shown publicly |
+| `video` | no | A short clip made with the template: an `https://` URL or a site path. Shown instead of `example` |
 | `image` | no | Preview image: an `https://` URL, or a site path such as `/previews/x.jpg` |
 | `preview` | no | Drawn illustration used when there is no `image`: `timeline`, `lowerthird`, `map`, `docu`, `counter`, `split`, `caption`, `chart`, `title` |
 | `hue` | no | 0-360 accent colour; defaults to the first category's colour |
 | `order` | no | Lower comes first |
 
+Only the description goes in the JSON. The template files (the skill, scene library, references,
+walkthrough) go in the private R2 bucket, flat in the template's folder with no subfolders, e.g.
+`templates/<slug>/SKILL.md`, `templates/<slug>/scene-library.zip`. Members download them from their
+account: free templates with any account, premium ones once bought or during a Premium Membership term.
+
+Keep `example` and `video` honest: use output the template really produced, not a mock-up.
+
 ## Category slugs
 
 `health`, `fitness`, `true-crime`, `history`, `celebrity`, `automotive`, `technology`, `finance`,
-`business`, `science`, `luxury`, `documentary`, `education`, `lifestyle`, `entertainment`.
+`business`, `science`, `luxury`, `documentary`, `education`, `lifestyle`, `entertainment`, `plants`.
 
 To add a category, add a row to `src/data/categories.ts` in this repo first.
 
@@ -99,6 +131,7 @@ published from a failed build, so the live site keeps its previous content.
 - A `verified` or `estimate` statement without a valid `source`.
 - A `demo` niche containing `verified` or `estimate` statements.
 - A research or source date in the future.
+- A template without `access`, `worksWith`, `needs` or `includes`, an `example` outside 2 to 8 beats, or a `video` that is not https:// or a site path.
 
 The build cannot check that a figure is true. It only guarantees that every factual claim points at
 a dated source a reader can follow.

@@ -4,47 +4,78 @@ import TemplateCard from '../../components/TemplateCard.astro';
 import CatalogBar from '../../components/CatalogBar.astro';
 import EmptyState from '../../components/EmptyState.astro';
 import Notice from '../../components/Notice.astro';
-import { templates, allSoftware } from '../../data/templates';
+import ClaudeSteps from '../../components/ClaudeSteps.astro';
+import { templates, allWorksWith, freeTemplates } from '../../data/templates';
+import { membership, formatAmount, formatPkr } from '../../data/offers';
 
 const allDemo = templates.every((t) => t.status === 'demo');
 const sorted = [...templates].sort((a, b) => a.order - b.order);
+const free = freeTemplates[0];
+const premiumCount = templates.filter((t) => t.access === 'premium').length;
+const prices = templates.map((t) => t.price).filter((x): x is number => !!x);
+const fromPrice = prices.length ? formatPkr(Math.min(...prices)) : null;
 ---
 
 <Base
-  title="Professional Editing Templates"
-  description="A library of editing template systems for YouTube: timelines, lower thirds, charts, maps and titles, organised by category, format, style and software."
+  title="Claude Editing Templates"
+  description="Video styles packaged for Claude. Pick a style, bring your topic, and Claude writes, storyboards and builds the scenes. One template is free to try."
 >
   <section class="page-head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Templates</span>
-      </nav>
-      <h1>Editing <span class="grad">templates</span></h1>
-      <p class="lede">
-        Template systems built around how research-led videos are actually cut. Filter by category,
-        format or the software you edit in.
-      </p>
+    <div class="wrap tl-head">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Templates</span>
+        </nav>
+        <h1>Claude editing <span class="grad">templates</span></h1>
+        <p class="lede">
+          Video styles packaged for Claude. Pick a style, bring your topic, and Claude writes the script, storyboards it
+          and builds the scenes. You review and publish.
+        </p>
+        <p class="tl-price">
+          Buy only the styles you want{fromPrice ? `, from ${fromPrice} each, paid once` : ''}. Or get all {premiumCount} premium
+          styles with Premium Membership{formatAmount(membership) ? ` (${formatAmount(membership)} for ${membership.termMonths} months)` : ''}.
+        </p>
+        <div class="tl-cta">
+          {
+            free && (
+              <a class="btn btn--primary" href={`/templates/${free.slug}/`}>
+                Try {free.name} free <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            )
+          }
+          <a class="btn btn--ghost" href="#styles">Browse all styles</a>
+          <a class="btn btn--ghost" href="/access/" data-member-text="✓ You’re a Premium Member: all styles unlocked" data-member-href="#styles">Get all {premiumCount} with Premium Membership</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="wrap" data-catalog data-noun="template" style="padding-bottom: 80px">
+  <section class="wrap" style="padding-bottom: 48px">
+    <ClaudeSteps />
+  </section>
+
+  <section class="wrap" id="styles" data-catalog data-noun="template" style="padding-bottom: 80px; scroll-margin-top: 110px">
+    <div class="tl-sub">
+      <h2>Styles to make your own</h2>
+    </div>
     {
       allDemo && (
         <div style="margin-bottom: 20px">
           <Notice>
-            <strong>Demonstration library.</strong> These entries describe the planned template range.
-            Previews are illustrations, not screenshots, and software compatibility, included assets and
-            file formats are indicative until each template is published.
+            <strong>Demonstration library.</strong> These entries describe the planned range of Claude templates.
+            Previews are illustrations, and requirements, contents and storyboards are indicative until each template
+            is published.
           </Notice>
         </div>
       )
     }
 
     <CatalogBar
-      placeholder="Search templates, e.g. “timeline” or “captions”"
+      placeholder="Search styles, e.g. “map” or “shorts”"
       selects={[
-        { key: 'software', label: 'Software', options: allSoftware },
+        { key: 'access', label: 'Access', options: ['Free', 'Premium'] },
         { key: 'format', label: 'Format', options: ['Long-form', 'Shorts', 'Both'] },
+        ...(allWorksWith.length > 1 ? [{ key: 'works', label: 'Works with', options: allWorksWith }] : []),
       ]}
     />
 
@@ -53,7 +84,7 @@ const sorted = [...templates].sort((a, b) => a.order - b.order);
     </div>
 
     <EmptyState title="No template matches those filters">
-      Try a different software or category, or clear the filters to see the whole library.
+      Try a different format or category, or clear the filters to see the whole library.
     </EmptyState>
   </section>
 
@@ -61,3 +92,22 @@ const sorted = [...templates].sort((a, b) => a.order - b.order);
     import '../../scripts/catalog.ts';
   </script>
 </Base>
+
+<style>
+  .tl-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  .tl-price {
+    margin-top: 14px;
+    color: var(--ink-soft);
+    max-width: 62ch;
+  }
+  .tl-sub h2 {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+</style>

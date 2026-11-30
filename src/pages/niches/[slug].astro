@@ -3,7 +3,6 @@ import Base from '../../layouts/Base.astro';
 import Glyph from '../../components/Glyph.astro';
 import Notice from '../../components/Notice.astro';
 import TemplateCard from '../../components/TemplateCard.astro';
-import AccessPanel from '../../components/AccessPanel.astro';
 import EvidenceLegend from '../../components/EvidenceLegend.astro';
 import { niches } from '../../data/niches';
 import { categoryBySlug } from '../../data/categories';
@@ -26,8 +25,7 @@ const toc = [
   { id: 'introduction', title: 'Introduction' },
   ...niche.sections.map((s) => ({ id: s.id, title: s.title })),
   { id: 'evidence', title: 'Research and evidence' },
-  { id: 'templates', title: 'Relevant editing templates' },
-  { id: 'access', title: 'Access' },
+  { id: 'templates', title: 'Make it with a template' },
 ];
 
 const counts = niche.sections
@@ -64,6 +62,7 @@ const schema = {
               <span class="pill"><span class="dot" />Published</span>
             )
           }
+          <span class="pill pill--free"><span class="dot" />Free to read</span>
           <span class="pill">
             Research date: {niche.researchDate ? <time datetime={niche.researchDate}>{niche.researchDate}</time> : 'not yet recorded'}
           </span>
@@ -155,18 +154,22 @@ const schema = {
         </section>
 
         <section id="templates" class="nd-sec">
-          <h2><span class="nd-num">{String(niche.sections.length + 3).padStart(2, '0')}</span>Relevant editing templates</h2>
+          <h2><span class="nd-num">{String(niche.sections.length + 3).padStart(2, '0')}</span>Make it with a template</h2>
+          <p class="nd-next">
+            Like this niche? Pick a Claude editing template that suits it. Claude writes the script, storyboards it and
+            builds the scenes in that style. Buy just the one you want, or get every style with Premium Membership.
+          </p>
           {
             related.length ? (
               <div class="card-grid">{related.map((t, i) => <TemplateCard template={t!} i={i} />)}</div>
             ) : (
-              <p class="muted">No templates are matched to this niche yet. <a class="textlink" href="/templates/">Browse the library</a>.</p>
+              <p class="muted">No templates are matched to this niche yet.</p>
             )
           }
-        </section>
-
-        <section id="access" class="nd-sec">
-          <AccessPanel kind="niche" name={niche.title} demo={demo} />
+          <div class="nd-cta">
+            <a class="btn btn--primary" href="/templates/">See all templates <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="/niches/">Explore more niches</a>
+          </div>
         </section>
       </div>
     </div>
@@ -274,6 +277,18 @@ const schema = {
     font-size: 0.74rem;
     letter-spacing: 0.1em;
     color: hsl(var(--hue), 85%, 74%);
+  }
+  .nd-next {
+    color: var(--ink-soft);
+    max-width: 68ch;
+  }
+  .nd-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .pill--free {
+    color: #58e0b0;
   }
   .nd-intro {
     font-size: 1.15rem;

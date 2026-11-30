@@ -72,22 +72,47 @@ export interface Category {
   sourcingNote?: string;
 }
 
+/** A worked example: a topic and the storyboard beats the template produced for it. */
+export interface TemplateExample {
+  topic: string;
+  beats: string[];
+}
+
+/**
+ * A Claude editing template: a video style packaged so Claude can turn the
+ * member's own topic into a script, a storyboard and finished scenes in that
+ * style. Not a project file for editing software.
+ */
 export interface Template {
   slug: string;
   name: string;
+  /** One line that sums up the look, e.g. "Documents and dates that build a case". */
+  tagline: string;
   description: string;
   categories: string[]; // Category.slug
   format: 'Long-form' | 'Shorts' | 'Both';
+  /** Look label, e.g. "Investigative", "Archival". */
   style: string;
-  intendedUse: string;
-  /** Software the template is planned for. Final list confirmed at publication. */
-  software: string[];
+  /** The kind of video it suits best. */
+  bestFor: string;
+  /** free = any signed-in account can download it; premium = bought on its own, or included in Premium Membership. */
+  access: 'free' | 'premium';
+  /** Price in PKR to buy this one template for good. Premium templates only; missing = not sold on its own yet. */
+  price?: number;
+  /** Where it runs, e.g. ["Claude Code"]. */
+  worksWith: string[];
+  /** What the member needs, e.g. "A paid Claude plan". */
+  needs: string[];
+  /** What is in the download, e.g. "Claude skill (SKILL.md)". */
   includes: string[];
-  fileFormats: string[];
+  /** Optional worked example shown publicly. */
+  example?: TemplateExample;
+  /** Optional preview clip made with the template: an https:// URL or a site path. */
+  video?: string;
   status: RecordStatus;
-  /** Visual preset for the generated preview. */
   /** Real preview image: an https:// URL or a site path. Replaces the drawn illustration. */
   image?: string;
+  /** Drawn illustration used when there is no image. */
   preview: 'timeline' | 'lowerthird' | 'map' | 'docu' | 'counter' | 'split' | 'caption' | 'chart' | 'title';
   hue: number;
   order: number;

@@ -1,4 +1,7 @@
 /** Site-wide progressive enhancement: reveals, card tilt, nav. */
+import { syncNav } from './session';
+
+syncNav();
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;

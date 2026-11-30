@@ -1,0 +1,598 @@
+---
+import Base from '../../layouts/Base.astro';
+import Notice from '../../components/Notice.astro';
+---
+
+<Base title="Your account" description="Sign in to Utube Radar to see your purchases and download your files." noindex>
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Account</span>
+      </nav>
+      <h1 data-acct-title>Your <span class="grad">account</span></h1>
+    </div>
+  </section>
+
+  <section class="wrap acct" data-acct>
+    <!-- Loading -->
+    <div class="acct__state" data-state="loading">
+      <p class="muted mono">Checking your session…</p>
+    </div>
+
+    <!-- Feature off -->
+    <div class="acct__state" data-state="off" hidden>
+      <Notice tone="info">
+        <strong>Accounts are not open yet.</strong> Sign-in and the Premium Member library switch on once purchases
+        open. <a class="textlink" href="/access/">See how access will work</a>.
+      </Notice>
+    </div>
+
+    <!-- Signed out -->
+    <div class="acct__state acct__grid" data-state="signin" hidden>
+      <form class="acct__card glass" data-signin novalidate>
+        <ol class="acct__how mono" aria-label="How sign-in works">
+          <li class="is-on">1 · Your email</li>
+          <li>2 · 6-digit code</li>
+          <li>3 · Signed in</li>
+        </ol>
+        <h2>Sign in or create an account</h2>
+        <p class="muted">
+          No password needed. Enter your email and we’ll send you a 6-digit code. New here? The same step creates
+          your account.
+        </p>
+        <label class="field">
+          <span class="visually-hidden">Email address</span>
+          <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+        </label>
+        <button class="btn btn--primary" type="submit">Send my sign-in code</button>
+        <p class="acct__msg" data-msg role="status" aria-live="polite"></p>
+      </form>
+      <aside class="acct__side">
+        <h3>What your account holds</h3>
+        <ul>
+          <li>Your Premium Membership status and term dates</li>
+          <li>Downloads of the whole library while your term is active</li>
+          <li>Your payment history</li>
+        </ul>
+        <p class="muted">
+          Utube Radar is self-service: your account is for access and downloads, not support.{' '}
+          <a class="textlink" href="/faq/">Read the FAQ</a>.
+        </p>
+      </aside>
+    </div>
+
+    <!-- Email sent -->
+    <div class="acct__state" data-state="sent" hidden>
+      <form class="acct__card glass" data-code novalidate>
+        <ol class="acct__how mono" aria-label="How sign-in works">
+          <li class="is-done">1 · Your email</li>
+          <li class="is-on">2 · 6-digit code</li>
+          <li>3 · Signed in</li>
+        </ol>
+        <h2>Enter the code we emailed you</h2>
+        <p class="muted">
+          We sent a 6-digit code to <strong data-sent-to></strong>. It works once and expires in 15 minutes.
+          Can’t see it? Check spam or promotions.
+        </p>
+        <label class="field acct__codefield">
+          <span class="visually-hidden">6-digit code</span>
+          <input
+            name="code"
+            inputmode="numeric"
+            autocomplete="one-time-code"
+            pattern="[0-9]*"
+            maxlength="7"
+            placeholder="••••••"
+            required
+            data-code-input
+          />
+        </label>
+        <button class="btn btn--primary" type="submit">Sign in</button>
+        <p class="acct__msg" data-code-msg role="status" aria-live="polite"></p>
+        <p class="muted acct__alt">You can also tap the “Sign in” button in the email.</p>
+        <p class="acct__dev" data-dev hidden>
+          Local testing (no email is sent here): your code is <strong class="mono" data-dev-code></strong> ·
+          <a class="textlink" data-dev-link href="#">or open the sign-in link</a>
+        </p>
+        <div class="acct__codebtns">
+          <button class="textlink acct__linkbtn" type="button" data-resend>Send a new code</button>
+          <button class="textlink acct__linkbtn" type="button" data-again>Use a different email</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Signed in -->
+    <div class="acct__state" data-state="in" hidden>
+      <div class="acct__bar glass">
+        <div>
+          <span class="mono muted">Signed in as</span>
+          <strong data-email></strong>
+        </div>
+        <button class="btn btn--ghost btn--sm" type="button" data-logout>Sign out</button>
+      </div>
+
+      <h2 class="acct__h">Your downloads</h2>
+      <div data-library>
+        <p class="muted mono">Loading your library…</p>
+      </div>
+
+      <h2 class="acct__h">Premium Membership</h2>
+      <div class="mcard glass" data-mcard></div>
+
+      <h2 class="acct__h">Payments</h2>
+      <div data-claims></div>
+      <div data-purchases></div>
+      <p class="acct__admin" data-admin hidden><a class="textlink" href="/admin/">Review payments</a></p>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { getStatus, getMe, postJson, message, fmtDate, type Me } from '../../scripts/session';
+
+  const root = document.querySelector<HTMLElement>('[data-acct]')!;
+  const show = (state: string) =>
+    root.querySelectorAll<HTMLElement>('[data-state]').forEach((el) => (el.hidden = el.dataset.state !== state));
+  const params = new URLSearchParams(location.search);
+  const next = params.get('next') && /^\/(?!\/)[a-z0-9/_?=:.%-]*$/i.test(params.get('next')!) ? params.get('next')! : '/account/';
+
+  const esc = (s: string) =>
+    s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const size = (n: number) => (n > 1e6 ? `${(n / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1e3))} KB`);
+
+  async function renderLibrary() {
+    const box = root.querySelector<HTMLElement>('[data-library]')!;
+    try {
+      const r = await fetch('/api/library', { credentials: 'same-origin' });
+      const data = (await r.json()) as {
+        ok: boolean;
+        storage: boolean;
+        items: { type: string; slug: string; title: string; files: { name: string; size: number }[]; demo?: boolean }[];
+      };
+      if (!data.ok) throw new Error();
+      if (!data.items.length) {
+        box.innerHTML = `<div class="acct__empty glass"><p>No templates yet. Explore the niches, then buy the template that fits the videos you want to make. Templates you buy, and free ones, appear here to download.</p>
+          <div class="acct__emptybtns"><a class="btn btn--primary btn--sm" href="/niches/">Explore niches</a> <a class="btn btn--ghost btn--sm" href="/templates/">Browse templates</a></div></div>`;
+        return;
+      }
+      box.innerHTML = `<ul class="lib">${data.items
+        .map((it) => {
+          const href = `/${it.type === 'niche' ? 'niches' : 'templates'}/${it.slug}/`;
+          const files = it.files.length
+            ? `<ul class="lib__files">${it.files
+                .map(
+                  (f) =>
+                    `<li><a class="textlink" href="/api/download?type=${it.type}&slug=${encodeURIComponent(it.slug)}&file=${encodeURIComponent(f.name)}">${esc(f.name)}</a> <span class="mono muted">${size(f.size)}</span></li>`,
+                )
+                .join('')}</ul>`
+            : `<p class="muted lib__none">${
+                it.demo
+                  ? 'Yours. This is still a demonstration record, so there are no files yet; they appear here when it is published.'
+                  : data.storage
+                    ? 'Files for this item are being prepared.'
+                    : 'Downloads are not switched on yet.'
+              }</p>`;
+          return `<li class="lib__item glass"><span class="mono lib__type">${it.type}</span><a class="lib__title" href="${href}">${esc(it.title)}</a>${files}</li>`;
+        })
+        .join('')}</ul>`;
+    } catch {
+      box.innerHTML = `<p class="muted">Your library could not be loaded. Refresh to try again.</p>`;
+    }
+  }
+
+  function renderMembership(m: Me['membership'], claims: NonNullable<Me['claims']>) {
+    const box = root.querySelector<HTMLElement>('[data-mcard]')!;
+    const pending = claims.find((c) => c.status === 'pending' && c.item === 'membership');
+    const review = pending
+      ? `<p class="mcard__review"><strong>Payment under review:</strong> ${esc(pending.method)} transaction <span class="mono">${esc(pending.reference)}</span>. Your term starts when it is confirmed.</p>`
+      : '';
+    if (m?.active && m.current) {
+      const left = Math.max(0, Math.ceil((new Date(m.current.end).getTime() - Date.now()) / 86_400_000));
+      const queued = m.queued.length
+        ? `<p class="muted">Next term already paid: ${fmtDate(m.queued[0].start)} to ${fmtDate(m.queued[m.queued.length - 1].end)}.</p>`
+        : '';
+      box.innerHTML = `<div class="mcard__row"><span class="mstat mstat--on">Premium Member</span><span class="mono muted">${left} day${left === 1 ? '' : 's'} left</span></div>
+        <p class="mcard__dates"><span>Started <strong>${fmtDate(m.current.start)}</strong></span><span>Ends <strong>${fmtDate(m.current.end)}</strong></span></p>
+        ${queued}${review}
+        ${pending ? '' : `<p class="muted">Everything is unlocked until ${fmtDate(m.paidThrough ?? m.current.end)}. Renewing early is optional: <a class="textlink" href="/pay/">pay for the next term</a> and it starts when this one ends.</p>`}`;
+    } else if (m?.current) {
+      box.innerHTML = `<div class="mcard__row"><span class="mstat">Starts soon</span></div>
+        <p class="mcard__dates"><span>Starts <strong>${fmtDate(m.current.start)}</strong></span><span>Ends <strong>${fmtDate(m.current.end)}</strong></span></p>${review}`;
+    } else {
+      box.innerHTML = pending
+        ? `<div class="mcard__row"><span class="mstat mstat--wait">Awaiting confirmation</span></div>${review}`
+        : `<div class="mcard__row"><span class="mstat mstat--off">Not a Premium Member</span></div>
+        <p class="muted">Optional. Buy templates one at a time, or get every premium template for 4 months with Premium Membership.</p>
+        <a class="btn btn--ghost btn--sm" href="/access/">See Premium Membership</a>`;
+    }
+  }
+
+  function renderClaims(list: NonNullable<Me['claims']>) {
+    const box = root.querySelector<HTMLElement>('[data-claims]')!;
+    const open = list.filter((c) => c.status !== 'approved');
+    if (!open.length) return;
+    const label: Record<string, string> = { pending: 'Under review', rejected: 'Not confirmed', refunded: 'Refunded' };
+    box.innerHTML = `<table class="ptable"><thead><tr><th>Submitted</th><th>Payment</th><th>Status</th></tr></thead><tbody>${open
+      .map(
+        (c) =>
+          `<tr><td class="mono">${fmtDate(c.submittedAt)}</td><td><strong>${esc(c.itemName)}</strong><br>${esc(c.method)} · <span class="mono">${esc(c.reference)}</span></td><td><span class="ptag ptag--${esc(c.status)}">${esc(label[c.status] ?? c.status)}</span>${
+            c.reason ? `<br><span class="muted">${esc(c.reason)}</span>` : ''
+          }${c.status === 'rejected' ? ` <a class="textlink" href="/pay/?item=${encodeURIComponent(c.item)}">Submit again</a>` : ''}${
+            c.status === 'pending' ? ` <a class="textlink" href="/pay/?item=${encodeURIComponent(c.item)}">Status</a>` : ''
+          }</td></tr>`,
+      )
+      .join('')}</tbody></table>`;
+  }
+
+  function renderPurchases(list: NonNullable<Me['payments']>) {
+    const box = root.querySelector<HTMLElement>('[data-purchases]')!;
+    if (!list.length) {
+      if (!root.querySelector('[data-claims]')!.innerHTML) box.innerHTML = `<p class="muted">No payments yet.</p>`;
+      return;
+    }
+    box.innerHTML = `<table class="ptable"><thead><tr><th>Confirmed</th><th>Membership term</th><th>Status</th></tr></thead><tbody>${list
+      .map(
+        (p) =>
+          `<tr><td class="mono">${fmtDate(p.paidAt)}</td><td>${p.start ? `${fmtDate(p.start)} – ${fmtDate(p.end)}` : '<span class="muted">—</span>'}</td><td><span class="ptag ptag--${esc(p.status)}">${esc(p.status)}</span></td></tr>`,
+      )
+      .join('')}</tbody></table>`;
+  }
+
+  async function init() {
+    const [status, me] = await Promise.all([getStatus(), getMe()]);
+    if (me.user) {
+      root.querySelector('[data-email]')!.textContent = me.user.email;
+      renderMembership(me.membership, me.claims ?? []);
+      renderClaims(me.claims ?? []);
+      renderPurchases(me.payments ?? []);
+      root.querySelector<HTMLElement>('[data-admin]')!.hidden = !me.isAdmin;
+      show('in');
+      renderLibrary();
+      return;
+    }
+    show(status.accounts ? 'signin' : 'off');
+  }
+
+  let pendingEmail = '';
+  const codeInput = root.querySelector<HTMLInputElement>('[data-code-input]')!;
+  const codeMsg = root.querySelector<HTMLElement>('[data-code-msg]')!;
+
+  async function requestCode(email: string, msg: HTMLElement): Promise<boolean> {
+    const res = await postJson<{ devLink?: string; devCode?: string }>('/api/auth/request', { email, next });
+    if (!res.ok) {
+      msg.textContent = message(res.error);
+      return false;
+    }
+    pendingEmail = email;
+    root.querySelector('[data-sent-to]')!.textContent = email;
+    const dev = root.querySelector<HTMLElement>('[data-dev]')!;
+    dev.hidden = !res.devCode;
+    if (res.devCode) {
+      root.querySelector('[data-dev-code]')!.textContent = res.devCode;
+      root.querySelector<HTMLAnchorElement>('[data-dev-link]')!.href = res.devLink ?? '#';
+    }
+    return true;
+  }
+
+  root.querySelector<HTMLFormElement>('[data-signin]')!.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget as HTMLFormElement;
+    const btn = form.querySelector('button')!;
+    const msg = form.querySelector<HTMLElement>('[data-msg]')!;
+    const email = (form.elements.namedItem('email') as HTMLInputElement).value.trim();
+    if (!email) {
+      msg.textContent = 'Enter your email address.';
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    msg.textContent = '';
+    const ok = await requestCode(email, msg);
+    btn.disabled = false;
+    btn.textContent = 'Send my sign-in code';
+    if (!ok) return;
+    codeInput.value = '';
+    codeMsg.textContent = '';
+    show('sent');
+    codeInput.focus();
+  });
+
+  async function submitCode() {
+    const code = codeInput.value.replace(/\D/g, '');
+    if (code.length !== 6) {
+      codeMsg.textContent = 'The code has 6 digits.';
+      return;
+    }
+    const btn = root.querySelector<HTMLButtonElement>('[data-code] button[type=submit]')!;
+    btn.disabled = true;
+    btn.textContent = 'Signing in…';
+    codeMsg.textContent = '';
+    const res = await postJson('/api/auth/code', { email: pendingEmail, code });
+    if (res.ok) {
+      location.href = next;
+      return;
+    }
+    btn.disabled = false;
+    btn.textContent = 'Sign in';
+    codeMsg.textContent = message(res.error);
+    codeInput.select();
+  }
+  root.querySelector<HTMLFormElement>('[data-code]')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    submitCode();
+  });
+  // Pasting or typing all six digits signs in straight away.
+  codeInput.addEventListener('input', () => {
+    if (codeInput.value.replace(/\D/g, '').length === 6) submitCode();
+  });
+  root.querySelector('[data-resend]')!.addEventListener('click', async () => {
+    codeMsg.textContent = 'Sending a new code…';
+    if (await requestCode(pendingEmail, codeMsg)) codeMsg.textContent = 'A new code is on its way. The old one no longer works.';
+    codeInput.value = '';
+    codeInput.focus();
+  });
+
+  root.querySelector('[data-again]')!.addEventListener('click', () => show('signin'));
+  root.querySelector('[data-logout]')!.addEventListener('click', async () => {
+    await postJson('/api/auth/logout', {});
+    location.href = '/';
+  });
+
+  init();
+</script>
+
+<style>
+  .acct__emptybtns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .acct {
+    padding-bottom: 90px;
+    min-height: 40vh;
+  }
+  .acct__state[hidden] {
+    display: none;
+  }
+  .acct__grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(24px, 5vw, 64px);
+    align-items: start;
+  }
+  .acct__card {
+    display: grid;
+    gap: 16px;
+    padding: clamp(24px, 4vw, 40px);
+    max-width: 560px;
+  }
+  .acct__card h2 {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .acct__msg {
+    min-height: 1.4em;
+    color: var(--ev-estimate);
+    font-size: 0.92rem;
+  }
+  .acct__side {
+    display: grid;
+    gap: 14px;
+    padding-top: 8px;
+  }
+  .acct__side ul {
+    display: grid;
+    gap: 8px;
+    color: var(--ink-soft);
+  }
+  .acct__side li {
+    padding-left: 18px;
+    position: relative;
+  }
+  .acct__side li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 8px;
+    height: 1.5px;
+    background: var(--accent-hi);
+  }
+  .acct__how {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .acct__how .is-on {
+    color: var(--accent-hi);
+  }
+  .acct__how .is-done {
+    color: var(--ev-verified);
+  }
+  .acct__codefield input {
+    font-family: var(--font-mono);
+    font-size: 1.8rem;
+    letter-spacing: 0.5em;
+    text-align: center;
+  }
+  .acct__alt {
+    font-size: 0.85rem;
+  }
+  .acct__dev {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px dashed var(--line-strong);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+  .acct__dev[hidden] {
+    display: none;
+  }
+  .acct__codebtns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  .acct__linkbtn {
+    justify-self: start;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid rgba(240, 170, 255, 0.35);
+    padding: 0;
+    cursor: pointer;
+  }
+  .acct__bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 18px 22px;
+    border-radius: 18px;
+  }
+  .acct__bar div {
+    display: grid;
+    gap: 2px;
+  }
+  .acct__h {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin: 40px 0 16px;
+  }
+  .acct :global(.acct__empty) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 22px;
+    border-radius: 18px;
+    color: var(--ink-soft);
+  }
+  .acct :global(.lib) {
+    display: grid;
+    gap: 12px;
+  }
+  .acct :global(.lib__item) {
+    display: grid;
+    gap: 8px;
+    padding: 18px 22px;
+    border-radius: 16px;
+  }
+  .acct :global(.lib__type) {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.66rem;
+    color: var(--accent-hi);
+  }
+  .acct :global(.lib__title) {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+  }
+  .acct :global(.lib__files) {
+    display: grid;
+    gap: 6px;
+  }
+  .acct :global(.ptable) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .acct :global(.ptable th) {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 400;
+    padding: 0 12px 10px 0;
+  }
+  .acct :global(.ptable td) {
+    padding: 12px 12px 12px 0;
+    border-top: 1px solid var(--line);
+  }
+  .acct :global(.ptag) {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .acct :global(.ptag--active) {
+    color: var(--ev-verified);
+  }
+  .acct :global(.ptag--upcoming) {
+    color: var(--accent-hi);
+  }
+  .mcard {
+    display: grid;
+    gap: 12px;
+    justify-items: start;
+    padding: 20px 22px;
+    border-radius: 18px;
+  }
+  .acct :global(.mcard__row) {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .acct :global(.mstat) {
+    padding: 3px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .acct :global(.mstat--on) {
+    color: var(--ev-verified);
+    border-color: rgba(88, 224, 176, 0.45);
+  }
+  .acct :global(.mstat--wait) {
+    color: var(--ev-estimate);
+    border-color: rgba(255, 196, 92, 0.45);
+  }
+  .acct :global(.mcard__review) {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 196, 92, 0.35);
+    background: rgba(255, 196, 92, 0.06);
+    color: var(--ink-soft);
+    font-size: 0.93rem;
+  }
+  .acct :global(.ptag--pending) {
+    color: var(--ev-estimate);
+  }
+  .acct :global(.ptable + .ptable) {
+    margin-top: 18px;
+  }
+  .acct__admin {
+    margin-top: 24px;
+  }
+  .acct__admin[hidden] {
+    display: none;
+  }
+  .acct :global(.mstat--off) {
+    color: var(--muted);
+  }
+  .acct :global(.mcard__dates) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 28px;
+    color: var(--ink-soft);
+  }
+  @media (max-width: 860px) {
+    .acct__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,54 +1,150 @@
 ---
 /**
- * Access call-to-action for a niche or template.
- * Renders an honest "not connected" state until a real AccessProvider exists.
+ * Buy box on a template page.
+ *   - Free template: sign in and download.
+ *   - Premium template: buy this one for good at its own price, or get every
+ *     premium template with Premium Membership.
+ * Owners, active Premium Members and people with a payment under review see
+ * that instead of a price.
  */
-import { commerceLive } from '../lib/access';
+import { membership, formatAmount, formatPkr } from '../data/offers';
 
 interface Props {
-  kind: 'niche' | 'template';
+  slug: string;
   name: string;
   demo: boolean;
+  free?: boolean;
+  /** PKR price of this template on its own; missing = not sold singly yet. */
+  price?: number;
 }
-const { kind, name, demo } = Astro.props;
+const { slug, name, demo, free = false, price } = Astro.props;
+const memberAmount = formatAmount(membership);
+const item = `template:${slug}`;
+const heading = free ? (demo ? 'Free template · demonstration record' : 'Free to try') : `Get ${name}`;
 ---
 
-<aside class="access glass" aria-labelledby="access-h">
-  <span class="eyebrow">Access</span>
-  <h2 id="access-h">{demo ? `This ${kind} is a demonstration record` : `Get “${name}”`}</h2>
+<aside class="access glass" id="buy" aria-labelledby="access-h" data-access data-slug={slug} data-item={item} data-free={free ? '1' : '0'} data-demo={demo ? '1' : '0'}>
+  <span class="eyebrow">{free ? 'Free' : 'Buy'}</span>
+  <h2 id="access-h">{heading}</h2>
+
+  <p class="access__owned" data-owned hidden></p>
 
   {
-    demo ? (
-      <p class="muted">
-        Nothing is for sale on this page. It shows the structure a published {kind} will follow.
-      </p>
-    ) : commerceLive ? (
-      <p class="muted">Choose how you would like to access this {kind}.</p>
+    free ? (
+      <div class="access__member" data-offer>
+        <div>
+          <strong>Free with an account</strong>
+          <span class="muted">
+            {demo
+              ? 'Demonstration records have no files. When published, this template is free for anyone with an account.'
+              : `No payment needed. Sign in with your email and download “${name}” from your account.`}
+          </span>
+        </div>
+        <span class="access__price">
+          <b>Free</b>
+          <small>email sign-in</small>
+        </span>
+        <a class="btn btn--primary btn--sm" href={`/account/?next=${encodeURIComponent(`/templates/${slug}/`)}`} data-free-cta>
+          Sign in to download <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
     ) : (
-      <p class="muted">Checkout is not connected yet, so this {kind} cannot be purchased at the moment.</p>
+      <div class="access__offers" data-offer>
+        <div class="access__member access__member--main">
+          <div>
+            <strong>This template</strong>
+            <span class="muted">One-time payment. “{name}” stays in your library for good.</span>
+          </div>
+          <span class="access__price">
+            {price ? <><b>{formatPkr(price)}</b><small>one-time</small></> : <b>Price TBA</b>}
+          </span>
+          {price ? (
+            <button type="button" class="btn btn--primary btn--sm" data-buy={item}>
+              Buy this template <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          ) : (
+            <span class="muted mono">Not on sale yet</span>
+          )}
+        </div>
+        <div class="access__member" data-bundle>
+          <div>
+            <strong>Or every premium template</strong>
+            <span class="muted">{membership.name}: this one and all the others, for {membership.termMonths} months.</span>
+          </div>
+          <span class="access__price">
+            {memberAmount ? <><b>{memberAmount}</b><small>per {membership.termMonths} months</small></> : <b>Price TBA</b>}
+          </span>
+          <a class="btn btn--ghost btn--sm" href="/access/">See Premium Membership</a>
+        </div>
+      </div>
     )
   }
 
   <ul class="access__list">
-    <li>You receive the {kind === 'niche' ? 'research file and its sources' : 'template files listed above'}.</li>
-    <li>You plan, produce and publish independently.</li>
-    <li>No coaching, production, consulting or support is included.</li>
-    <li>No views, earnings or results are guaranteed.</li>
+    {free ? <li>Free templates stay free. Premium templates can be bought one at a time.</li> : <li>Pay by bank transfer, Easypaisa or JazzCash. It unlocks the moment we confirm your payment, and we email you.</li>}
+    {demo && <li>This is a demonstration record: it describes a planned template and has no files yet.</li>}
+    <li>You need your own Claude account to use it.</li>
+    <li>You plan, produce and publish independently. No coaching or support is included, and no views or earnings are guaranteed.</li>
   </ul>
-
-  <div class="access__cta">
-    <a class="btn btn--primary" href="/access/">See access options <span class="arrow" aria-hidden="true">→</span></a>
-    <button class="btn btn--ghost" type="button" disabled aria-describedby="access-note">
-      {commerceLive && !demo ? 'Buy now' : 'Purchase unavailable'}
-    </button>
-  </div>
-  <p class="access__note mono" id="access-note">
-    {demo ? 'Demo record · not purchasable' : commerceLive ? '' : 'Payments not yet connected'}
-  </p>
 </aside>
+
+<script>
+  import { getMe, goToPayment, fmtDate } from '../scripts/session';
+
+  for (const panel of document.querySelectorAll<HTMLElement>('[data-access]')) {
+    const { slug, item } = panel.dataset;
+    const free = panel.dataset.free === '1';
+    const owned = panel.querySelector<HTMLElement>('[data-owned]')!;
+    const offer = panel.querySelector<HTMLElement>('[data-offer]')!;
+    const buy = panel.querySelector<HTMLButtonElement>('[data-buy]');
+    buy?.addEventListener('click', () => {
+      buy.disabled = true;
+      goToPayment(item);
+    });
+
+    getMe().then((me) => {
+      const say = (html: string) => {
+        owned.innerHTML = html;
+        owned.hidden = false;
+      };
+      if (free) {
+        const cta = panel.querySelector<HTMLAnchorElement>('[data-free-cta]');
+        if (cta && me.user) {
+          cta.href = '/account/';
+          cta.firstChild!.textContent = 'Download from your account ';
+        }
+        if (me.library?.some((r) => r.type === 'template' && r.slug === slug)) {
+          say('This free template is in your library. <a class="textlink" href="/account/">Download it from your account</a>.');
+          offer.hidden = true;
+        }
+        return;
+      }
+      if (me.owned?.includes(slug!)) {
+        say('You own this template. <a class="textlink" href="/account/">Download it from your account</a>.');
+        offer.hidden = true;
+        return;
+      }
+      if (me.claims?.some((c) => c.item === item && c.status === 'pending')) {
+        say(`Your payment for this template is being checked. <a class="textlink" href="/pay/?item=${encodeURIComponent(item!)}">See its status</a>.`);
+        offer.hidden = true;
+        return;
+      }
+      const m = me.membership;
+      if (me.user && m?.active && m.current) {
+        say(
+          `You are a Premium Member until ${fmtDate(m.paidThrough ?? m.current.end)}: this template is included. <a class="textlink" href="/account/">Download it from your account</a>.`,
+        );
+        // Members can still buy it to keep after the term ends; the membership offer is pointless to them.
+        panel.querySelector<HTMLElement>('[data-bundle]')!.hidden = true;
+        if (buy) buy.firstChild!.textContent = 'Buy to keep it for good ';
+      }
+    });
+  }
+</script>
 
 <style>
   .access {
+    scroll-margin-top: 100px;
     display: grid;
     gap: 16px;
     padding: clamp(24px, 4vw, 40px);
@@ -60,11 +156,62 @@ const { kind, name, demo } = Astro.props;
   .access h2 {
     font-size: clamp(1.5rem, 3vw, 2.1rem);
   }
+  .access__offers {
+    display: grid;
+    gap: 10px;
+  }
+  .access__member {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 18px;
+    align-items: center;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--line-strong);
+    background: rgba(255, 255, 255, 0.03);
+  }
+  .access__member--main {
+    border-color: rgba(214, 70, 255, 0.55);
+    background: rgba(214, 70, 255, 0.08);
+  }
+  .access__member > div {
+    display: grid;
+    gap: 3px;
+  }
+  .access__member span.muted {
+    font-size: 0.88rem;
+  }
+  .access__price {
+    display: grid;
+    justify-items: end;
+    line-height: 1.2;
+  }
+  .access__price b {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+  .access__price small {
+    font-size: 0.74rem;
+    color: var(--muted);
+  }
+  .access__owned {
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(88, 224, 176, 0.35);
+    background: rgba(88, 224, 176, 0.06);
+  }
+  .access__owned[hidden],
+  .access__offers[hidden],
+  .access__member[hidden] {
+    display: none;
+  }
   .access__list {
     display: grid;
     gap: 8px;
     color: var(--ink-soft);
-    font-size: 0.95rem;
+    font-size: 0.93rem;
   }
   .access__list li {
     padding-left: 22px;
@@ -79,16 +226,13 @@ const { kind, name, demo } = Astro.props;
     height: 1.5px;
     background: var(--accent-hi);
   }
-  .access__cta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 6px;
-  }
-  .access__note {
-    color: var(--ev-estimate);
-    text-transform: uppercase;
-    font-size: 0.66rem;
-    letter-spacing: 0.12em;
+  @media (max-width: 640px) {
+    .access__member {
+      grid-template-columns: 1fr auto;
+    }
+    .access__member .btn,
+    .access__member > .mono {
+      grid-column: 1 / -1;
+    }
   }
 </style>

@@ -1,27 +1,40 @@
 ---
 import Base from '../layouts/Base.astro';
-import { allSoftware } from '../data/templates';
+import { membership, formatAmount } from '../data/offers';
+const amount = formatAmount(membership);
 
 const faqs: { q: string; a: string }[] = [
   {
     q: 'What is Utube Radar?',
-    a: 'Utube Radar is a self-service platform that provides curated, research-led YouTube niches and professional editing templates. You choose the resources you want and use them to build your own content independently.',
+    a: 'Utube Radar is a self-service platform. You explore curated, research-led YouTube niches for free, and when you find one you want to make, you buy the Claude editing template that fits it. You then build your content independently.',
   },
   {
-    q: 'What are premium YouTube niches?',
-    a: 'A premium niche is a clearly defined content opportunity that has been selected, framed and broken down for you, instead of a bare topic or keyword. “Premium” describes the care taken in curation and research. It is not a prediction of how any channel will perform.',
+    q: 'Is the niche research free?',
+    a: 'Yes. Every niche page is free to read, with no account needed. A niche is a clearly defined content opportunity that has been selected, framed and broken down for you, instead of a bare topic or keyword. It is not a prediction of how any channel will perform.',
   },
   {
     q: 'What information is included with each niche?',
     a: 'Where applicable: a niche overview, target audience, sub-niche breakdown, content opportunities, format recommendations, a competition assessment, audience demand indicators, monetisation considerations, relevant examples, and the research date with supporting sources. Every statement is labelled as verified, an estimate, an editorial assessment or pending, so you can see what is fact and what is judgement.',
   },
   {
-    q: 'What editing templates are available?',
-    a: 'The library is organised by content category, video format, editing style, software and intended use. It covers systems such as timelines, sourced lower thirds, animated charts, maps, archive treatments, counters, tier structures, title sequences and vertical captions. The entries currently shown are demonstration records describing the planned range.',
+    q: 'What is a Claude editing template?',
+    a: 'A video style packaged for Claude: a Claude skill, a scene library, style reference frames and a step-by-step walkthrough. You load it into Claude, give it your topic, and Claude writes the script, storyboards it and builds the scenes in that style. You review, adjust and publish. It is not a project file for Premiere Pro, After Effects or other editing software.',
   },
   {
-    q: 'Which editing software is supported?',
-    a: `Compatibility is listed on each template’s page, because it differs from template to template. The planned range targets ${allSoftware.join(', ')}. These are indicative until each template is published, so check the individual page before you rely on it.`,
+    q: 'What do I need to use one?',
+    a: 'Your own Claude account (each template page lists the plan and tools it needs, for example Claude Code) and a computer that meets the listed requirements. A Claude subscription is not included, and setup help is not provided.',
+  },
+  {
+    q: 'Is there a free template?',
+    a: 'Yes. Templates marked Free can be downloaded by anyone with a Utube Radar account, at no cost. Every other template has its own price: you buy it once and keep it. Premium Membership includes all of them.',
+  },
+  {
+    q: 'How do I buy a template?',
+    a: 'Open the template, press Buy, and sign in with your email. You pay its price once by bank transfer, Easypaisa or JazzCash and enter the transaction ID on the payment page. Once we have matched it to our statement, the template is in your account to download for good, and we email you.',
+  },
+  {
+    q: 'How does Premium Membership work?',
+    a: `Premium Membership is the all-templates option, sold in ${membership.termMonths}-month terms${amount ? ` at ${amount} each` : ''}. You pay the same way. Once we have matched your payment, your term starts and ends exactly ${membership.termMonths} calendar months later. During the term you can download every published premium template from your account. It does not renew automatically: when the term ends, access stops until you pay for another one. If you pay again before your term ends, the new term starts the moment the current one finishes.`,
   },
   {
     q: 'Does Utube Radar provide coaching?',
@@ -33,7 +46,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Does Utube Radar provide customer support?',
-    a: 'No. The platform is self-service and does not offer ongoing customer support or technical assistance, including help installing or using editing software. Each resource is described in detail up front so you can decide whether it suits you before you access it.',
+    a: 'No. The platform is self-service and does not offer ongoing customer support or technical assistance, including help installing or using Claude or other software. Each resource is described in detail up front so you can decide whether it suits you before you access it.',
   },
   {
     q: 'Are YouTube earnings guaranteed?',
@@ -62,7 +75,7 @@ const schema = {
 
 <Base
   title="FAQ"
-  description="Straight answers about Utube Radar: what is included, which software is supported, and what is not provided or guaranteed."
+  description="Straight answers about Utube Radar: what is included, what a Claude editing template is, and what is not provided or guaranteed."
   schema={schema}
 >
   <section class="page-head">
@@ -91,8 +104,8 @@ const schema = {
   </section>
 
   <section class="wrap" style="padding:56px 0 90px;display:flex;flex-wrap:wrap;gap:12px">
-    <a class="btn btn--primary" href="/niches/">Explore premium niches <span class="arrow" aria-hidden="true">→</span></a>
-    <a class="btn btn--ghost" href="/access/">See access options</a>
+    <a class="btn btn--primary" href="/niches/">Explore niches free <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="btn btn--ghost" href="/templates/">Browse templates</a>
   </section>
 </Base>
 

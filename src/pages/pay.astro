@@ -1,0 +1,800 @@
+---
+import Base from '../layouts/Base.astro';
+import Notice from '../components/Notice.astro';
+import { membership, formatAmount, formatPkr } from '../data/offers';
+import { forSale } from '../data/templates';
+const amount = formatAmount(membership);
+
+// Everything that can be paid for on this page. The server re-checks the price from the catalogue.
+const items: Record<string, { name: string; amount: string; kind: 'membership' | 'template'; href: string }> = {
+  membership: { name: membership.name, amount: amount ?? '', kind: 'membership', href: '/access/' },
+};
+for (const t of forSale) items[`template:${t.slug}`] = { name: `${t.name} template`, amount: formatPkr(t.price!), kind: 'template', href: `/templates/${t.slug}/` };
+---
+
+<Base title="Checkout" description="Pay for a Utube Radar template or Premium Membership by bank transfer, Easypaisa or JazzCash." noindex>
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><a href="/templates/" data-crumb>Templates</a><span aria-hidden="true">/</span><span aria-current="page">Pay</span>
+      </nav>
+      <h1 data-title>Checkout</h1>
+      <p class="lede" data-lede>Send the payment, then tell us the transaction ID.</p>
+    </div>
+  </section>
+
+  <section class="wrap pay" data-pay data-items={JSON.stringify(items)} data-term-months={membership.termMonths}>
+    <div class="pay__state" data-state="loading">
+      <p class="muted mono">Loading payment details…</p>
+    </div>
+
+    <div class="pay__state" data-state="off" hidden>
+      <Notice>
+        <strong data-off-title>Payments are not open yet.</strong> <a class="textlink" href="/templates/">Back to the templates</a>.
+      </Notice>
+    </div>
+
+    <div class="pay__state" data-state="owned" hidden>
+      <div class="pay__done glass is-ok">
+        <span class="mstat">Already yours</span>
+        <h2 data-owned-title>You already own this template</h2>
+        <p class="muted">There is nothing to pay. Download it from your account whenever you like.</p>
+        <div class="pay__donebtns"><a class="btn btn--primary btn--sm" href="/account/">Go to your downloads</a></div>
+      </div>
+    </div>
+
+    <div class="pay__state" data-state="pending" hidden>
+      <div class="pay__done glass" data-status-card>
+        <span class="mstat" data-status-tag>Under review</span>
+        <h2 data-status-title>We are checking your payment</h2>
+        <p class="muted" data-pending-text></p>
+        <ol class="pay__track" data-track>
+          <li class="is-done">Payment sent</li>
+          <li class="is-done">Details submitted</li>
+          <li class="is-on" data-track-check>We check it against our statement</li>
+          <li data-track-member>You become a Premium Member</li>
+        </ol>
+        <p class="muted" data-status-note>
+          You can close this page. Access starts the moment we confirm the payment, and this page and your account update
+          by themselves.
+        </p>
+        <div class="pay__donebtns" data-status-btns>
+          <a class="btn btn--ghost btn--sm" href="/account/">Go to your account</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pay__state pay__grid" data-state="form" hidden>
+      <div class="pay__steps">
+        <article class="pay__card glass">
+          <span class="pay__num mono">1</span>
+          <h2>Send exactly <span class="pay__amt" data-amt></span></h2>
+          <p class="pay__for" data-for></p>
+          <p class="muted">Pick how you want to pay. Send the exact amount and keep the SMS or receipt.</p>
+          <div class="pay__tabs" role="tablist" aria-label="Payment method" data-tabs></div>
+          <dl class="pay__details" data-details></dl>
+          <div class="pay__howto">
+            <strong>How to send it</strong>
+            <ol data-howto></ol>
+          </div>
+          <p class="pay__check" data-namecheck></p>
+        </article>
+
+        <form class="pay__card glass" data-claim novalidate>
+          <span class="pay__num mono">2</span>
+          <h2>Tell us about your payment</h2>
+          <p class="muted">We match these details against our statement, then unlock your purchase.</p>
+          <input type="hidden" name="item" data-item />
+          <p class="pay__member" data-member-note hidden></p>
+
+          <label class="field">
+            <span>Paid with</span>
+            <select name="method" required data-method></select>
+          </label>
+          <label class="field">
+            <span>Transaction ID (TID)</span>
+            <input name="reference" required maxlength="64" autocomplete="off" placeholder="e.g. 041234567890" />
+            <small class="pay__hint">In the confirmation SMS or receipt. It may be called Transaction ID, TID, Trx ID or reference number.</small>
+          </label>
+          <div class="pay__row">
+            <label class="field">
+              <span>Sender name</span>
+              <input name="senderName" required maxlength="80" autocomplete="name" placeholder="Name on your account" />
+            </label>
+            <label class="field">
+              <span>Sender account / mobile no.</span>
+              <input name="senderAccount" required maxlength="40" inputmode="tel" autocomplete="off" data-sender-account />
+            </label>
+          </div>
+          <label class="field">
+            <span>Date you paid</span>
+            <input name="paidOn" type="date" required data-paid-on />
+          </label>
+
+          <div class="proof" data-proof>
+            <span class="proof__label">Payment screenshot <span class="muted">(recommended)</span></span>
+            <label class="proof__drop" data-drop>
+              <input type="file" accept="image/png,image/jpeg,image/webp,image/*" data-file class="visually-hidden" />
+              <span class="proof__empty" data-proof-empty>
+                <strong>Attach a screenshot</strong>
+                <span class="muted">Your banking app, Easypaisa or JazzCash confirmation screen. JPG or PNG.</span>
+              </span>
+              <span class="proof__has" data-proof-has hidden>
+                <img alt="Payment screenshot preview" data-preview />
+                <span class="proof__meta">
+                  <span data-proof-name></span>
+                  <button type="button" class="pay__copy" data-proof-remove>Remove</button>
+                </span>
+              </span>
+            </label>
+            <span class="muted proof__hint">Speeds up confirmation. Only our admins can see it.</span>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Submit payment for confirmation</button>
+          <p class="pay__msg" data-msg role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <aside class="pay__side">
+        <h3>What happens next</h3>
+        <ol>
+          <li>We check your transaction ID and screenshot against our bank or wallet statement.</li>
+          <li data-side-unlock>Once it matches, your purchase unlocks at that moment.</li>
+          <li>Your downloads appear on your account page, and we email you.</li>
+          <li>If we cannot find the payment, you will see the reason on your account page and can submit it again.</li>
+        </ol>
+        <p class="muted" data-side-extra></p>
+        <p class="muted">See the <a class="textlink" href="/refunds/">refund policy</a>.</p>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { getMe, message, fmtDate } from '../scripts/session';
+
+  interface Method {
+    id: string;
+    name: string;
+    details: [string, string][];
+  }
+
+  const root = document.querySelector<HTMLElement>('[data-pay]')!;
+  type Item = { name: string; amount: string; kind: 'membership' | 'template'; href: string };
+  const ITEMS: Record<string, Item> = JSON.parse(root.dataset.items!);
+  const TERM = Number(root.dataset.termMonths);
+  const itemId = new URLSearchParams(location.search).get('item') || 'membership';
+  const item: Item | undefined = ITEMS[itemId];
+  const isTemplate = item?.kind === 'template';
+  const show = (s: string) => root.querySelectorAll<HTMLElement>('[data-state]').forEach((el) => (el.hidden = el.dataset.state !== s));
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+  const HOWTO: Record<string, (title: string) => string[]> = {
+    bank: () => [
+      'Open your bank’s app or internet banking and choose Funds Transfer (IBFT) or Send Money.',
+      'Paste the IBAN, or pick the bank shown above and paste the account number.',
+      'Enter the amount exactly, then check the receiver name before you confirm.',
+      'Keep the confirmation SMS or receipt: it has the transaction ID.',
+    ],
+    easypaisa: () => [
+      'Open Easypaisa (or JazzCash or your bank app) and choose Send Money to an Easypaisa account.',
+      'Paste the mobile account number.',
+      'Enter the amount exactly, then check the receiver name before you confirm.',
+      'Keep the confirmation SMS: it has the transaction ID (TID).',
+    ],
+    jazzcash: () => [
+      'Open JazzCash (or Easypaisa or your bank app) and choose Send Money to a JazzCash account.',
+      'Paste the mobile account number.',
+      'Enter the amount exactly, then check the receiver name before you confirm.',
+      'Keep the confirmation SMS: it has the transaction ID (TID).',
+    ],
+  };
+  const SENDER_HINT: Record<string, string> = {
+    bank: 'Last 4 digits of your account, or your IBAN',
+    easypaisa: 'e.g. 03xx-xxxxxxx',
+    jazzcash: 'e.g. 03xx-xxxxxxx',
+  };
+
+  /** Fills the page's wording for what is being bought. */
+  function describe() {
+    if (!item) return;
+    const crumb = document.querySelector<HTMLAnchorElement>('[data-crumb]')!;
+    crumb.href = item.href;
+    crumb.textContent = isTemplate ? item.name.replace(/ template$/, '') : 'Premium Membership';
+    document.querySelector('[data-title]')!.innerHTML = isTemplate
+      ? `Buy <span class="grad">${esc(item.name)}</span>`
+      : 'Become a <span class="grad">Premium Member</span>';
+    document.querySelector('[data-lede]')!.textContent = isTemplate
+      ? `${item.amount}, paid once. Send the payment, then tell us the transaction ID. It is yours to keep the moment we confirm it.`
+      : `${item.amount} for one ${TERM}-month term with every premium template. Send the payment, then tell us the transaction ID. Your term starts the moment we confirm it.`;
+    root.querySelector('[data-amt]')!.textContent = item.amount;
+    root.querySelector('[data-for]')!.textContent = isTemplate
+      ? `for the ${item.name} (one-time payment, yours to keep)`
+      : `for Premium Membership (${TERM} months, every premium template)`;
+    root.querySelector<HTMLInputElement>('[data-item]')!.value = itemId;
+    root.querySelector('[data-track-member]')!.textContent = isTemplate ? 'The template is yours to download' : 'You become a Premium Member';
+    root.querySelector('[data-side-unlock]')!.textContent = isTemplate
+      ? 'Once it matches, the template is unlocked in your account for good.'
+      : `Once it matches, your ${TERM}-month term starts at that moment.`;
+    root.querySelector('[data-side-extra]')!.textContent = isTemplate
+      ? `Want more than a few styles? Premium Membership gives you every premium template for ${TERM} months.`
+      : 'Already have a term running? A new payment is added after it, so no days are lost.';
+    document.title = `${isTemplate ? `Buy ${item.name}` : 'Become a Premium Member'} | Utube Radar`;
+  }
+
+  let watching = 0;
+  function showPending(c: { method: string; reference: string; submittedAt: string }) {
+    root.querySelector('[data-pending-text]')!.textContent = `${c.method} · transaction ${c.reference} · submitted ${fmtDate(c.submittedAt)}`;
+    show('pending');
+    // Check every 20 seconds so the page turns green the moment the admin approves.
+    if (!watching) watching = window.setInterval(checkStatus, 20_000);
+  }
+
+  async function checkStatus() {
+    let me: Awaited<ReturnType<typeof getMe>>;
+    try {
+      const r = await fetch('/api/me', { credentials: 'same-origin', cache: 'no-store' });
+      me = await r.json();
+    } catch {
+      return;
+    }
+    const latest = me.claims?.find((c) => c.item === itemId);
+    if (!latest || latest.status === 'pending') return;
+    clearInterval(watching);
+    const card = root.querySelector<HTMLElement>('[data-status-card]')!;
+    const tag = root.querySelector<HTMLElement>('[data-status-tag]')!;
+    const btns = root.querySelector<HTMLElement>('[data-status-btns]')!;
+    if (latest.status === 'approved') {
+      card.classList.add('is-ok');
+      tag.textContent = 'Confirmed';
+      root.querySelector('[data-track-check]')!.className = 'is-done';
+      root.querySelector('[data-track-member]')!.className = 'is-done';
+      if (isTemplate) {
+        root.querySelector('[data-status-title]')!.textContent = `The ${item!.name} is yours`;
+        root.querySelector('[data-status-note]')!.textContent = 'It stays in your library for good. Download it from your account.';
+        btns.innerHTML = '<a class="btn btn--primary btn--sm" href="/account/">Go to your downloads</a> <a class="btn btn--ghost btn--sm" href="/niches/">Explore more niches</a>';
+      } else {
+        root.querySelector('[data-status-title]')!.textContent = 'You are now a Premium Member';
+        const m = me.membership;
+        root.querySelector('[data-status-note]')!.textContent = m?.current
+          ? `Your term runs from ${fmtDate(m.current.start)} to ${fmtDate(m.current.end)}.`
+          : 'Your term dates are on your account page.';
+        btns.innerHTML = '<a class="btn btn--primary btn--sm" href="/templates/">Browse Claude templates</a> <a class="btn btn--ghost btn--sm" href="/account/">Go to your account</a>';
+      }
+    } else {
+      card.classList.add('is-bad');
+      tag.textContent = 'Not confirmed';
+      root.querySelector('[data-status-title]')!.textContent = 'We could not confirm this payment';
+      root.querySelector('[data-track-check]')!.className = 'is-bad';
+      root.querySelector('[data-status-note]')!.textContent = latest.reason ? `Reason: ${latest.reason}` : 'Check the details and submit it again.';
+      btns.innerHTML = '<button class="btn btn--primary btn--sm" type="button" data-retry>Fix the details and submit again</button>';
+      btns.querySelector('[data-retry]')!.addEventListener('click', () => location.reload());
+    }
+  }
+
+  async function init() {
+    const me = await getMe();
+    if (!me.user) {
+      location.replace(`/account/?next=${encodeURIComponent(location.pathname + location.search)}`);
+      return;
+    }
+    if (!item) {
+      root.querySelector('[data-off-title]')!.textContent = 'That item is not on sale.';
+      return show('off');
+    }
+    describe();
+    if (isTemplate && me.owned?.includes(itemId.slice(9))) {
+      root.querySelector('[data-owned-title]')!.textContent = `You already own the ${item.name}`;
+      return show('owned');
+    }
+    if (isTemplate && me.membership?.active) {
+      const note = root.querySelector<HTMLElement>('[data-member-note]')!;
+      note.textContent = `You are a Premium Member until ${fmtDate(me.membership.paidThrough ?? me.membership.current!.end)}, so this template is already included. Buy it only if you want to keep it after your membership ends.`;
+      note.hidden = false;
+    }
+    const pending = me.claims?.find((c) => c.status === 'pending' && c.item === itemId);
+    if (pending) {
+      showPending(pending);
+      return;
+    }
+
+    let data: { ok: boolean; methods?: Method[] };
+    try {
+      data = await (await fetch('/api/pay/methods', { credentials: 'same-origin' })).json();
+    } catch {
+      data = { ok: false };
+    }
+    if (!data.ok || !data.methods?.length) return show('off');
+    const methods = data.methods;
+
+    const tabs = root.querySelector<HTMLElement>('[data-tabs]')!;
+    const details = root.querySelector<HTMLElement>('[data-details]')!;
+    const select = root.querySelector<HTMLSelectElement>('[data-method]')!;
+    select.innerHTML = methods.map((m) => `<option value="${esc(m.id)}">${esc(m.name)}</option>`).join('');
+    tabs.innerHTML = methods
+      .map((m) => `<button type="button" role="tab" class="pay__tab" data-id="${esc(m.id)}">${esc(m.name)}</button>`)
+      .join('');
+
+    const pick = (id: string) => {
+      const m = methods.find((x) => x.id === id)!;
+      tabs.querySelectorAll<HTMLElement>('[data-id]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.id === id)));
+      select.value = id;
+      details.innerHTML = m.details
+        .map(([k, v]) => {
+          const copy = /\d{4,}/.test(v) ? `<button type="button" class="pay__copy" data-copy="${esc(v.replace(/[\s-]/g, ''))}">Copy</button>` : '';
+          return `<div><dt>${esc(k)}</dt><dd><span class="mono">${esc(v)}</span>${copy}</dd></div>`;
+        })
+        .join('');
+      const title = m.details.find(([k]) => k === 'Account title')?.[1] ?? '';
+      root.querySelector('[data-howto]')!.innerHTML = (HOWTO[m.id]?.(title) ?? []).map((x) => `<li>${esc(x)}</li>`).join('');
+      root.querySelector('[data-namecheck]')!.innerHTML = title
+        ? `Before you confirm, the receiver name in your app should show <strong>${esc(title)}</strong>. If it shows a different name, stop and do not send.`
+        : '';
+      root.querySelector<HTMLInputElement>('[data-sender-account]')!.placeholder = SENDER_HINT[m.id] ?? '';
+    };
+    tabs.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-id]');
+      if (b) pick(b.dataset.id!);
+    });
+    select.addEventListener('change', () => pick(select.value));
+    details.addEventListener('click', async (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-copy]');
+      if (!b) return;
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy!);
+        b.textContent = 'Copied';
+        setTimeout(() => (b.textContent = 'Copy'), 1500);
+      } catch {
+        /* clipboard blocked; the value is visible to copy by hand */
+      }
+    });
+    pick(methods[0].id);
+
+    const day = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const paidOn = root.querySelector<HTMLInputElement>('[data-paid-on]')!;
+    paidOn.value = paidOn.max = day(new Date());
+    paidOn.min = day(new Date(Date.now() - 59 * 86_400_000));
+
+    show('form');
+  }
+
+  root.querySelector<HTMLFormElement>('[data-claim]')!.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget as HTMLFormElement;
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    const msg = form.querySelector<HTMLElement>('[data-msg]')!;
+    const fd = new FormData(form);
+    const body = Object.fromEntries(fd) as Record<string, string>;
+    if (proof) fd.set('screenshot', proof, 'screenshot.jpg');
+    btn.disabled = true;
+    msg.textContent = proof ? 'Uploading…' : '';
+    let res: { ok: boolean; error?: string };
+    try {
+      const r = await fetch('/api/pay/claim', { method: 'POST', credentials: 'same-origin', headers: { accept: 'application/json' }, body: fd });
+      res = (r.headers.get('content-type') ?? '').includes('json') ? await r.json() : { ok: false, error: 'unavailable' };
+    } catch {
+      res = { ok: false, error: 'network' };
+    }
+    btn.disabled = false;
+    if (!res.ok) {
+      msg.textContent = message(res.error);
+      return;
+    }
+    const name = form.querySelector<HTMLSelectElement>('[data-method]')!.selectedOptions[0]?.textContent ?? '';
+    showPending({ method: name, reference: body.reference, submittedAt: new Date().toISOString() });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // --- Screenshot: shrunk in the browser so uploads stay small on mobile data ---
+  const MAX_SIDE = 1800;
+  const MAX_UPLOAD = 1_200_000;
+  let proof: Blob | null = null;
+  const fileInput = root.querySelector<HTMLInputElement>('[data-file]')!;
+  const drop = root.querySelector<HTMLElement>('[data-drop]')!;
+  const preview = root.querySelector<HTMLImageElement>('[data-preview]')!;
+  const formMsg = root.querySelector<HTMLElement>('[data-claim] [data-msg]')!;
+
+  async function shrink(file: File): Promise<Blob> {
+    let bmp: ImageBitmap;
+    try {
+      bmp = await createImageBitmap(file);
+    } catch {
+      // Could not decode (e.g. HEIC): accept it untouched only if it is already a small JPG/PNG/WebP.
+      if (/^image\/(jpeg|png|webp)$/.test(file.type) && file.size <= MAX_UPLOAD) return file;
+      throw new Error('proof_unreadable');
+    }
+    const scale = Math.min(1, MAX_SIDE / Math.max(bmp.width, bmp.height));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(bmp.width * scale);
+    canvas.height = Math.round(bmp.height * scale);
+    canvas.getContext('2d')!.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+    for (const q of [0.85, 0.7, 0.55]) {
+      const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, 'image/jpeg', q));
+      if (blob && blob.size <= MAX_UPLOAD) return blob;
+    }
+    throw new Error('proof_too_large');
+  }
+
+  function setProof(blob: Blob | null, name = '') {
+    proof = blob;
+    if (preview.src) URL.revokeObjectURL(preview.src);
+    root.querySelector<HTMLElement>('[data-proof-empty]')!.hidden = !!blob;
+    root.querySelector<HTMLElement>('[data-proof-has]')!.hidden = !blob;
+    if (blob) {
+      preview.src = URL.createObjectURL(blob);
+      root.querySelector('[data-proof-name]')!.textContent = `${name} · ${Math.max(1, Math.round(blob.size / 1000))} KB`;
+    } else {
+      preview.removeAttribute('src');
+      fileInput.value = '';
+    }
+  }
+
+  async function takeFile(file?: File | null) {
+    if (!file) return;
+    formMsg.textContent = 'Preparing screenshot…';
+    try {
+      setProof(await shrink(file), file.name);
+      formMsg.textContent = '';
+    } catch (e) {
+      setProof(null);
+      formMsg.textContent = message((e as Error).message);
+    }
+  }
+  fileInput.addEventListener('change', () => takeFile(fileInput.files?.[0]));
+  root.querySelector('[data-proof-remove]')!.addEventListener('click', (e) => {
+    e.preventDefault();
+    setProof(null);
+  });
+  drop.addEventListener('dragover', (e) => {
+    e.preventDefault();
+    drop.classList.add('is-over');
+  });
+  drop.addEventListener('dragleave', () => drop.classList.remove('is-over'));
+  drop.addEventListener('drop', (e) => {
+    e.preventDefault();
+    drop.classList.remove('is-over');
+    takeFile(e.dataTransfer?.files?.[0]);
+  });
+  // Pasting a screenshot (Ctrl+V) anywhere on the page attaches it.
+  document.addEventListener('paste', (e) => {
+    const f = [...(e.clipboardData?.files ?? [])].find((x) => x.type.startsWith('image/'));
+    if (f && !root.querySelector<HTMLElement>('[data-state="form"]')!.hidden) takeFile(f);
+  });
+
+  init();
+</script>
+
+<style>
+  .pay {
+    padding-bottom: 90px;
+    min-height: 40vh;
+  }
+  .pay__for {
+    margin-top: -6px;
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+  }
+  .pay__member {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(88, 224, 176, 0.35);
+    background: rgba(88, 224, 176, 0.06);
+    font-size: 0.92rem;
+  }
+  .pay__member[hidden] {
+    display: none;
+  }
+  .pay__state[hidden] {
+    display: none;
+  }
+  .pay__grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: clamp(24px, 5vw, 56px);
+    align-items: start;
+  }
+  .pay__steps {
+    display: grid;
+    gap: 18px;
+  }
+  .pay__card {
+    position: relative;
+    display: grid;
+    gap: 14px;
+    padding: clamp(22px, 4vw, 34px);
+  }
+  .pay__card h2 {
+    font-size: 1.45rem;
+    font-weight: 400;
+  }
+  .pay__num {
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px solid rgba(240, 170, 255, 0.5);
+    color: var(--accent-hi);
+    font-size: 0.85rem;
+  }
+  .pay__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .pay :global(.pay__tab) {
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.92rem;
+  }
+  .pay :global(.pay__tab[aria-selected='true']) {
+    color: var(--ink);
+    border-color: rgba(240, 170, 255, 0.6);
+    background: rgba(214, 70, 255, 0.16);
+  }
+  .pay__details {
+    margin: 0;
+    display: grid;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .pay :global(.pay__details > div) {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 12px;
+    align-items: center;
+    padding: 12px 16px;
+  }
+  .pay :global(.pay__details > div + div) {
+    border-top: 1px solid var(--line);
+  }
+  .pay :global(.pay__details dt) {
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  .pay :global(.pay__details dd) {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    word-break: break-all;
+  }
+  .pay :global(.pay__copy) {
+    flex: none;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--ink-soft);
+    font: inherit;
+    font-size: 0.75rem;
+    cursor: pointer;
+  }
+  .field {
+    display: grid;
+    gap: 6px;
+  }
+  .field > span {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  .field select,
+  .field input {
+    width: 100%;
+  }
+  .pay__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .pay__msg {
+    min-height: 1.3em;
+    color: var(--ev-estimate);
+    font-size: 0.92rem;
+  }
+  .proof {
+    display: grid;
+    gap: 6px;
+  }
+  .proof__label {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  .proof__drop {
+    display: block;
+    cursor: pointer;
+    border: 1px dashed var(--line-strong);
+    border-radius: 14px;
+    padding: 18px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .proof__drop:hover,
+  .proof__drop.is-over,
+  .proof__drop:focus-within {
+    border-color: rgba(240, 170, 255, 0.6);
+    background: rgba(214, 70, 255, 0.06);
+  }
+  .proof__empty {
+    display: grid;
+    gap: 4px;
+    justify-items: center;
+    text-align: center;
+    font-size: 0.92rem;
+  }
+  .proof__has {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .proof__has[hidden],
+  .proof__empty[hidden] {
+    display: none;
+  }
+  .proof__has img {
+    width: 72px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+  }
+  .proof__meta {
+    display: grid;
+    gap: 8px;
+    justify-items: start;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    word-break: break-all;
+  }
+  .proof__hint {
+    font-size: 0.8rem;
+  }
+  .pay__amt {
+    color: var(--accent-hi);
+    white-space: nowrap;
+  }
+  .pay__howto {
+    display: grid;
+    gap: 8px;
+    font-size: 0.92rem;
+  }
+  .pay__howto ol {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 6px;
+    color: var(--ink-soft);
+  }
+  .pay__check {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 196, 92, 0.4);
+    background: rgba(255, 196, 92, 0.07);
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+  .pay__check:empty {
+    display: none;
+  }
+  .pay__hint {
+    color: var(--muted);
+    font-size: 0.78rem;
+  }
+  .pay__track {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  .pay__track li {
+    position: relative;
+    padding-left: 30px;
+    color: var(--muted);
+  }
+  .pay__track li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 3px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1.5px solid var(--line-strong);
+  }
+  .pay__track li.is-done {
+    color: var(--ink);
+  }
+  .pay__track li.is-done::before {
+    background: var(--ev-verified);
+    border-color: var(--ev-verified);
+  }
+  .pay__track li.is-on {
+    color: var(--ink);
+  }
+  .pay__track li.is-on::before {
+    border-color: var(--ev-estimate);
+    box-shadow: 0 0 0 4px rgba(255, 196, 92, 0.15);
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+  .pay__track li.is-bad {
+    color: #ff8a8a;
+  }
+  .pay__track li.is-bad::before {
+    background: #ff6b6b;
+    border-color: #ff6b6b;
+  }
+  @keyframes pulse {
+    50% {
+      box-shadow: 0 0 0 8px rgba(255, 196, 92, 0);
+    }
+  }
+  .pay__donebtns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .pay__done.is-ok {
+    border-color: rgba(88, 224, 176, 0.5);
+  }
+  .pay__done.is-ok .mstat {
+    color: var(--ev-verified);
+    border-color: rgba(88, 224, 176, 0.5);
+  }
+  .pay__done.is-bad .mstat {
+    color: #ff8a8a;
+    border-color: rgba(255, 107, 107, 0.5);
+  }
+  .pay__side {
+    display: grid;
+    gap: 14px;
+    padding-top: 8px;
+  }
+  .pay__side ol {
+    display: grid;
+    gap: 10px;
+    padding-left: 20px;
+    color: var(--ink-soft);
+  }
+  .pay__done {
+    display: grid;
+    gap: 14px;
+    justify-items: start;
+    max-width: 620px;
+    padding: clamp(24px, 4vw, 40px);
+  }
+  .pay__done h2 {
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+  .mstat {
+    padding: 3px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 196, 92, 0.5);
+    color: var(--ev-estimate);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  @media (max-width: 900px) {
+    .pay__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 560px) {
+    .pay__row {
+      grid-template-columns: 1fr;
+    }
+    .pay :global(.pay__details > div) {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+</style>

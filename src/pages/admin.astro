@@ -1,0 +1,542 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Payments admin" description="Review template and Premium Membership payments." noindex>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Payments <span class="grad">to check</span></h1>
+      <p class="lede">
+        For each payment, find the transaction in your bank or wallet app, check the amount and sender, then approve
+        it. Approving unlocks what they paid for straight away: one template, or Premium Membership.
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap adm" data-adm>
+    <p class="muted mono" data-state="loading">Loading…</p>
+
+    <div class="adm__denied glass" data-state="denied" hidden>
+      <h2>Admins only</h2>
+      <p class="muted">
+        Sign in with an admin email to review payments. Admin emails are set in the site settings
+        (<code>ADMIN_EMAILS</code>).
+      </p>
+      <a class="btn btn--primary btn--sm" href="/account/?next=/admin/">Sign in</a>
+    </div>
+
+    <div data-state="list" hidden>
+      <div class="adm__bar">
+        <div class="adm__tabs" role="tablist">
+          <button type="button" data-tab="pending" aria-selected="true">Waiting <b data-count="pending"></b></button>
+          <button type="button" data-tab="approved" aria-selected="false">Approved <b data-count="approved"></b></button>
+          <button type="button" data-tab="rejected" aria-selected="false">Rejected <b data-count="rejected"></b></button>
+          <button type="button" data-tab="refunded" aria-selected="false">Refunded <b data-count="refunded"></b></button>
+          <button type="button" data-tab="all" aria-selected="false">All</button>
+        </div>
+        <label class="field adm__search">
+          <span class="visually-hidden">Search</span>
+          <input type="search" placeholder="Search email or transaction ID" data-q />
+        </label>
+      </div>
+      <div class="adm__toast" data-toast role="status" aria-live="polite" hidden></div>
+      <div data-rows></div>
+    </div>
+  </section>
+
+  <div class="adm__lightbox" data-lightbox hidden>
+    <button type="button" class="adm__lbclose" data-lbclose aria-label="Close">×</button>
+    <img alt="Payment screenshot" data-lbimg />
+  </div>
+</Base>
+
+<script>
+  import { postJson, message, fmtDate } from '../scripts/session';
+
+  interface Row {
+    id: string;
+    email: string;
+    item: string;
+    itemName: string;
+    method: string;
+    reference: string;
+    senderName: string;
+    senderAccount: string;
+    paidOn: string;
+    amount: number;
+    currency: string;
+    status: 'pending' | 'approved' | 'rejected' | 'refunded';
+    reason: string | null;
+    submittedAt: string;
+    reviewedAt: string | null;
+    reviewedBy: string | null;
+    memberPaidThrough: string | null;
+    hasProof: boolean;
+  }
+
+  const REASONS = [
+    'No payment with this transaction ID has reached our account',
+    'The amount received is different from the price',
+    'The sender name or number does not match the payment we received',
+    'The screenshot is unclear or does not show the transaction',
+  ];
+
+  const root = document.querySelector<HTMLElement>('[data-adm]')!;
+  const show = (s: string) => root.querySelectorAll<HTMLElement>('[data-state]').forEach((el) => (el.hidden = el.dataset.state !== s));
+  const rowsBox = root.querySelector<HTMLElement>('[data-rows]')!;
+  const toast = root.querySelector<HTMLElement>('[data-toast]')!;
+  const qInput = root.querySelector<HTMLInputElement>('[data-q]')!;
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const when = (iso: string) => new Date(iso).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const ago = (iso: string) => {
+    const m = Math.round((Date.now() - new Date(iso).getTime()) / 60_000);
+    if (m < 1) return 'just now';
+    if (m < 60) return `${m} min ago`;
+    const h = Math.round(m / 60);
+    return h < 24 ? `${h} h ago` : `${Math.round(h / 24)} d ago`;
+  };
+  let tab = 'pending';
+  let toastTimer = 0;
+
+  function say(text: string, tone: 'ok' | 'bad' = 'ok') {
+    toast.textContent = text;
+    toast.className = `adm__toast adm__toast--${tone}`;
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => (toast.hidden = true), 7000);
+  }
+
+  function card(r: Row) {
+    const proof = `/api/admin/proof?id=${encodeURIComponent(r.id)}`;
+    const shot = r.hasProof
+      ? `<button type="button" class="adm__shot" data-zoom="${proof}" aria-label="Open screenshot"><img src="${proof}" alt="Payment screenshot" loading="lazy" /><span>Tap to enlarge</span></button>`
+      : `<div class="adm__shot adm__shot--none">No screenshot</div>`;
+    const amount = `${esc(r.currency)} ${r.amount.toLocaleString('en-US')}`;
+    const check = `
+      <ul class="adm__check">
+        <li><span>For</span><b>${esc(r.itemName)}</b></li>
+        <li><span>Amount</span><b>${amount}</b></li>
+        <li><span>Transaction ID</span><b class="mono">${esc(r.reference)}</b></li>
+        <li><span>From</span><b>${esc(r.senderName)} · <span class="mono">${esc(r.senderAccount)}</span></b></li>
+        <li><span>Paid on</span><b>${esc(r.paidOn)}</b> <span class="muted">via ${esc(r.method)}</span></li>
+      </ul>`;
+    let foot = '';
+    if (r.status === 'pending') {
+      foot = `
+        <p class="muted adm__note">${
+          r.item !== 'membership'
+            ? `Approving gives them the ${esc(r.itemName)} for good.`
+            : r.memberPaidThrough
+              ? `Already a Premium Member until ${fmtDate(r.memberPaidThrough)}: approving adds 4 months after that.`
+              : 'Approving starts a 4-month Premium Membership now.'
+        }</p>
+        <div class="adm__actions">
+          <button class="btn btn--primary btn--sm" data-act="approve" data-id="${r.id}">✓ Received, approve</button>
+          <button class="btn btn--ghost btn--sm" data-act="reject-open" data-id="${r.id}">✕ Not received, reject</button>
+        </div>
+        <div class="adm__reject" data-reject="${r.id}" hidden>
+          <strong>Why? The member sees this reason.</strong>
+          ${REASONS.map((t, i) => `<label><input type="radio" name="why-${r.id}" value="${esc(t)}" ${i === 0 ? 'checked' : ''}/> ${esc(t)}</label>`).join('')}
+          <label><input type="radio" name="why-${r.id}" value="" /> Other: <input type="text" maxlength="300" data-other placeholder="Write a short reason" /></label>
+          <div class="adm__actions">
+            <button class="btn btn--primary btn--sm adm__danger" data-act="reject" data-id="${r.id}">Reject payment</button>
+            <button class="btn btn--ghost btn--sm" data-act="reject-close" data-id="${r.id}">Cancel</button>
+          </div>
+        </div>`;
+    } else {
+      const by = `${r.reviewedAt ? ` ${when(r.reviewedAt)}` : ''}${r.reviewedBy ? ` by ${esc(r.reviewedBy)}` : ''}`;
+      foot = `<p class="muted adm__note">${esc(r.status[0].toUpperCase() + r.status.slice(1))}${by}${r.reason ? `. Reason: ${esc(r.reason)}` : ''}</p>`;
+      if (r.status === 'approved')
+        foot += `<div class="adm__actions"><button class="btn btn--ghost btn--sm" data-act="refund" data-id="${r.id}">Mark as refunded</button></div>`;
+    }
+    return `<article class="adm__card glass adm__card--${r.status}" data-card="${r.id}">
+      ${shot}
+      <div class="adm__main">
+        <header>
+          <strong class="adm__who">${esc(r.email)}</strong>
+          <span class="mono muted" title="${when(r.submittedAt)}">submitted ${ago(r.submittedAt)}</span>
+        </header>
+        ${check}
+        ${foot}
+      </div>
+    </article>`;
+  }
+
+  async function load() {
+    const params = new URLSearchParams({ status: tab });
+    if (qInput.value.trim()) params.set('q', qInput.value.trim());
+    const r = await fetch(`/api/admin/claims?${params}`, { credentials: 'same-origin', cache: 'no-store' }).catch(() => null);
+    const data = r && (r.headers.get('content-type') ?? '').includes('json') ? await r.json() : { ok: false };
+    if (!data.ok) return show('denied');
+    show('list');
+    root.querySelectorAll<HTMLElement>('[data-count]').forEach((b) => {
+      const n = data.counts?.[b.dataset.count!] ?? 0;
+      b.textContent = n ? String(n) : '';
+    });
+    // Keep the menu badge in step with the list.
+    const nav = document.querySelector<HTMLElement>('[data-admin-link]');
+    const waiting = data.counts?.pending ?? 0;
+    if (nav) nav.innerHTML = waiting ? `Payments <span class="nav__badge">${waiting}</span>` : 'Payments';
+    const empty: Record<string, string> = {
+      pending: 'All caught up. No payments are waiting for you.',
+      approved: 'No approved payments yet.',
+      rejected: 'No rejected payments.',
+      refunded: 'No refunded payments.',
+      all: 'No payments yet.',
+    };
+    rowsBox.innerHTML = data.claims.length
+      ? data.claims.map(card).join('')
+      : `<div class="adm__empty glass"><p>${qInput.value.trim() ? 'Nothing matches that search.' : empty[tab]}</p></div>`;
+  }
+
+  // Two taps to approve or refund, so nothing happens by accident; no pop-up dialogs.
+  const armed = new Map<HTMLButtonElement, number>();
+  function armOrGo(b: HTMLButtonElement, label: string): boolean {
+    if (armed.has(b)) {
+      clearTimeout(armed.get(b));
+      armed.delete(b);
+      return true;
+    }
+    const old = b.textContent!;
+    b.textContent = label;
+    b.classList.add('is-armed');
+    armed.set(
+      b,
+      window.setTimeout(() => {
+        armed.delete(b);
+        b.textContent = old;
+        b.classList.remove('is-armed');
+      }, 4000),
+    );
+    return false;
+  }
+
+  rowsBox.addEventListener('click', async (e) => {
+    const zoom = (e.target as HTMLElement).closest<HTMLElement>('[data-zoom]');
+    if (zoom) {
+      document.querySelector<HTMLImageElement>('[data-lbimg]')!.src = zoom.dataset.zoom!;
+      document.querySelector<HTMLElement>('[data-lightbox]')!.hidden = false;
+      return;
+    }
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-act]');
+    if (!b) return;
+    const id = b.dataset.id!;
+    const box = rowsBox.querySelector<HTMLElement>(`[data-reject="${id}"]`);
+    switch (b.dataset.act) {
+      case 'reject-open':
+        box!.hidden = false;
+        return;
+      case 'reject-close':
+        box!.hidden = true;
+        return;
+      case 'approve': {
+        if (!armOrGo(b, 'Tap again to confirm')) return;
+        b.disabled = true;
+        const res = await postJson<{ term?: { start: string; end: string } }>('/api/admin/claims', { id, action: 'approve' });
+        if (res.ok)
+          say(res.term?.end ? `Approved. Premium Membership runs ${fmtDate(res.term.start)} to ${fmtDate(res.term.end)}.` : 'Approved. The template is now in their library.');
+        else say(message(res.error), 'bad');
+        break;
+      }
+      case 'reject': {
+        const picked = box!.querySelector<HTMLInputElement>('input[type=radio]:checked');
+        const reason = picked?.value || box!.querySelector<HTMLInputElement>('[data-other]')!.value.trim();
+        if (!reason) {
+          say('Choose or write a reason first.', 'bad');
+          return;
+        }
+        b.disabled = true;
+        const res = await postJson('/api/admin/claims', { id, action: 'reject', reason });
+        say(res.ok ? 'Rejected. The member can see the reason and submit again.' : message(res.error), res.ok ? 'ok' : 'bad');
+        break;
+      }
+      case 'refund': {
+        if (!armOrGo(b, 'Money sent back? Tap again')) return;
+        b.disabled = true;
+        const res = await postJson('/api/admin/claims', { id, action: 'refund', reason: 'Refunded' });
+        say(res.ok ? 'Marked as refunded. Its access has been removed.' : message(res.error), res.ok ? 'ok' : 'bad');
+        break;
+      }
+    }
+    load();
+  });
+
+  rowsBox.addEventListener('focusin', (e) => {
+    const t = e.target as HTMLInputElement;
+    if (t.matches('[data-other]')) t.closest('label')!.querySelector<HTMLInputElement>('input[type=radio]')!.checked = true;
+  });
+
+  const lb = document.querySelector<HTMLElement>('[data-lightbox]')!;
+  lb.addEventListener('click', () => (lb.hidden = true));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') lb.hidden = true;
+  });
+
+  root.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) =>
+    b.addEventListener('click', () => {
+      tab = b.dataset.tab!;
+      root.querySelectorAll('[data-tab]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+      load();
+    }),
+  );
+  let qt = 0;
+  qInput.addEventListener('input', () => {
+    clearTimeout(qt);
+    qt = window.setTimeout(load, 250);
+  });
+  // Keep the waiting list fresh while the page is open.
+  setInterval(() => {
+    if (tab === 'pending' && !document.hidden && !rowsBox.querySelector('[data-reject]:not([hidden])')) load();
+  }, 30_000);
+  load();
+</script>
+
+<style>
+  .adm {
+    padding-bottom: 90px;
+    min-height: 40vh;
+  }
+  [data-state][hidden],
+  .adm__toast[hidden],
+  .adm__lightbox[hidden] {
+    display: none !important;
+  }
+  .adm__denied {
+    display: grid;
+    gap: 12px;
+    justify-items: start;
+    max-width: 520px;
+    padding: 28px;
+  }
+  .adm__bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .adm__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .adm__tabs button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--ink-soft);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .adm__tabs button[aria-selected='true'] {
+    color: var(--ink);
+    background: rgba(214, 70, 255, 0.16);
+    border-color: rgba(240, 170, 255, 0.6);
+  }
+  .adm__tabs b:empty {
+    display: none;
+  }
+  .adm__tabs b {
+    min-width: 20px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    font-size: 0.75rem;
+    text-align: center;
+  }
+  .adm__tabs button[data-tab='pending'] b {
+    background: #ff2d55;
+    color: #fff;
+  }
+  .adm__search {
+    min-width: min(100%, 300px);
+  }
+  .adm__toast {
+    margin-bottom: 14px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 0.93rem;
+  }
+  .adm__toast--ok {
+    border: 1px solid rgba(88, 224, 176, 0.5);
+    background: rgba(88, 224, 176, 0.08);
+  }
+  .adm__toast--bad {
+    border: 1px solid rgba(255, 107, 107, 0.5);
+    background: rgba(255, 107, 107, 0.08);
+  }
+  [data-rows] {
+    display: grid;
+    gap: 14px;
+  }
+  .adm :global(.adm__empty) {
+    padding: 28px;
+    border-radius: 18px;
+    color: var(--ink-soft);
+  }
+  .adm :global(.adm__card) {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 22px;
+    padding: 18px;
+    border-radius: 18px;
+  }
+  .adm :global(.adm__card--pending) {
+    border-color: rgba(255, 196, 92, 0.35);
+  }
+  .adm :global(.adm__shot) {
+    display: grid;
+    gap: 6px;
+    align-content: start;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.75rem;
+    cursor: zoom-in;
+    text-align: center;
+  }
+  .adm :global(.adm__shot img) {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+    border: 1px solid var(--line-strong);
+  }
+  .adm :global(.adm__shot--none) {
+    height: 200px;
+    place-items: center;
+    border-radius: 12px;
+    border: 1px dashed var(--line-strong);
+    cursor: default;
+  }
+  .adm :global(.adm__main) {
+    display: grid;
+    gap: 12px;
+    align-content: start;
+  }
+  .adm :global(.adm__main header) {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .adm :global(.adm__who) {
+    font-size: 1.05rem;
+    word-break: break-all;
+  }
+  .adm :global(.adm__check) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .adm :global(.adm__check li) {
+    display: grid;
+    gap: 2px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--line);
+  }
+  .adm :global(.adm__check li > span:first-child) {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .adm :global(.adm__check b) {
+    font-weight: 500;
+    word-break: break-word;
+  }
+  .adm :global(.adm__note) {
+    font-size: 0.88rem;
+  }
+  .adm :global(.adm__actions) {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .adm :global(.btn.is-armed) {
+    background: var(--ev-verified);
+    color: #04120c;
+  }
+  .adm :global(.adm__reject) {
+    display: grid;
+    gap: 8px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 107, 107, 0.35);
+    background: rgba(255, 107, 107, 0.05);
+    font-size: 0.9rem;
+  }
+  .adm :global(.adm__reject[hidden]) {
+    display: none;
+  }
+  .adm :global(.adm__reject label) {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    color: var(--ink-soft);
+  }
+  .adm :global(.adm__reject input[type='text']) {
+    flex: 1;
+    min-width: 200px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--line-strong);
+    background: rgba(0, 0, 0, 0.3);
+    color: var(--ink);
+    font: inherit;
+  }
+  .adm :global(.adm__danger) {
+    background: #ff6b6b;
+    color: #1a0505;
+  }
+  .adm__lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.85);
+    cursor: zoom-out;
+  }
+  .adm__lightbox img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 12px;
+  }
+  .adm__lbclose {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    border: 0;
+    background: none;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  @media (max-width: 640px) {
+    .adm :global(.adm__card) {
+      grid-template-columns: 1fr;
+    }
+    .adm :global(.adm__shot img),
+    .adm :global(.adm__shot--none) {
+      width: 100%;
+      height: 220px;
+    }
+  }
+</style>

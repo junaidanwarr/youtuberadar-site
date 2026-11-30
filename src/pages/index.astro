@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import RadarHero from '../components/RadarHero.astro';
 import Glyph from '../components/Glyph.astro';
+import Subscribe from '../components/Subscribe.astro';
 import TemplateCard from '../components/TemplateCard.astro';
 import { categories } from '../data/categories';
 import { niches } from '../data/niches';
@@ -11,13 +12,13 @@ const countFor = (slug: string) => niches.filter((n) => n.category === slug).len
 const allDemo = niches.every((n) => n.status === 'demo');
 const numberWords = ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen','Twenty'];
 const catCount = numberWords[categories.length] ?? String(categories.length);
-const featuredTemplates = templates.slice(0, 3);
+const featuredTemplates = [...templates].sort((a, b) => a.order - b.order).slice(0, 3);
 
 const pillars = [
   {
     glyph: 'target',
-    title: 'Curated Premium Niches',
-    body: 'A deliberately small library. Each niche is chosen, framed and broken into sub-niches, formats and content ideas, so you start with direction instead of a list of keywords.',
+    title: 'Free Niche Research',
+    body: 'Free to read, no sign-up. A deliberately small library. Each niche is chosen, framed and broken into sub-niches, formats and content ideas, so you start with direction instead of a list of keywords.',
   },
   {
     glyph: 'doc',
@@ -26,15 +27,15 @@ const pillars = [
   },
   {
     glyph: 'layers',
-    title: 'Professional Editing Templates',
-    body: 'Timelines, lower thirds, charts, maps and title systems organised by category, format and software, and matched to the niches they suit.',
+    title: 'Claude Editing Templates',
+    body: 'Video styles packaged for Claude. Bring a topic and Claude writes, storyboards and builds the scenes in that style.',
   },
 ];
 
 const steps = [
-  { n: '01', title: 'Discover', body: 'Explore carefully curated YouTube niches.' },
-  { n: '02', title: 'Access', body: 'Obtain the premium niche resources and editing templates you choose.' },
-  { n: '03', title: 'Execute', body: 'Independently build and develop your content strategy.' },
+  { n: '01', title: 'Explore niches', body: 'Browse researched YouTube niches by category. Free to read, no sign-up needed.', href: '/niches/', cta: 'Explore niches' },
+  { n: '02', title: 'Buy a template', body: 'Found a niche you like? Buy the Claude editing template that fits it, or get every style with Premium Membership.', href: '/templates/', cta: 'See templates' },
+  { n: '03', title: 'Make the video', body: 'Give Claude your topic. It writes, storyboards and builds the scenes in that style. You review and publish.' },
 ];
 
 const compare = [
@@ -50,41 +51,43 @@ const schema = {
   '@type': 'WebSite',
   name: 'Utube Radar',
   url: 'https://utuberadar.com/',
-  description: 'Premium YouTube niches and professional editing templates for independent creators.',
+  description: 'Free YouTube niche research and Claude editing templates for independent creators.',
 };
 ---
 
 <Base
-  title="Utube Radar — Premium YouTube Niches & Editing Templates"
-  description="Explore premium YouTube niches backed by meaningful research, and professional editing templates designed to help you execute your content vision."
+  title="Utube Radar — Free YouTube Niche Research & Claude Editing Templates"
+  description="Explore researched YouTube niches for free, then buy the Claude editing template that fits the videos you want to make."
   schema={schema}
 >
   <RadarHero />
 
-  <!-- Value proposition -->
-  <section class="section" aria-labelledby="value-title">
+  <!-- How it works -->
+  <section class="section" aria-labelledby="how-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Why it exists</span>
-        <h2 id="value-title">Less Guesswork. <span class="grad">Better Opportunities.</span></h2>
-        <p class="lede">We bring clarity to your next YouTube opportunity.</p>
+        <span class="eyebrow">How it works</span>
+        <h2 id="how-title">Explore. Pick a template. Make the video.</h2>
       </div>
-      <div class="pillars">
+      <ol class="steps">
         {
-          pillars.map((p, i) => (
-            <article class="pillar glass tilt reveal" style={`--i:${i}`} data-tilt="5">
-              <span class="pillar__n mono">0{i + 1}</span>
-              <span class="pillar__icon">
-                <Glyph name={p.glyph} size={26} />
-              </span>
-              <h3>{p.title}</h3>
-              <p>{p.body}</p>
-            </article>
+          steps.map((s, i) => (
+            <li class="step reveal" style={`--i:${i}`}>
+              <span class="step__n">{s.n}</span>
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+              {s.href && <a class="textlink step__go" href={s.href}>{s.cta} →</a>}
+            </li>
           ))
         }
-      </div>
+      </ol>
+      <p class="model reveal">
+        Utube Radar is self-service. There is no coaching, production, channel management or support
+        desk behind the resources. <a class="textlink" href="/faq/">Read exactly what is and is not included</a>.
+      </p>
     </div>
   </section>
+
 
   <!-- Niche categories -->
   <section class="section" aria-labelledby="cats-title">
@@ -94,14 +97,14 @@ const schema = {
           <span class="eyebrow">Explore niches</span>
           <h2 id="cats-title">{catCount} categories. One standard.</h2>
         </div>
-        <a class="btn btn--ghost" href="/niches/">All premium niches <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="/niches/">All niches, free to read <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <ul class="cats">
         {
           categories.map((c, i) => {
             const n = countFor(c.slug);
             return (
-              <li class="reveal" style={`--i:${i % 5}`}>
+              <li class="reveal" style={`--i:${i % 4}`}>
                 <a class="cat tilt" href={`/niches/?category=${c.slug}`} style={`--hue:${c.hue}`} data-tilt="10">
                   <span class="cat__orb" aria-hidden="true">
                     <Glyph name={c.glyph} size={26} />
@@ -126,42 +129,18 @@ const schema = {
     <div class="wrap">
       <div class="section-head section-head--row reveal">
         <div>
-          <span class="eyebrow">Editing templates</span>
-          <h2 id="tpl-title">Built for the edit, not the pitch deck.</h2>
+          <span class="eyebrow">Claude editing templates</span>
+          <h2 id="tpl-title">Pick a style. <span class="grad">Claude builds the scenes.</span></h2>
           <p class="lede">
-            A library of template systems organised by category, format, style and software.
+            Found your niche? Pick the style to make it in. Bring your topic and Claude writes, storyboards and
+            builds the video. Buy just the templates you want; one is free to try.
           </p>
         </div>
-        <a class="btn btn--ghost" href="/templates/">Discover editing templates <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="/templates/">See all Claude templates <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <div class="card-grid">
         {featuredTemplates.map((t, i) => <TemplateCard template={t} i={i} />)}
       </div>
-    </div>
-  </section>
-
-  <!-- How it works -->
-  <section class="section" aria-labelledby="how-title">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">How it works</span>
-        <h2 id="how-title">Three steps. The third one is yours.</h2>
-      </div>
-      <ol class="steps">
-        {
-          steps.map((s, i) => (
-            <li class="step reveal" style={`--i:${i}`}>
-              <span class="step__n">{s.n}</span>
-              <h3>{s.title}</h3>
-              <p>{s.body}</p>
-            </li>
-          ))
-        }
-      </ol>
-      <p class="model reveal">
-        Utube Radar is self-service. There is no coaching, production, channel management or support
-        desk behind the resources. <a class="textlink" href="/faq/">Read exactly what is and is not included</a>.
-      </p>
     </div>
   </section>
 
@@ -201,14 +180,20 @@ const schema = {
         <div class="final__rings" aria-hidden="true"></div>
         <span class="eyebrow">Ready when you are</span>
         <h2 id="final-title">Your Next Content Opportunity Starts Here.</h2>
-        <p class="lede">We provide the research-driven resources. You take control of execution.</p>
-        <a class="btn btn--primary" href="/niches/">Explore Utube Radar <span class="arrow" aria-hidden="true">→</span></a>
+        <p class="lede">Explore the niches for free. When one clicks, get the template and make it.</p>
+        <a class="btn btn--primary" href="/niches/">Explore niches free <span class="arrow" aria-hidden="true">→</span></a>
+        <div class="final__sub"><Subscribe source="home" /></div>
       </div>
     </div>
   </section>
 </Base>
 
 <style>
+  .step__go {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 0.92rem;
+  }
   .section-head--row {
     max-width: none;
     display: flex;
@@ -265,7 +250,7 @@ const schema = {
   /* Category cards */
   .cats {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 14px;
   }
   .cat {
@@ -486,6 +471,12 @@ const schema = {
       radial-gradient(40% 60% at 80% 0%, rgba(255, 45, 85, 0.2), transparent 70%),
       rgba(10, 13, 24, 0.8);
   }
+  .final__sub {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 18px;
+  }
   .final__box h2 {
     max-width: 16ch;
   }
@@ -494,27 +485,28 @@ const schema = {
   }
   .final__rings {
     position: absolute !important;
+    /* Full radar, centred behind the content, so it stays whole whatever the box height. */
     left: 50%;
-    bottom: -70%;
-    width: min(900px, 140%);
+    top: 50%;
+    width: min(620px, 94%);
     aspect-ratio: 1;
-    transform: translateX(-50%);
+    transform: translate(-50%, -50%);
     border-radius: 50%;
     background:
       conic-gradient(from 0deg, rgba(240, 170, 255, 0.3), transparent 18%),
       repeating-radial-gradient(circle, transparent 0 11.800%, rgba(240, 170, 255, 0.16) 12% 12.200%);
     animation: spin 14s linear infinite;
-    mask-image: radial-gradient(circle, #000 30%, transparent 70%);
+    mask-image: radial-gradient(circle closest-side, #000 72%, transparent 100%);
   }
   @keyframes spin {
     to {
-      transform: translateX(-50%) rotate(360deg);
+      transform: translate(-50%, -50%) rotate(360deg);
     }
   }
 
-  @media (max-width: 1100px) {
+  @media (max-width: 820px) {
     .cats {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
     }
   }
   @media (max-width: 900px) {

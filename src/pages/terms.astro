@@ -1,0 +1,88 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+import { legal, operatorName } from '../data/legal';
+import { membership, formatAmount } from '../data/offers';
+const months = membership.termMonths;
+const amount = formatAmount(membership);
+const mail = legal.contactEmail;
+---
+
+<LegalPage title="Terms of Use" description="The terms for using Utube Radar and the niche files and editing templates it sells.">
+  <p>
+    These terms cover your use of utuberadar.com and anything you buy through it. The site is run by {operatorName()}
+    (“we”). By using the site or buying from it, you agree to these terms.
+  </p>
+
+  <h2>What Utube Radar provides</h2>
+  <p>
+    Utube Radar provides research on YouTube niches and Claude editing templates (video styles packaged for use with Anthropic’s Claude). It is <strong>self-service</strong>: we do not
+    provide coaching, consulting, video production, channel management, technical assistance or ongoing support.
+  </p>
+
+  <h2>No guaranteed results</h2>
+  <p>
+    Niche research describes an opportunity as it looked on its research date. It is information, not a promise. We do
+    not guarantee views, subscribers, monetisation, earnings or any other outcome, and research can become out of date.
+    Each page shows its research date and labels which statements are verified, estimated or editorial. Nothing on the
+    site is financial, legal, medical or investment advice.
+  </p>
+
+  <h2>Accounts</h2>
+  <ul>
+    <li>You sign in with a one-time link sent to your email. Keep access to that email secure; anyone who can read it can sign in as you.</li>
+    <li>One account is for one person. Don’t share your account or sign-in links.</li>
+    <li>We may suspend an account used to break these terms, for example by redistributing paid files.</li>
+  </ul>
+
+  <h2>What is sold, and payment</h2>
+  <ul>
+    <li>Niche research on the site is free to read. Templates marked Free can be downloaded with any account.</li>
+    <li>A premium Claude editing template can be bought on its own at the price shown on its page. It is a one-time payment; once we confirm it, the template stays in your account to download.</li>
+    <li>Premium Membership gives access to every premium template for terms of {months} calendar months{amount ? `, at ${amount} per term` : ''}. A term starts at the moment we confirm your payment and ends exactly {months} months later.</li>
+    <li>Premium Membership does <strong>not</strong> renew automatically and you are never charged again without choosing to. When a term ends, access stops until you pay for another term.</li>
+    <li>If you pay for a new term while one is still running, the new term starts when the current one ends.</li>
+    <li>You pay by bank transfer, Easypaisa or JazzCash to the account shown on the payment page while you are signed in, then submit the transaction ID. We check each payment against our statement before a term starts. Only pay to the accounts shown on that page; we never ask for payment by any other route.</li>
+    <li>If a payment cannot be matched (for example a wrong transaction ID or a different amount), nothing is unlocked and your account page shows why. Send the exact price; a payment of a different amount may be returned instead of confirmed.</li>
+    <li>See the <a class="textlink" href="/refunds/">refund policy</a>.</li>
+  </ul>
+
+  <h2>Licence to use what you download</h2>
+  <p>For files you download during an active term, you get a personal, non-transferable licence to:</p>
+  <ul>
+    <li>use the research to plan and make your own content, and</li>
+    <li>use the templates, and the videos Claude makes with them, in videos you publish, including commercial and monetised videos.</li>
+    <li>A Claude account is not included. Your use of Claude is under Anthropic’s own terms, and you are responsible for checking what it produces.</li>
+  </ul>
+  <p>
+    This licence continues after your term ends for files you already downloaded. You may not resell, share, upload or
+    redistribute the files themselves, or include them in another product for sale.
+  </p>
+  <p>
+    You are responsible for anything you add to your videos, such as footage, music and images, and for following
+    YouTube’s policies and the law.
+  </p>
+
+  <h2>Availability</h2>
+  <p>
+    We aim to keep the site and your downloads available but cannot promise uninterrupted access. If we stop offering
+    the service, we will give Premium Members with an active term reasonable notice to download their files.
+  </p>
+
+  <h2>Liability</h2>
+  <p>
+    To the extent the law allows, we are not liable for indirect losses, such as lost revenue or lost opportunities from
+    a channel, and our total liability for any claim is limited to what you paid us for the term concerned. Nothing in
+    these terms limits rights you have as a consumer that cannot legally be limited.
+  </p>
+
+  <h2>Governing law</h2>
+  <p>
+    {legal.country ? `These terms are governed by the laws of ${legal.country}.` : 'The governing law for these terms will be stated here once finalised.'}
+  </p>
+
+  <h2>Changes and contact</h2>
+  <p>
+    We may update these terms; the date at the top shows the latest version. Questions:
+    <a class="textlink" href={`mailto:${mail}`}>{mail}</a>.
+  </p>
+</LegalPage>

@@ -1,14 +1,40 @@
 {
   "name": "Example Template",
   "status": "published",
-  "description": "What the template is and what it does, up to 600 characters.",
-  "categories": ["history", "documentary"],
+  "tagline": "One line that sums up the look, up to 90 characters.",
+  "description": "What the style looks like and what kind of video it makes, up to 600 characters.",
+  "categories": [
+    "history",
+    "documentary"
+  ],
   "format": "Long-form",
   "style": "Archival",
-  "intendedUse": "Photo and footage treatment",
-  "software": ["Adobe Premiere Pro", "DaVinci Resolve"],
-  "includes": ["Photo frames", "Credit line"],
-  "fileFormats": [".prproj", ".drp"],
+  "bestFor": "Historical documentaries",
+  "access": "premium",
+  "price": 1500,
+  "worksWith": [
+    "Claude Code"
+  ],
+  "needs": [
+    "A paid Claude plan that includes Claude Code",
+    "Node.js 20 or newer"
+  ],
+  "includes": [
+    "Claude skill (SKILL.md)",
+    "Scene library",
+    "Style reference frames",
+    "Step-by-step walkthrough"
+  ],
+  "example": {
+    "topic": "A topic the template really made",
+    "beats": [
+      "Hook",
+      "First point",
+      "Second point",
+      "Payoff"
+    ]
+  },
+  "video": "https://example.com/previews/example-template.mp4",
   "image": "https://example.com/previews/example-template.jpg",
   "order": 1
 }
