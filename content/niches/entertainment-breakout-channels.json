@@ -1,0 +1,869 @@
+{
+  "title": "Entertainment: Breakout Channels",
+  "category": "entertainment",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "69 new Entertainment channels pulling around 527K monthly views within months of launch. Updated weekly.",
+  "intro": "These Entertainment channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 69 Entertainment channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/entertainment-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "InternetJanitor on YouTube",
+      "url": "https://www.youtube.com/@InternetJanitor-q4u8d",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "IntoTheFormula on YouTube",
+      "url": "https://www.youtube.com/@IntoTheFormula",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Otto Historias on YouTube",
+      "url": "https://www.youtube.com/@ottohistorias_yt",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "COLETHEMAN GTA on YouTube",
+      "url": "https://www.youtube.com/@COLETHEMANGTA6",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "BoxingBums on YouTube",
+      "url": "https://www.youtube.com/@TheBoxerBums",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 527K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, InternetJanitor, gets about 4.8M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "69 new channels in Entertainment reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 2K subscribers, 22 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“The Satisfying Downfall of Ben Shapiro”: the most-viewed video on InternetJanitor.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“The Problem With Esteban Ocon”: the most-viewed video on IntoTheFormula.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“A Vida de LUXO de Kimi Antonelli”: the most-viewed video on Otto Historias.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Everything You NEED To Know Before You Play GTA 6”: the most-viewed video on COLETHEMAN GTA.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“TYSON'S SON?! This Kid Is DESTROYING Everyone — Abdullah Mason”: the most-viewed video on BoxingBums.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "InternetJanitor",
+      "url": "https://www.youtube.com/@InternetJanitor-q4u8d",
+      "subs": 44100,
+      "monthlyViews": 4788710,
+      "medianViews": 299000,
+      "videos": 19,
+      "oldestVideo": "2026-08-21",
+      "topVideo": "The Satisfying Downfall of Ben Shapiro",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "IntoTheFormula",
+      "url": "https://www.youtube.com/@IntoTheFormula",
+      "subs": 3830,
+      "monthlyViews": 3664632,
+      "medianViews": 446500,
+      "videos": 6,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "The Problem With Esteban Ocon",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Otto Historias",
+      "url": "https://www.youtube.com/@ottohistorias_yt",
+      "subs": 2910,
+      "monthlyViews": 3040958,
+      "medianViews": 238000,
+      "videos": 13,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "A Vida de LUXO de Kimi Antonelli",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "COLETHEMAN GTA",
+      "url": "https://www.youtube.com/@COLETHEMANGTA6",
+      "subs": 12100,
+      "monthlyViews": 2770075,
+      "medianViews": 82500,
+      "videos": 8,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Everything You NEED To Know Before You Play GTA 6",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "BoxingBums",
+      "url": "https://www.youtube.com/@TheBoxerBums",
+      "subs": 10100,
+      "monthlyViews": 2620875,
+      "medianViews": 63500,
+      "videos": 8,
+      "oldestVideo": "2026-08-31",
+      "topVideo": "TYSON'S SON?! This Kid Is DESTROYING Everyone — Abdullah Mason",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Old School Cricket Tales",
+      "url": "https://www.youtube.com/@OldSchoolCricketTales-r1v",
+      "subs": 6050,
+      "monthlyViews": 2604008,
+      "medianViews": 52000,
+      "videos": 45,
+      "oldestVideo": "2026-08-10",
+      "topVideo": "At 51, Ricky Ponting REVEALS the 5 Greatest Cricket Legends He Ever Witnessed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Soccer Thread",
+      "url": "https://www.youtube.com/@SoccerThread",
+      "subs": 2320,
+      "monthlyViews": 1707651,
+      "medianViews": 237000,
+      "videos": 4,
+      "oldestVideo": "2026-08-29",
+      "topVideo": "Football Legends Reaction To Cristiano Ronaldo's Retirement",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Football Larper",
+      "url": "https://www.youtube.com/channel/UCc2HIoXmqPDKY2imlTQkHZA",
+      "subs": 13100,
+      "monthlyViews": 1609460,
+      "medianViews": 200500,
+      "videos": 30,
+      "oldestVideo": "2026-09-03",
+      "topVideo": "The Worst Deaths on a Football Pitch",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Drollery",
+      "url": "https://www.youtube.com/channel/UChorMshoykh5KjSLpFDsTlQ",
+      "subs": 2440,
+      "monthlyViews": 1459135,
+      "medianViews": 63000,
+      "videos": 19,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "No Celebrity Told WAR Stories Like Lee Marvin",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lullorin",
+      "url": "https://www.youtube.com/@Lullorin",
+      "subs": 34900,
+      "monthlyViews": 1230281,
+      "medianViews": 198000,
+      "videos": 23,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "If Your Mom Ever Says Goodnight to You Twice... LOCK YOUR DOOR",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Rewatch TV",
+      "url": "https://www.youtube.com/@ItsRewatchTV",
+      "subs": 57300,
+      "monthlyViews": 1182696,
+      "medianViews": 189000,
+      "videos": 23,
+      "oldestVideo": "2026-07-26",
+      "topVideo": "The WORST Copycats Of Popular Cartoons",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Infamous Cars",
+      "url": "https://www.youtube.com/@TheInfamousCars",
+      "subs": 4470,
+      "monthlyViews": 1143904,
+      "medianViews": 31000,
+      "videos": 45,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "Infamous Death Cars That Were Lost And Found",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Gol a Gol",
+      "url": "https://www.youtube.com/channel/UCUIJHEU-ekN3pK9xVkO3UHg",
+      "subs": 3040,
+      "monthlyViews": 1118768,
+      "medianViews": 132500,
+      "videos": 14,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Brazilian Soccer Records That Will Never Be Broken",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Far Far Away Studios",
+      "url": "https://www.youtube.com/@farfarawaystudios",
+      "subs": 4930,
+      "monthlyViews": 963431,
+      "medianViews": 116000,
+      "videos": 7,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "Inside The Imperial Star Destroyer",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Its a Wrap",
+      "url": "https://www.youtube.com/@itsawrapHQ",
+      "subs": 21900,
+      "monthlyViews": 954875,
+      "medianViews": 31000,
+      "videos": 15,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "Why I Am Legend’s Outbreak Is Worse Than You Think",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "F1 Broadcast",
+      "url": "https://www.youtube.com/@f1-broadcast",
+      "subs": 2410,
+      "monthlyViews": 941443,
+      "medianViews": 55000,
+      "videos": 17,
+      "oldestVideo": "2026-09-29",
+      "topVideo": "What Christian Horner Just Said About Hamilton Is UNBELIEVABLE!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cycling Time",
+      "url": "https://www.youtube.com/channel/UCH6eX4SDSuz4ncusfNCa79Q",
+      "subs": 2670,
+      "monthlyViews": 883784,
+      "medianViews": 10000,
+      "videos": 33,
+      "oldestVideo": "2026-07-25",
+      "topVideo": "Pogačar Just Made Scary Revelations About the INVISIBLE Damage of His Crash",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Golf Rivals",
+      "url": "https://www.youtube.com/@GolfRivals",
+      "subs": 858,
+      "monthlyViews": 759458,
+      "medianViews": 81000,
+      "videos": 12,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "John Daly at His ABSOLUTE Funniest!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "WM Sports",
+      "url": "https://www.youtube.com/channel/UC497P77sOYVTFM6HRuJneoQ",
+      "subs": 15300,
+      "monthlyViews": 714454,
+      "medianViews": 40500,
+      "videos": 50,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "Chourio was the last out… and he made himself a promise. He delivered against Mason Miller",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Godtierfootball",
+      "url": "https://www.youtube.com/channel/UC0TO7vd-O6D6n62uZpmHm-w",
+      "subs": 1160,
+      "monthlyViews": 691418,
+      "medianViews": 938,
+      "videos": 29,
+      "oldestVideo": "2026-08-20",
+      "topVideo": "The phone call that haunts Dele Alli…",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NASCAR Exposed",
+      "url": "https://www.youtube.com/@NASCARExposed",
+      "subs": 2280,
+      "monthlyViews": 685506,
+      "medianViews": 15000,
+      "videos": 25,
+      "oldestVideo": "2026-10-02",
+      "topVideo": "At 52, Dale Earnhardt Jr. Finally Breaks Silence About His Father's Death",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Boxing Runway",
+      "url": "https://www.youtube.com/@BoxingRunway-i7h",
+      "subs": 2000,
+      "monthlyViews": 669700,
+      "medianViews": 10950,
+      "videos": 30,
+      "oldestVideo": "2026-09-20",
+      "topVideo": "At 61, Lennox Lewis Reveals the 5 Toughest Heavyweights He Ever Faced",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Enstorys",
+      "url": "https://www.youtube.com/@Enstorys1",
+      "subs": 1970,
+      "monthlyViews": 658221,
+      "medianViews": 10000,
+      "videos": 43,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "What If EVERY Country in EURASIA Joined a Battle Royale?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Pressing Question",
+      "url": "https://www.youtube.com/@ThePressingQuestion",
+      "subs": 4460,
+      "monthlyViews": 657202,
+      "medianViews": 11000,
+      "videos": 27,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "What They Are Not Telling You About Mauricio Pochettino",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mr Baize",
+      "url": "https://www.youtube.com/channel/UCRTsJGEnnD1rEZ1VChSJX-A",
+      "subs": 1330,
+      "monthlyViews": 639370,
+      "medianViews": 26000,
+      "videos": 8,
+      "oldestVideo": "2026-11-07",
+      "topVideo": "Why It Sucks to Be a Professional Snooker Player",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "LaunchX",
+      "url": "https://www.youtube.com/channel/UCN0muWtDgyXGQKAkC3QLKhw",
+      "subs": 555,
+      "monthlyViews": 612188,
+      "medianViews": 52000,
+      "videos": 22,
+      "oldestVideo": "2026-08-18",
+      "topVideo": "NFL Players Father and Mother Ethnicity",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tapes & Numbers",
+      "url": "https://www.youtube.com/@tapesandnumbers",
+      "subs": 1820,
+      "monthlyViews": 609745,
+      "medianViews": 33000,
+      "videos": 19,
+      "oldestVideo": "2026-11-02",
+      "topVideo": "Role Players Who Think They're Stars",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fine Margins",
+      "url": "https://www.youtube.com/@finemargins-f2g",
+      "subs": 1180,
+      "monthlyViews": 599700,
+      "medianViews": 17500,
+      "videos": 18,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "The 5 Strangest Test Matches Ever Played",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Gridiron Afterlife",
+      "url": "https://www.youtube.com/@GridironAfterlife",
+      "subs": 1370,
+      "monthlyViews": 599518,
+      "medianViews": 626,
+      "videos": 10,
+      "oldestVideo": "2026-07-29",
+      "topVideo": "Remember Brian Bosworth? At 61, The Boz Chose This LIFE Far From Football",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fundido a Negro",
+      "url": "https://www.youtube.com/channel/UCoRE29SMyZ_qGs3K_uumXmA",
+      "subs": 4420,
+      "monthlyViews": 568475,
+      "medianViews": 64000,
+      "videos": 19,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Verano Azul: Dónde Están Hoy los Niños de la Serie en 2026",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sport Culture",
+      "url": "https://www.youtube.com/channel/UCYEFqeMG8e8Cve2ZY2L1wtw",
+      "subs": 3560,
+      "monthlyViews": 554216,
+      "medianViews": 19000,
+      "videos": 13,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "Why is Désiré Doué so TERRIFYING?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NFL Darkkk",
+      "url": "https://www.youtube.com/@NFLDarkkk",
+      "subs": 1440,
+      "monthlyViews": 548738,
+      "medianViews": 998,
+      "videos": 14,
+      "oldestVideo": "2026-07-23",
+      "topVideo": "He Won 2 Super Bowls and Earned An MVP Title... But Why Does No One Remember Him?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Spreadsheet Sports Hockey",
+      "url": "https://www.youtube.com/@spreadsheetsportshockey",
+      "subs": 3430,
+      "monthlyViews": 547879,
+      "medianViews": 39000,
+      "videos": 13,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "I Built a Model to Find the Unluckiest NHL Player Ever",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Old Football Ground",
+      "url": "https://www.youtube.com/@TheOldFootballGround",
+      "subs": 1190,
+      "monthlyViews": 534401,
+      "medianViews": 6800,
+      "videos": 42,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "10 Football Grounds Away Fans Feared in 1970s England",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "FOOTBALL NAVIGATOR",
+      "url": "https://www.youtube.com/channel/UCsI0iZ7G_xTIO5_wxp7hQHA",
+      "subs": 120000,
+      "monthlyViews": 526770,
+      "medianViews": 39000,
+      "videos": 25,
+      "oldestVideo": "2026-08-26",
+      "topVideo": "Pitso Mosimane's Biography: House, Wife, Cars, Children, Net worth and Salary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Engine Legends",
+      "url": "https://www.youtube.com/@EngineLegends24H",
+      "subs": 4400,
+      "monthlyViews": 507418,
+      "medianViews": 3400,
+      "videos": 85,
+      "oldestVideo": "2026-08-26",
+      "topVideo": "The Fascinating Story of Alfa Romeo, the Italian Obsession That Never Once Learned to Compromise",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cageholic",
+      "url": "https://www.youtube.com/@cageholic",
+      "subs": 1200,
+      "monthlyViews": 500501,
+      "medianViews": 19300,
+      "videos": 8,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "UFC Fighters House Tier List..",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Second Half Football",
+      "url": "https://www.youtube.com/@SecondHalfFootball",
+      "subs": 3470,
+      "monthlyViews": 494418,
+      "medianViews": 19000,
+      "videos": 72,
+      "oldestVideo": "2026-09-01",
+      "topVideo": "Messi Was Right About Ronaldo All Along, But Nobody Noticed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Além do Campo",
+      "url": "https://www.youtube.com/channel/UCUADH1n2hOWEtwjK3qqzi-w",
+      "subs": 3570,
+      "monthlyViews": 487059,
+      "medianViews": 34500,
+      "videos": 24,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Aos 53 Anos, O Que Aconteceu com Mário Jardel É de Partir o Coração..",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Czas Mistrzów",
+      "url": "https://www.youtube.com/channel/UCVtzS-_qNxK2fk3Uv5BJ2JA",
+      "subs": 2940,
+      "monthlyViews": 470955,
+      "medianViews": 6000,
+      "videos": 65,
+      "oldestVideo": "2026-08-12",
+      "topVideo": "Tragedia Ryszarda Szurkowskiego: Pochował Obu Synów, Zanim Sam Odszedł",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "WrestleFlash",
+      "url": "https://www.youtube.com/@RealWrestleFlash",
+      "subs": 1340,
+      "monthlyViews": 441914,
+      "medianViews": 3800,
+      "videos": 13,
+      "oldestVideo": "2026-09-02",
+      "topVideo": "The Undertaker Warned Us 5 Years Ago",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "フットボールの謎解き",
+      "url": "https://www.youtube.com/channel/UCq6zmGCYVVVPRZOLZSYTW1w",
+      "subs": 1290,
+      "monthlyViews": 437761,
+      "medianViews": 15000,
+      "videos": 17,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "なぜ消えた？サッカーの「絶滅フォーメーション」5選",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten American Sports",
+      "url": "https://www.youtube.com/@forgottenamericansportsyt",
+      "subs": 1600,
+      "monthlyViews": 430577,
+      "medianViews": 1900,
+      "videos": 47,
+      "oldestVideo": "2026-09-07",
+      "topVideo": "25 Things America Will Never Get Back About Monday Night Football in the 1970s",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Pilot Graveyard",
+      "url": "https://www.youtube.com/@PilotGraveyard",
+      "subs": 3280,
+      "monthlyViews": 400669,
+      "medianViews": 15000,
+      "videos": 29,
+      "oldestVideo": "2026-08-11",
+      "topVideo": "7 Forgotten 1970s Sci-Fi TV Series Nobody Talks About Anymore",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Orange Spin",
+      "url": "https://www.youtube.com/@orange-spin",
+      "subs": 1250,
+      "monthlyViews": 391226,
+      "medianViews": 119000,
+      "videos": 3,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "China Gave Away A World Champion. She Came Back To Beat Them.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "FragilAduiostudio",
+      "url": "https://www.youtube.com/@FragilAduiostudio",
+      "subs": 13700,
+      "monthlyViews": 388673,
+      "medianViews": 37000,
+      "videos": 27,
+      "oldestVideo": "2026-08-18",
+      "topVideo": "Lucky Dube -Nobody Cares Until You Die(Emotional Music Video)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Golden Cricket Era",
+      "url": "https://www.youtube.com/@TheGoldenCricketEra",
+      "subs": 714,
+      "monthlyViews": 376687,
+      "medianViews": 16500,
+      "videos": 12,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "At 82, Clive Lloyd Reveals the 5 Greatest Cricketers He Ever Witnessed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Secretos del Rodaje",
+      "url": "https://www.youtube.com/@secretosdelrodaje_es",
+      "subs": 11200,
+      "monthlyViews": 343851,
+      "medianViews": 90500,
+      "videos": 40,
+      "oldestVideo": "2026-09-21",
+      "topVideo": "Contacto (1997): La Escena Eliminada Que Reveló el Verdadero Propósito de los Alienígenas",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Matchday Tennis",
+      "url": "https://www.youtube.com/@MatchdayTennis",
+      "subs": 2200,
+      "monthlyViews": 342852,
+      "medianViews": 35000,
+      "videos": 16,
+      "oldestVideo": "2026-08-20",
+      "topVideo": "9 Tennis Records That Will NEVER Be Broken",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Legends Life Story",
+      "url": "https://www.youtube.com/channel/UCZ2Eh8sOwX14Axqyc0IRxJw",
+      "subs": 1740,
+      "monthlyViews": 342102,
+      "medianViews": 2350,
+      "videos": 42,
+      "oldestVideo": "2026-08-27",
+      "topVideo": "❤️ Bollywood Then vs Now | Legendary Bollywood Actors & Actresses 💔",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "CountryBall Factory",
+      "url": "https://www.youtube.com/@countryball_factory",
+      "subs": 1330,
+      "monthlyViews": 339910,
+      "medianViews": 8500,
+      "videos": 21,
+      "oldestVideo": "2026-10-03",
+      "topVideo": "Making Every Oceania Countryball 🌏 Australia to Palau | Satisfying Paint, Airbrush & Stamp ASMR",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Boxing league",
+      "url": "https://www.youtube.com/@Boxingleagues",
+      "subs": 1260,
+      "monthlyViews": 336000,
+      "medianViews": 6700,
+      "videos": 29,
+      "oldestVideo": "2026-07-29",
+      "topVideo": "At 67, John McEnroe Reveals The 5 Greatest Players He Ever Saw",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Etapa Diamante Mexicano",
+      "url": "https://www.youtube.com/channel/UC70zOli7D0vlJEnMw3NyeOA",
+      "subs": 4200,
+      "monthlyViews": 316000,
+      "medianViews": 502,
+      "videos": 35,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "10 ACRTICES MAS ASQUEROSAS Y S3XUAL3S DEL CINE DE ORO MEXICANO",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NASCAR Decoded",
+      "url": "https://www.youtube.com/channel/UC-tUKUEk5LyJWf-WdlY3jag",
+      "subs": 1500,
+      "monthlyViews": 296348,
+      "medianViews": 2200,
+      "videos": 33,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "Dale Earnhardt Jr. Finally Spoke How Teresa Earnhardt Looted His Family",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Surfing Lore",
+      "url": "https://www.youtube.com/@surfinglore",
+      "subs": 1410,
+      "monthlyViews": 292956,
+      "medianViews": 20000,
+      "videos": 15,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "The Wave 100 Miles Out To Sea (Where Greg Long Nearly Drowned)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "YureiTales",
+      "url": "https://www.youtube.com/@YūreiTales",
+      "subs": 16900,
+      "monthlyViews": 290291,
+      "medianViews": 67000,
+      "videos": 17,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "If You Hear \"Po… Po… Po…\", Never Look Up",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "LA ÚLTIMA OVACIÓN",
+      "url": "https://www.youtube.com/channel/UCzpbeOFIwmIA1yKKj0mkmxw",
+      "subs": 3120,
+      "monthlyViews": 286085,
+      "medianViews": 23000,
+      "videos": 25,
+      "oldestVideo": "2026-09-20",
+      "topVideo": "LA COBRA, EL MAESTRO DE HUGO SÁNCHEZ — Su última BATALLA... terminó en TRAGEDIA",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Past Reflections",
+      "url": "https://www.youtube.com/channel/UCnOnFqyh69qi3anE_2PMIIQ",
+      "subs": 1800,
+      "monthlyViews": 278466,
+      "medianViews": 4950,
+      "videos": 24,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "🌟 THEY THOUGHT NOBODY WAS WATCHING : Rare Photos That Finally Resurfaced (1940s–80s)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Leyendas del Barrio",
+      "url": "https://www.youtube.com/@leyendas_del_barrio_26",
+      "subs": 6920,
+      "monthlyViews": 275281,
+      "medianViews": 24000,
+      "videos": 53,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "¿Recuerdas a Cabinho? A los 78 años vive solo cerca de las FAVELAS de Bahía",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Globallia",
+      "url": "https://www.youtube.com/@Globallia1",
+      "subs": 2640,
+      "monthlyViews": 274153,
+      "medianViews": 5500,
+      "videos": 14,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "195 COUNTRYBALLS × SQUID GAME — Only 1 Survives!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Stock Car Revealed",
+      "url": "https://www.youtube.com/@StockCarRevealed",
+      "subs": 1220,
+      "monthlyViews": 263000,
+      "medianViews": 3400,
+      "videos": 49,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "10 NASCAR Drivers Who Ended Up in PRISON",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Toon'd",
+      "url": "https://www.youtube.com/@Максимка-д7к",
+      "subs": 2160,
+      "monthlyViews": 258547,
+      "medianViews": 3100,
+      "videos": 17,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "Silent Cartoon Characters Who Finally Spoke",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AtlasPopMaps",
+      "url": "https://www.youtube.com/@AtlasPopMaps",
+      "subs": 2010,
+      "monthlyViews": 231169,
+      "medianViews": 21000,
+      "videos": 22,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "What If Every Country in Asia Joined a Battle Royale?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Racing Engine Archives",
+      "url": "https://www.youtube.com/@RacingEngineArchives",
+      "subs": 2000,
+      "monthlyViews": 231000,
+      "medianViews": 2300,
+      "videos": 41,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "Chrysler Stuffed a 426 Hemi Into Its Smallest Cars — Then Stripped Them Bare",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Britain's TV Secrets",
+      "url": "https://www.youtube.com/@BritainsTVSecrets",
+      "subs": 1930,
+      "monthlyViews": 228045,
+      "videos": 28,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "12 British Sitcom Stars Who Were ALWAYS DRUNK",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Series de Antes",
+      "url": "https://www.youtube.com/channel/UCgz6ph6fmbkt7PNHhR8I1oQ",
+      "subs": 4130,
+      "monthlyViews": 225491,
+      "medianViews": 32500,
+      "videos": 30,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Los Dukes de Hazzard (1979) El Auto Que Terminó Sacando a la Serie de la Televisión",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Kicker Legenden",
+      "url": "https://www.youtube.com/channel/UCQigvnH8FeBP-B1xHZ-7QYQ",
+      "subs": 1210,
+      "monthlyViews": 224041,
+      "medianViews": 13000,
+      "videos": 25,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "At 75: Horst Hrubesch – The 5 Football Stars I Will Never Forget!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "burnerboijoker",
+      "url": "https://www.youtube.com/@burnerboijoker",
+      "subs": 2130,
+      "monthlyViews": 209691,
+      "medianViews": 11000,
+      "videos": 18,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "The MLB is Terrified of This Team",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Apex Vault",
+      "url": "https://www.youtube.com/@theapexvaultyt",
+      "subs": 1130,
+      "monthlyViews": 206436,
+      "medianViews": 8900,
+      "videos": 8,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Extremely RICH F1 Drivers Who Live Like They Are POOR",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 5
+}

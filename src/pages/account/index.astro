@@ -151,7 +151,7 @@ import Notice from '../../components/Notice.astro';
       };
       if (!data.ok) throw new Error();
       if (!data.items.length) {
-        box.innerHTML = `<div class="acct__empty glass"><p>No templates yet. Explore the niches, then buy the template that fits the videos you want to make. Templates you buy, and free ones, appear here to download.</p>
+        box.innerHTML = `<div class="acct__empty glass"><p>No templates yet. Explore the niches, then buy the template that fits the videos you want to make. Templates you buy appear here to download.</p>
           <div class="acct__emptybtns"><a class="btn btn--primary btn--sm" href="/niches/">Explore niches</a> <a class="btn btn--ghost btn--sm" href="/templates/">Browse templates</a></div></div>`;
         return;
       }

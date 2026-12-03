@@ -5,12 +5,14 @@
  *
  * Bindings (wrangler.toml):
  *   DB     D1 database: accounts, sessions, payments, subscribers
- *   FILES  R2 bucket: paid files (optional until R2 is enabled)
+ *   FILES  R2 bucket: paid files (optional; the private data repo is used instead when DATA_REPO_TOKEN is set)
  *   ASSETS the built static site (provided by Pages)
  *
  * Secrets (Cloudflare dashboard -> Pages project -> Settings -> Variables, type "Secret"):
  *   RESEND_API_KEY  sends sign-in and payment emails
  *   ADMIN_EMAILS    comma-separated emails allowed to open /admin/ and approve payments
+ *   DATA_REPO_TOKEN read-only GitHub token for the private data repo; paid files are
+ *                   downloaded from its template-files/<slug>/ folders (server/files.ts)
  *
  * Payment details shown to signed-in members on /pay/. Kept out of git on
  * purpose; set them as variables (or secrets) in the Pages project. A method
@@ -41,6 +43,12 @@ export interface Env {
   PAY_EASYPAISA_NUMBER?: string;
   PAY_JAZZCASH_TITLE?: string;
   PAY_JAZZCASH_NUMBER?: string;
+  /** Read-only token for the private data repo that holds the paid files. */
+  DATA_REPO_TOKEN?: string;
+  /** owner/name of that repo; default Moshsin1991/utube-radar. */
+  DATA_REPO?: string;
+  /** Branch to read; default the repo's default branch. */
+  DATA_BRANCH?: string;
   /** Local development only: return the sign-in link in the API response. Ignored unless the host is localhost. */
   DEV_SHOW_LOGIN_LINK?: string;
 }

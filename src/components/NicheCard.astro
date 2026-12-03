@@ -43,7 +43,7 @@ const ideaCount = niche.sections.find((s) => s.id === 'ideas')?.statements.lengt
   <p class="ncard__sum">{niche.summary}</p>
 
   <footer class="ncard__foot">
-    <span class="mono muted">{subCount} sub-niches · {ideaCount} content ideas</span>
+    <span class="mono muted">{niche.channels.length ? `${niche.channels.length} breakout channel${niche.channels.length === 1 ? '' : 's'}` : `${subCount} sub-niches · ${ideaCount} content ideas`}</span>
     <span class="ncard__go" aria-hidden="true">View <Glyph name="arrow" size={16} /></span>
   </footer>
 </article>

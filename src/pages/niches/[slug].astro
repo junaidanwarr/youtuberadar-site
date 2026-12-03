@@ -6,7 +6,7 @@ import TemplateCard from '../../components/TemplateCard.astro';
 import EvidenceLegend from '../../components/EvidenceLegend.astro';
 import { niches } from '../../data/niches';
 import { categoryBySlug } from '../../data/categories';
-import { templateBySlug } from '../../data/templates';
+import { templateBySlug, templates } from '../../data/templates';
 import type { Niche } from '../../data/types';
 
 export function getStaticPaths() {
@@ -18,11 +18,19 @@ interface Props {
 }
 const { niche } = Astro.props;
 const cat = categoryBySlug(niche.category)!;
-const related = niche.relatedTemplates.map(templateBySlug).filter((t) => !!t);
+// Hand-picked templates first; otherwise the templates made for this category.
+const picked = niche.relatedTemplates.map(templateBySlug).filter((t) => !!t);
+const related = picked.length
+  ? picked
+  : [...templates].filter((t) => t.categories.includes(niche.category)).sort((a, b) => a.order - b.order).slice(0, 3);
+const channels = niche.channels;
+const fmt = (n?: number) =>
+  n === undefined ? '—' : n >= 1e9 ? `${(n / 1e9).toFixed(1).replace(/\.0$/, '')}B` : n >= 1e6 ? `${(n / 1e6).toFixed(1).replace(/\.0$/, '')}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n);
 const demo = niche.status === 'demo';
 
 const toc = [
   { id: 'introduction', title: 'Introduction' },
+  ...(channels.length ? [{ id: 'channels', title: 'Breakout channels' }] : []),
   ...niche.sections.map((s) => ({ id: s.id, title: s.title })),
   { id: 'evidence', title: 'Research and evidence' },
   { id: 'templates', title: 'Make it with a template' },
@@ -102,6 +110,59 @@ const schema = {
         </section>
 
         {
+          channels.length > 0 && (
+            <section id="channels" class="nd-sec" data-channels>
+              <h2><span class="nd-num">✦</span>Breakout channels</h2>
+              <p class="muted">
+                {channels.length} channel{channels.length === 1 ? '' : 's'}, biggest first. Click a column to sort. Monthly views are
+                approximate; every channel links to YouTube so you can check it yourself.
+              </p>
+              {channels.length > 12 && (
+                <input class="ch-search" type="search" placeholder="Filter by channel or video title" aria-label="Filter channels" data-ch-filter />
+              )}
+              <div class="ch-wrap">
+                <table class="ch-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">#</th>
+                      <th scope="col"><button type="button" data-sort="name">Channel</button></th>
+                      <th scope="col" class="num"><button type="button" data-sort="monthly" aria-sort="descending">Monthly views</button></th>
+                      <th scope="col" class="num"><button type="button" data-sort="subs">Subscribers</button></th>
+                      <th scope="col" class="num"><button type="button" data-sort="videos">Videos</button></th>
+                      <th scope="col" class="num"><button type="button" data-sort="median">Median views</button></th>
+                      <th scope="col"><button type="button" data-sort="first">First video</button></th>
+                      <th scope="col">Top video</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {channels.map((c, i) => (
+                      <tr
+                        data-name={c.name.toLowerCase()}
+                        data-monthly={c.monthlyViews ?? -1}
+                        data-subs={c.subs ?? -1}
+                        data-videos={c.videos ?? -1}
+                        data-median={c.medianViews ?? -1}
+                        data-first={c.oldestVideo ?? ''}
+                        data-text={`${c.name} ${c.topVideo ?? ''}`.toLowerCase()}
+                      >
+                        <td class="mono muted" data-rank>{i + 1}</td>
+                        <td><a class="textlink" href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a></td>
+                        <td class="num">{fmt(c.monthlyViews)}</td>
+                        <td class="num">{fmt(c.subs)}</td>
+                        <td class="num">{c.videos ?? '—'}</td>
+                        <td class="num">{fmt(c.medianViews)}</td>
+                        <td class="mono">{c.oldestVideo ?? '—'}</td>
+                        <td class="ch-top">{c.topVideo ?? '—'}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )
+        }
+
+        {
           niche.sections.map((sec, i) => (
             <section id={sec.id} class="nd-sec">
               <h2><span class="nd-num">{String(i + 2).padStart(2, '0')}</span>{sec.title}</h2>
@@ -176,7 +237,118 @@ const schema = {
   </article>
 </Base>
 
+<script>
+  // Sort and filter the breakout-channel table.
+  for (const box of document.querySelectorAll<HTMLElement>('[data-channels]')) {
+    const body = box.querySelector('tbody')!;
+    const rows = [...body.querySelectorAll<HTMLTableRowElement>('tr')];
+    let key = 'monthly';
+    let dir = -1;
+    const renumber = () => {
+      let n = 0;
+      for (const r of body.querySelectorAll<HTMLTableRowElement>('tr')) if (!r.hidden) r.querySelector('[data-rank]')!.textContent = String(++n);
+    };
+    box.querySelectorAll<HTMLButtonElement>('[data-sort]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const k = b.dataset.sort!;
+        dir = k === key ? -dir : k === 'name' || k === 'first' ? 1 : -1;
+        key = k;
+        box.querySelectorAll('[data-sort]').forEach((x) => x.removeAttribute('aria-sort'));
+        b.setAttribute('aria-sort', dir === 1 ? 'ascending' : 'descending');
+        const val = (r: HTMLTableRowElement) => r.dataset[k] ?? '';
+        rows.sort((a, c) => {
+          const x = val(a), y = val(c);
+          const nx = Number(x), ny = Number(y);
+          // Missing values (-1 or empty) always go last.
+          if (x === '' || x === '-1') return 1;
+          if (y === '' || y === '-1') return -1;
+          return (Number.isFinite(nx) && Number.isFinite(ny) && k !== 'first' && k !== 'name' ? nx - ny : x.localeCompare(y)) * dir;
+        });
+        body.append(...rows);
+        renumber();
+      }),
+    );
+    box.querySelector<HTMLInputElement>('[data-ch-filter]')?.addEventListener('input', (e) => {
+      const q = (e.target as HTMLInputElement).value.trim().toLowerCase();
+      for (const r of rows) r.hidden = !!q && !r.dataset.text!.includes(q);
+      renumber();
+    });
+  }
+</script>
+
 <style>
+  .ch-search {
+    width: min(420px, 100%);
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line-strong);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--ink);
+    font: inherit;
+  }
+  .ch-wrap {
+    max-height: 640px;
+    overflow: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .ch-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  .ch-table th,
+  .ch-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .ch-table thead th {
+    position: sticky;
+    top: 0;
+    background: #0d1020;
+    z-index: 1;
+    white-space: nowrap;
+  }
+  .ch-table th button {
+    all: unset;
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .ch-table th button[aria-sort] {
+    color: var(--ink);
+  }
+  .ch-table th button[aria-sort='descending']::after {
+    content: ' ↓';
+  }
+  .ch-table th button[aria-sort='ascending']::after {
+    content: ' ↑';
+  }
+  .ch-table th:first-child,
+  .ch-table th:last-child {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 400;
+  }
+  .ch-table .num {
+    text-align: right;
+    white-space: nowrap;
+  }
+  .ch-table .ch-top {
+    color: var(--ink-soft);
+    min-width: 260px;
+  }
+  .ch-table tr[hidden] {
+    display: none;
+  }
   .nd-head {
     position: relative;
   }

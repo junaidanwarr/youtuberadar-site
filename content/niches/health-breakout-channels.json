@@ -1,0 +1,451 @@
+{
+  "title": "Health: Breakout Channels",
+  "category": "health",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "31 new Health channels pulling around 446K monthly views within months of launch. Updated weekly.",
+  "intro": "These Health channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 31 Health channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/health-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Green Gains on YouTube",
+      "url": "https://www.youtube.com/@green-gains-en",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Dr. Cale Smith on YouTube",
+      "url": "https://www.youtube.com/@Dr.CaleSmith",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Healing & Health on YouTube",
+      "url": "https://www.youtube.com/@HealingHealth-l4c",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Beyond The Farm on YouTube",
+      "url": "https://www.youtube.com/@BeyondTheFarmUS",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "The Garden Edit on YouTube",
+      "url": "https://www.youtube.com/channel/UC9pIqsP2hlT6NCLSL7cEhOA",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 446K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Green Gains, gets about 2M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "31 new channels in Health reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 5K subscribers, 22 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“AI Reveals What 20 Push Ups a Day REALLY Does to Your Body”: the most-viewed video on Green Gains.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?”: the most-viewed video on Dr. Cale Smith.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“Doctor Warns: That Stuck Throat Mucus Is NOT What You Think!”: the most-viewed video on Healing & Health.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Inside the World's Largest Walnut Farm | Complete Harvesting Process”: the most-viewed video on Beyond The Farm.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“15 Garden Features That Look EXPENSIVE But Cost Under $100”: the most-viewed video on The Garden Edit.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Green Gains",
+      "url": "https://www.youtube.com/@green-gains-en",
+      "subs": 3840,
+      "monthlyViews": 2014402,
+      "medianViews": 4200,
+      "videos": 25,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "AI Reveals What 20 Push Ups a Day REALLY Does to Your Body",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Cale Smith",
+      "url": "https://www.youtube.com/@Dr.CaleSmith",
+      "subs": 24300,
+      "monthlyViews": 1485292,
+      "medianViews": 29000,
+      "videos": 18,
+      "oldestVideo": "2026-09-03",
+      "topVideo": "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Healing & Health",
+      "url": "https://www.youtube.com/@HealingHealth-l4c",
+      "subs": 9570,
+      "monthlyViews": 1041222,
+      "medianViews": 1400,
+      "videos": 30,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "Doctor Warns: That Stuck Throat Mucus Is NOT What You Think!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Beyond The Farm",
+      "url": "https://www.youtube.com/@BeyondTheFarmUS",
+      "subs": 1460,
+      "monthlyViews": 1038933,
+      "medianViews": 3600,
+      "videos": 12,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Inside the World's Largest Walnut Farm | Complete Harvesting Process",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Garden Edit",
+      "url": "https://www.youtube.com/channel/UC9pIqsP2hlT6NCLSL7cEhOA",
+      "subs": 8150,
+      "monthlyViews": 959344,
+      "medianViews": 5900,
+      "videos": 9,
+      "oldestVideo": "2026-10-02",
+      "topVideo": "15 Garden Features That Look EXPENSIVE But Cost Under $100",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Franklin Senior Health",
+      "url": "https://www.youtube.com/@Dr.Franklin-SeniorHealth",
+      "subs": 125000,
+      "monthlyViews": 772567,
+      "medianViews": 4700,
+      "videos": 9,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "He Died In His Sleep From Doing This — Doctors Beg Seniors To Stop (Heart Attack & Stroke Warning)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Today's Foods Investigated",
+      "url": "https://www.youtube.com/@Todaysfoodsinvestigated",
+      "subs": 8660,
+      "monthlyViews": 736620,
+      "medianViews": 867,
+      "videos": 31,
+      "oldestVideo": "2026-09-03",
+      "topVideo": "16 Ice Cream Brands to Never Buy And 7 That Are Actually Real",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Walking Science",
+      "url": "https://www.youtube.com/channel/UCIAawn4lKj1DEkF7p3V0rMw",
+      "subs": 3330,
+      "monthlyViews": 672000,
+      "medianViews": 755,
+      "videos": 137,
+      "oldestVideo": "2026-07-27",
+      "topVideo": "Your Walk Could Burn More Fat If You Follow These 3 Rules",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Healthy Life Secrets",
+      "url": "https://www.youtube.com/@HealthyLifeSecrets-f1l",
+      "subs": 6820,
+      "monthlyViews": 653389,
+      "medianViews": 955,
+      "videos": 22,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "3 Powerful Vitamins That Boost Collagen & Make Skin Look Younger Worked for 24s",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Liesa Harte, M.D. | Healthy Aging",
+      "url": "https://www.youtube.com/channel/UCQspUu3C3ZvWgL9pQ99wkYg",
+      "subs": 23800,
+      "monthlyViews": 646428,
+      "medianViews": 17000,
+      "videos": 19,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "6 Hidden Triggers of Sudden Decline After 70 (Don't Ignore These)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Wade Collins",
+      "url": "https://www.youtube.com/channel/UC1rXgYI3Eqsyyt06QEbGg3Q",
+      "subs": 16800,
+      "monthlyViews": 640918,
+      "medianViews": 3600,
+      "videos": 11,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "How Often Should You Shower After 60? 7 Shocking Facts Most Seniors Never Hear",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Food, Health & Science",
+      "url": "https://www.youtube.com/@FoodHealthScience-g5q",
+      "subs": 34500,
+      "monthlyViews": 635000,
+      "medianViews": 20000,
+      "videos": 18,
+      "oldestVideo": "2026-09-14",
+      "topVideo": "Doctors Are Stunned Eat This One Food Every Day Watch What Happens to Inflammation | Dr. William Li",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Senior Health Board",
+      "url": "https://www.youtube.com/channel/UCkkVU1WKciGh02Lb8AaCZVQ",
+      "subs": 5140,
+      "monthlyViews": 634867,
+      "medianViews": 856,
+      "videos": 22,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "5 Medical Checkups I’d NEVER Get After 70 (#1 Is the One Everyone Gets) — Doctor Explains",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Desert Sprout",
+      "url": "https://www.youtube.com/@DesertSprout99",
+      "subs": 2990,
+      "monthlyViews": 589542,
+      "medianViews": 36000,
+      "videos": 17,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "Inside the World's Largest Desert Walnut Orchard | Nobody Saw This Coming",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PhysiqueLab",
+      "url": "https://www.youtube.com/@PhysiqueLaab",
+      "subs": 2520,
+      "monthlyViews": 556000,
+      "medianViews": 936,
+      "videos": 26,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "What Happens to Your Body If You Plank Only 1 Minute a Day",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Maki Bennett",
+      "url": "https://www.youtube.com/channel/UCYvd-AWIJPkB7jAwYYUp7jw",
+      "subs": 2520,
+      "monthlyViews": 445590,
+      "medianViews": 182,
+      "videos": 29,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "How Often Should You Walk After 60? 7 Surprising Facts Every Senior Should Know!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bementum",
+      "url": "https://www.youtube.com/@bementum",
+      "subs": 1980,
+      "monthlyViews": 442872,
+      "medianViews": 1200,
+      "videos": 19,
+      "oldestVideo": "2026-08-12",
+      "topVideo": "What 5 Minutes of Farmer’s Walk a Day Does to Your Body",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Food Facts",
+      "url": "https://www.youtube.com/channel/UC3r3TkvjWfq0uAUM0L8JWtQ",
+      "subs": 5950,
+      "monthlyViews": 406529,
+      "medianViews": 373,
+      "videos": 24,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "This Is What MAGNESIUM Does to Your KIDNEYS If You Take It EVERY DAY",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Organ Drama",
+      "url": "https://www.youtube.com/@OrganDramaEnglish",
+      "subs": 14200,
+      "monthlyViews": 391730,
+      "medianViews": 60000,
+      "videos": 53,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "Your Organs When You Hold Your Pee For A Long Time",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mapa Corporal",
+      "url": "https://www.youtube.com/@MapaCorporal",
+      "subs": 7630,
+      "monthlyViews": 354161,
+      "medianViews": 17000,
+      "videos": 31,
+      "oldestVideo": "2026-08-28",
+      "topVideo": "Cada Dolor de Cabeza Explicado en 15 Minutos: Dónde Nace Cada Uno y Qué lo Dispara",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Caleb Smith",
+      "url": "https://www.youtube.com/@Dr.CalebSmith-l9e",
+      "subs": 4560,
+      "monthlyViews": 345154,
+      "medianViews": 547,
+      "videos": 13,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "Cardiologist Warns: This Sleeping Position Increases STROKE Risk Overnight!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Timebound",
+      "url": "https://www.youtube.com/@TimeboundWorld",
+      "subs": 3850,
+      "monthlyViews": 327982,
+      "medianViews": 25000,
+      "videos": 27,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "How a Human Baby Develops From Week 1 to Birth",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Longevity & Wellness",
+      "url": "https://www.youtube.com/@LongevityWellness-j6d",
+      "subs": 2720,
+      "monthlyViews": 315869,
+      "medianViews": 2300,
+      "videos": 19,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "History of Infections",
+      "url": "https://www.youtube.com/@HistoryofInfections",
+      "subs": 2730,
+      "monthlyViews": 307338,
+      "medianViews": 6050,
+      "videos": 18,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "The 10 Deadliest Bacteria in History (Ranked by an Infectious Disease Doctor",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Health & Science",
+      "url": "https://www.youtube.com/@HealthScience-t7e",
+      "subs": 3280,
+      "monthlyViews": 303999,
+      "medianViews": 468,
+      "videos": 25,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Women 50+: Add THIS to Your Water Daily to Stop Hair Loss FAST",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Oakheart Longevity",
+      "url": "https://www.youtube.com/@Dr.OakheartLongevity",
+      "subs": 3500,
+      "monthlyViews": 292662,
+      "medianViews": 338,
+      "videos": 24,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "What Really Happens When You Go Under Anesthesia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NDL Farm",
+      "url": "https://www.youtube.com/@NDLFarm",
+      "subs": 866,
+      "monthlyViews": 235133,
+      "medianViews": 24000,
+      "videos": 27,
+      "oldestVideo": "2026-10-03",
+      "topVideo": "Inside the World's Most Advanced Mega Farms – Thousands of Agricultural Machines Working Nonstop",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Aging Decoded",
+      "url": "https://www.youtube.com/channel/UCBFjUUiyeBLBXVLkMsfLGZQ",
+      "subs": 5470,
+      "monthlyViews": 234958,
+      "medianViews": 237,
+      "videos": 18,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "Over 60? Add This ONE Powerful Breakfast Food to Support Stronger Muscles",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dr. Arlo Elian",
+      "url": "https://www.youtube.com/@Dr.ArloElian-YT",
+      "subs": 4800,
+      "monthlyViews": 227888,
+      "medianViews": 4200,
+      "videos": 10,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "Doctor Explains: What Happens When You Start Eating Peanut Butter Everyday",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Silas Mercer Farmstead",
+      "url": "https://www.youtube.com/channel/UCgF9qb15iTzT7O1MtnOwLxQ",
+      "subs": 59600,
+      "monthlyViews": 226174,
+      "videos": 170,
+      "oldestVideo": "2026-07-29",
+      "topVideo": "Better Than Peppers. Grows In The Cold & Lasts For Decades (Don't Buy White Seeds).",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Simple Health Lab",
+      "url": "https://www.youtube.com/channel/UCCOFHsXlT-_BaqWMx5YoWcA",
+      "subs": 3790,
+      "monthlyViews": 200000,
+      "medianViews": 476,
+      "videos": 17,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Doctor Explains: What Happens When You Start Eating Peanut Butter Every Day?",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 11
+}

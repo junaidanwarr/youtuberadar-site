@@ -1,0 +1,636 @@
+{
+  "title": "Celebrity: Breakout Channels",
+  "category": "celebrity",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "48 new Celebrity channels pulling around 700K monthly views within months of launch. Updated weekly.",
+  "intro": "These Celebrity channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 48 Celebrity channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/celebrity-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Boulevard Viral on YouTube",
+      "url": "https://www.youtube.com/@BoulevardViral",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "CelebVanta on YouTube",
+      "url": "https://www.youtube.com/@CelebVanta01",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Sovrenza on YouTube",
+      "url": "https://www.youtube.com/@Sovrenza",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Professor Vantage on YouTube",
+      "url": "https://www.youtube.com/@Professor_Vantage",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Backdrop Cinema on YouTube",
+      "url": "https://www.youtube.com/@BackdropCinema",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 700K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Boulevard Viral, gets about 5.3M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "48 new channels in Celebrity reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 3K subscribers, 19 videos, a first video about 2 months old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“Adam Sandler Forgets He's A Celebrity For 10 Minutes Straight”: the most-viewed video on Boulevard Viral.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“Celebrity Surprises That Will Melt Your Heart 🥹”: the most-viewed video on CelebVanta.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“When Hollywood Legends Were Asked About Jason Statham”: the most-viewed video on Sovrenza.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“The Tragic Death of World's Legendary Rappers”: the most-viewed video on Professor Vantage.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“There Will Never Be Another Fairuza Balk”: the most-viewed video on Backdrop Cinema.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Boulevard Viral",
+      "url": "https://www.youtube.com/@BoulevardViral",
+      "subs": 2310,
+      "monthlyViews": 5347082,
+      "medianViews": 192000,
+      "videos": 5,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "Adam Sandler Forgets He's A Celebrity For 10 Minutes Straight",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "CelebVanta",
+      "url": "https://www.youtube.com/@CelebVanta01",
+      "subs": 2450,
+      "monthlyViews": 4026583,
+      "medianViews": 499,
+      "videos": 5,
+      "oldestVideo": "2026-09-09",
+      "topVideo": "Celebrity Surprises That Will Melt Your Heart 🥹",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sovrenza",
+      "url": "https://www.youtube.com/@Sovrenza",
+      "subs": 5370,
+      "monthlyViews": 2458505,
+      "videos": 19,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "When Hollywood Legends Were Asked About Jason Statham",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Professor Vantage",
+      "url": "https://www.youtube.com/@Professor_Vantage",
+      "subs": 3040,
+      "monthlyViews": 2100000,
+      "medianViews": 1700,
+      "videos": 18,
+      "oldestVideo": "2026-06-21",
+      "topVideo": "The Tragic Death of World's Legendary Rappers",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Backdrop Cinema",
+      "url": "https://www.youtube.com/@BackdropCinema",
+      "subs": 5650,
+      "monthlyViews": 1667223,
+      "medianViews": 131000,
+      "videos": 6,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "There Will Never Be Another Fairuza Balk",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Rowsper",
+      "url": "https://www.youtube.com/@Rowsper",
+      "subs": 8370,
+      "monthlyViews": 1287147,
+      "videos": 13,
+      "oldestVideo": "2026-09-05",
+      "topVideo": "The Tragic Story of the Galvin Siblings – 6 Schizophrenic Brothers",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Belmorra",
+      "url": "https://www.youtube.com/channel/UCv9DwoMmRLkIrkrTsnxjLlw",
+      "subs": 13000,
+      "monthlyViews": 1263363,
+      "medianViews": 341500,
+      "videos": 20,
+      "oldestVideo": "2026-07-21",
+      "topVideo": "Nobody Can Handle Cillian Murphy's NONCHALANT Personality",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Timeless Films",
+      "url": "https://www.youtube.com/@TimelessFilms77",
+      "subs": 2560,
+      "monthlyViews": 1223689,
+      "medianViews": 7800,
+      "videos": 31,
+      "oldestVideo": "2026-09-18",
+      "topVideo": "50 Famous Hollywood Actors and Their Sons..",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hollywood Revealed",
+      "url": "https://www.youtube.com/@HollywoodRevealedYT",
+      "subs": 22200,
+      "monthlyViews": 1138342,
+      "medianViews": 10000,
+      "videos": 141,
+      "oldestVideo": "2026-05-19",
+      "topVideo": "15 Classic TV Stars Who Died Alone And Nobody Knew",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TheFiles",
+      "url": "https://www.youtube.com/@thefilests",
+      "subs": 1910,
+      "monthlyViews": 1105224,
+      "medianViews": 6700,
+      "videos": 47,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "12 Beloved Classic TV Stars Their Own Cast Secretly Couldn't Stand",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Eneida Williams",
+      "url": "https://www.youtube.com/@EneidaWilliams-g5b",
+      "subs": 1040,
+      "monthlyViews": 1046456,
+      "medianViews": 4722,
+      "videos": 4,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "Nobody Expected Malia and Sasha Obama To Be This Funny",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Famous Farewell",
+      "url": "https://www.youtube.com/@FamousFarewell-p5v",
+      "subs": 3530,
+      "monthlyViews": 1031072,
+      "medianViews": 8700,
+      "videos": 9,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "17 Famous Actors Who Died in the Last Few Days | Celebrity Deaths 2026",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Old Hollywood Arena",
+      "url": "https://www.youtube.com/@OldHollywoodArena",
+      "subs": 5860,
+      "monthlyViews": 999063,
+      "medianViews": 92000,
+      "videos": 12,
+      "oldestVideo": "2026-09-21",
+      "topVideo": "35 FAMOUS WOMEN Who Had NO CLUE Their Husbands Were GAY",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "STAR FRENZY",
+      "url": "https://www.youtube.com/@STAR_FRENZY",
+      "subs": 23700,
+      "monthlyViews": 933191,
+      "medianViews": 1000,
+      "videos": 9,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Young Sheldon (2017) Cast Tragic Then and Now 🥲",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Nostalgic Moments",
+      "url": "https://www.youtube.com/@NostalgicMomentsTV",
+      "subs": 1510,
+      "monthlyViews": 930834,
+      "medianViews": 86000,
+      "videos": 19,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "PRETTY WOMAN (1990) Cast Then and Now | 36 Years Later",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Paul McCartney Archives",
+      "url": "https://www.youtube.com/@paulmccartneyarchives",
+      "subs": 13800,
+      "monthlyViews": 912411,
+      "medianViews": 70500,
+      "videos": 14,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Inside Paul McCartney's MASSIVE Arizona Ranch...He OWNS A City",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Backstory",
+      "url": "https://www.youtube.com/channel/UCIKlsCSxKHNADQgNEyLY1tQ",
+      "subs": 16300,
+      "monthlyViews": 882963,
+      "medianViews": 83000,
+      "videos": 17,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "What Really Happened to Every Building Trump Put His Name On",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "MK Vintage",
+      "url": "https://www.youtube.com/@Mk.Vintage",
+      "subs": 1110,
+      "monthlyViews": 855617,
+      "medianViews": 68000,
+      "videos": 8,
+      "oldestVideo": "2026-08-15",
+      "topVideo": "70+ Most Handsome TV Actors of the 1970s–1990s: Then and Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Star Unscripted",
+      "url": "https://www.youtube.com/channel/UCdjbvbsS3_Zq-WoCrFyRKnQ",
+      "subs": 6010,
+      "monthlyViews": 829504,
+      "medianViews": 8300,
+      "videos": 38,
+      "oldestVideo": "2026-07-29",
+      "topVideo": "Michael Caine is So Funny Without Even Trying, It's RIDICULOUS!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Billionham Palace",
+      "url": "https://www.youtube.com/@BillionhamPalace",
+      "subs": 1730,
+      "monthlyViews": 771861,
+      "medianViews": 2950,
+      "videos": 12,
+      "oldestVideo": "2026-11-01",
+      "topVideo": "What Happened To The Grand Tour Millions… Three Men, Three Very Different Endings",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Legends Revealed",
+      "url": "https://www.youtube.com/@LegendsRevealed-gb",
+      "subs": 2210,
+      "monthlyViews": 747256,
+      "medianViews": 35000,
+      "videos": 6,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "40 Most HATED Classic TV Stars",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "OBITDROP",
+      "url": "https://www.youtube.com/@OBITDROP",
+      "subs": 2370,
+      "monthlyViews": 741201,
+      "videos": 18,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "Legendary Child Actors You Won't Believe Are No Longer Alive",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hollywood Then & Now",
+      "url": "https://www.youtube.com/@HollywoodTNN",
+      "subs": 5720,
+      "monthlyViews": 717093,
+      "medianViews": 52000,
+      "videos": 4,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Henry Danger (2014) Cast Tragic Then and Now 2026",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "KindreD",
+      "url": "https://www.youtube.com/channel/UCcQCmfUlrio5w9fYfmsJXMg",
+      "subs": 4330,
+      "monthlyViews": 710914,
+      "medianViews": 488500,
+      "videos": 8,
+      "oldestVideo": "2026-07-30",
+      "topVideo": "When Celebrities Couldn't Handle Clint Eastwood ZERO Filter!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Never Renewed",
+      "url": "https://www.youtube.com/@NeverRenewed",
+      "subs": 1930,
+      "monthlyViews": 689643,
+      "medianViews": 10000,
+      "videos": 35,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "12 Disastrous 70s Variety Shows That Got Cancelled Almost Immediately",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Celebrity Discovery Data",
+      "url": "https://www.youtube.com/@CelebrityData102",
+      "subs": 7520,
+      "monthlyViews": 603304,
+      "medianViews": 3650,
+      "videos": 80,
+      "oldestVideo": "2026-06-08",
+      "topVideo": "📸 Last Photos of 50s–70s Music Legends – Moments Before They Passed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "It's Films Time",
+      "url": "https://www.youtube.com/@itsfilmstime",
+      "subs": 91300,
+      "monthlyViews": 591440,
+      "medianViews": 4300,
+      "videos": 34,
+      "oldestVideo": "2026-07-28",
+      "topVideo": "Batman (1966) Actors Who Have Died So Far 2026 | How They Died?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Aussie Wealth",
+      "url": "https://www.youtube.com/@Aussie-WEALTH-AU",
+      "subs": 2940,
+      "monthlyViews": 580256,
+      "medianViews": 69500,
+      "videos": 8,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "Inside Russell Crowe's $173M Empire… His Lavish Life Away From Hollywood",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Edward Wrenford",
+      "url": "https://www.youtube.com/@edwardwrenford",
+      "subs": 4990,
+      "monthlyViews": 552000,
+      "medianViews": 20000,
+      "videos": 13,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "Married to Her Uncle at 15, Dead at 21 – The Tragic Life of the Habsburg Girl in the Famous Painting",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Celeb Banter",
+      "url": "https://www.youtube.com/@CelebBanter",
+      "subs": 2430,
+      "monthlyViews": 541074,
+      "medianViews": 14000,
+      "videos": 33,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "Nobody Expected Jenna Ortega’s DEADPAN Humor To Be This Funny",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "WORLD INSIDER",
+      "url": "https://www.youtube.com/@WORLD-INSIDER-TV",
+      "subs": 2870,
+      "monthlyViews": 499000,
+      "medianViews": 2700,
+      "videos": 35,
+      "oldestVideo": "2026-06-06",
+      "topVideo": "15 Black Legends Who Tragically Lost Their Lives to AIDS",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dean McAllister",
+      "url": "https://www.youtube.com/@minhnhatvo622",
+      "subs": 4250,
+      "monthlyViews": 464000,
+      "medianViews": 4000,
+      "videos": 49,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "What Happened To Jared Kushner’s $1.8 Billion Tower",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Diamond Times",
+      "url": "https://www.youtube.com/@DiamondTimes-x3q",
+      "subs": 2560,
+      "monthlyViews": 458039,
+      "medianViews": 4300,
+      "videos": 32,
+      "oldestVideo": "2026-08-19",
+      "topVideo": "When Hollywood Legends Were Asked About James Garner!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hollywood Star Chronicles",
+      "url": "https://www.youtube.com/@PurdieVegerano",
+      "subs": 1530,
+      "monthlyViews": 456925,
+      "medianViews": 716,
+      "videos": 22,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "12 Classic TV Stars Who Were Much SHORTER Than You Think",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PopRazzi Daily",
+      "url": "https://www.youtube.com/@PopRazziDaily-f7p",
+      "subs": 4670,
+      "monthlyViews": 418581,
+      "medianViews": 465,
+      "videos": 67,
+      "oldestVideo": "2026-05-20",
+      "topVideo": "What Really Happened to Özgür Atik From Atik Ailesi?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Celeb 100 Years",
+      "url": "https://www.youtube.com/@Liam1-x6t",
+      "subs": 3760,
+      "monthlyViews": 402389,
+      "medianViews": 21000,
+      "videos": 46,
+      "oldestVideo": "2026-07-23",
+      "topVideo": "When Celebrities Couldn't Handle Tom Selleck ZERO Filter!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Elite Chronicles",
+      "url": "https://www.youtube.com/@EliteChronicles-e3j",
+      "subs": 1860,
+      "monthlyViews": 399483,
+      "medianViews": 698,
+      "videos": 38,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "JD Vance INSULTS Jasmine Crockett — Her Response STUNS Viewers!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hollywood’s Unwritten Code",
+      "url": "https://www.youtube.com/@HollywoodsUnwrittenCode",
+      "subs": 1040,
+      "monthlyViews": 324664,
+      "medianViews": 1650,
+      "videos": 24,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "13 Old Hollywood Actresses Whose Famous Hair Was Faked",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hollywood Secret Files",
+      "url": "https://www.youtube.com/@HollywoodSecretFiles",
+      "subs": 2520,
+      "monthlyViews": 318876,
+      "medianViews": 2300,
+      "videos": 28,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "Horror Things Found In Classic TV Stars Death Certificates PART 2",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Remembering The Legends",
+      "url": "https://www.youtube.com/@Rememberingthelegends-yt",
+      "subs": 17500,
+      "monthlyViews": 318846,
+      "medianViews": 332000,
+      "videos": 4,
+      "oldestVideo": "2026-06-13",
+      "topVideo": "40+ Most Iconic & Handsome Hollywood Stars Who Passed Away | Tribute",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Revered",
+      "url": "https://www.youtube.com/@Revered01",
+      "subs": 2190,
+      "monthlyViews": 317746,
+      "medianViews": 47000,
+      "videos": 22,
+      "oldestVideo": "2026-08-28",
+      "topVideo": "When Hollywood Legends Were Asked About Gary Oldman",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "British Fame",
+      "url": "https://www.youtube.com/@BritishFame",
+      "subs": 2140,
+      "monthlyViews": 295501,
+      "medianViews": 9800,
+      "videos": 18,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "10 British Stars Who Turned Out to Be Real Monsters Behind the Scenes!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Timeless Vintage",
+      "url": "https://www.youtube.com/@TimelessVintage-68",
+      "subs": 12800,
+      "monthlyViews": 295384,
+      "medianViews": 8000,
+      "videos": 15,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "60+ Iconic Singers of the 1970s and 1980s: Then & Now 2026!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Golden Era Hollywood",
+      "url": "https://www.youtube.com/channel/UC50qd5639KgP2VmblfcPfAw",
+      "subs": 4020,
+      "monthlyViews": 295000,
+      "medianViews": 7500,
+      "videos": 29,
+      "oldestVideo": "2026-08-05",
+      "topVideo": "25 OLD HOLLYWOOD STARS WHO WERE ACTUALLY GIANTS",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Freddie Explains",
+      "url": "https://www.youtube.com/channel/UCkcVBPtSGVvAgk2uMpXUPIA",
+      "subs": 2350,
+      "monthlyViews": 287479,
+      "medianViews": 40000,
+      "videos": 37,
+      "oldestVideo": "2026-08-22",
+      "topVideo": "Every Iconic Love Triangle in Rock History Explained",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "British Screen Stories",
+      "url": "https://www.youtube.com/@BritishScreenStories",
+      "subs": 1250,
+      "monthlyViews": 274832,
+      "medianViews": 3050,
+      "videos": 30,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "10 Wholesome British TV Hosts Who Lived Secret Double Lives",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Echoes of Stardom",
+      "url": "https://www.youtube.com/@FamenEchosYT",
+      "subs": 2120,
+      "monthlyViews": 260643,
+      "medianViews": 3400,
+      "videos": 73,
+      "oldestVideo": "2026-08-24",
+      "topVideo": "11 Iconic Singers Who Tragically Died From Devastating Diseases",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hidden Heirs Stories",
+      "url": "https://www.youtube.com/@HiddenHeirsTV",
+      "subs": 1100,
+      "monthlyViews": 221885,
+      "medianViews": 4050,
+      "videos": 12,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "The Tragic Story of Redmond O’Neal – Farrah Fawcett’s Son Lost to Schizophrenia",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 8
+}

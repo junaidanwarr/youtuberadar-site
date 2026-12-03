@@ -1,0 +1,527 @@
+{
+  "title": "Business: Breakout Channels",
+  "category": "business",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "38 new Business channels pulling around 449K monthly views within months of launch. Updated weekly.",
+  "intro": "These Business channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 38 Business channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/business-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Paper Billions on YouTube",
+      "url": "https://www.youtube.com/@PaperBillionsTV",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Reel Wealth on YouTube",
+      "url": "https://www.youtube.com/@Reel_Wealth",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Paisa Stories on YouTube",
+      "url": "https://www.youtube.com/@paisaastories",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Nihar Explains | Telugu on YouTube",
+      "url": "https://www.youtube.com/@niharexplains",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Amritva Explains on YouTube",
+      "url": "https://www.youtube.com/@AmritvaExplains",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 449K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Paper Billions, gets about 6.2M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "38 new channels in Business reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 3K subscribers, 19 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“How a Chinese Spy Got Inside Nvidia”: the most-viewed video on Paper Billions.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“How iShowSpeed Avoided Kai Cenat's $3.7M Trap”: the most-viewed video on Reel Wealth.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“26 வருஷ கூட்டணி உடைந்தது எப்படி? Hero Honda Breakup Story Tamil | Paisa Story | Business Case Study”: the most-viewed video on Paisa Stories.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Biryani Point Business: How Much Does the Owner Really Keep?”: the most-viewed video on Nihar Explains | Telugu.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“The Complete Story of Dmart”: the most-viewed video on Amritva Explains.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Paper Billions",
+      "url": "https://www.youtube.com/@PaperBillionsTV",
+      "subs": 24600,
+      "monthlyViews": 6232195,
+      "medianViews": 231000,
+      "videos": 7,
+      "oldestVideo": "2026-11-06",
+      "topVideo": "How a Chinese Spy Got Inside Nvidia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Reel Wealth",
+      "url": "https://www.youtube.com/@Reel_Wealth",
+      "subs": 15100,
+      "monthlyViews": 3673568,
+      "medianViews": 245000,
+      "videos": 12,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "How iShowSpeed Avoided Kai Cenat's $3.7M Trap",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Paisa Stories",
+      "url": "https://www.youtube.com/@paisaastories",
+      "subs": 23200,
+      "monthlyViews": 2627374,
+      "medianViews": 262000,
+      "videos": 26,
+      "oldestVideo": "2026-08-01",
+      "topVideo": "26 வருஷ கூட்டணி உடைந்தது எப்படி? Hero Honda Breakup Story Tamil | Paisa Story | Business Case Study",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Nihar Explains | Telugu",
+      "url": "https://www.youtube.com/@niharexplains",
+      "subs": 13600,
+      "monthlyViews": 2053588,
+      "medianViews": 130000,
+      "videos": 8,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "Biryani Point Business: How Much Does the Owner Really Keep?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Amritva Explains",
+      "url": "https://www.youtube.com/@AmritvaExplains",
+      "subs": 6100,
+      "monthlyViews": 2022273,
+      "medianViews": 84500,
+      "videos": 6,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "The Complete Story of Dmart",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "InGenius by Veritasium",
+      "url": "https://www.youtube.com/@InGeniusOfficial",
+      "subs": 155000,
+      "monthlyViews": 1386256,
+      "videos": 5,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "The Simple Invention That Made China a Superpower",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Paycheckology",
+      "url": "https://www.youtube.com/@Paycheckology",
+      "subs": 12900,
+      "monthlyViews": 1217768,
+      "medianViews": 2600,
+      "videos": 17,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "What Happens If America Uses a Nuclear Weapon on Iran?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Se Lo Buscaron",
+      "url": "https://www.youtube.com/@SeLoBuscaron-288",
+      "subs": 2470,
+      "monthlyViews": 1076994,
+      "medianViews": 80000,
+      "videos": 10,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "A Pizza Hut (por fin) le está llegando su KARMA…",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "আজকে জানলাম | Ajke Janlam",
+      "url": "https://www.youtube.com/@AjkeJanlamBD",
+      "subs": 7180,
+      "monthlyViews": 1069399,
+      "medianViews": 6650,
+      "videos": 14,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "Is bKash a Service or a Monopoly? | bKash Success Story",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cashablanca",
+      "url": "https://www.youtube.com/channel/UCotCFpn6eSSDFhIdbniAbbA",
+      "subs": 2780,
+      "monthlyViews": 968978,
+      "medianViews": 433,
+      "videos": 13,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "Inside John Travolta’s $250M Empire... He PARKS Jets At His Front Door",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dhandha Paisa Engine",
+      "url": "https://www.youtube.com/@PaisaEnginex",
+      "subs": 15300,
+      "monthlyViews": 901692,
+      "medianViews": 43000,
+      "videos": 31,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "कबाड़ी वाला महीने का कितना कमाता है? | The Economics of Scrap Business | Business Case Study",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Aussie Fortunes",
+      "url": "https://www.youtube.com/channel/UCPnp6_ovB4sWsm8hn7gUMWw",
+      "subs": 5130,
+      "monthlyViews": 863065,
+      "medianViews": 47000,
+      "videos": 21,
+      "oldestVideo": "2026-09-23",
+      "topVideo": "This is The RICHEST CHINESE Family That OWNS Australia...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Guitar Assembly",
+      "url": "https://www.youtube.com/@GuitarAssemblyYT",
+      "subs": 1240,
+      "monthlyViews": 794190,
+      "medianViews": 2550,
+      "videos": 8,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "5 Mid Range Electric Guitars To NEVER Buy (And 5 Worth Your Money)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tamilan Decodes",
+      "url": "https://www.youtube.com/@tamilanDecodes",
+      "subs": 7870,
+      "monthlyViews": 608559,
+      "medianViews": 61000,
+      "videos": 9,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "The Bike That Prevented Bajaj's Downfall! | 😱 The Savage Pulsar Comeback Story | Tamilan Decodes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ohio Unfiltered",
+      "url": "https://www.youtube.com/@OhioUnfiltered",
+      "subs": 4210,
+      "monthlyViews": 539831,
+      "medianViews": 39000,
+      "videos": 23,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "12 Legendary Small-Town Ohio Restaurants Locals Drive Hours For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Table Talk Poker",
+      "url": "https://www.youtube.com/channel/UCbPjGFGv3G7gnTQvligrY-A",
+      "subs": 1890,
+      "monthlyViews": 505891,
+      "videos": 38,
+      "oldestVideo": "2026-08-08",
+      "topVideo": "The Real Reason Why Chris Moneymaker Lives Like He's Poor",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Smart Code Studios",
+      "url": "https://www.youtube.com/channel/UC6bTDmQmnGLm1oyM9tuNj5Q",
+      "subs": 3860,
+      "monthlyViews": 492993,
+      "medianViews": 1000,
+      "videos": 11,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "The ENTIRE History of AI in 16 Minutes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hammer Flex | Historias de Empresas",
+      "url": "https://www.youtube.com/@HammerFlex",
+      "subs": 1430,
+      "monthlyViews": 485556,
+      "medianViews": 35500,
+      "videos": 10,
+      "oldestVideo": "2026-09-06",
+      "topVideo": "El PEOR ERROR de Little Caesars Terminó SALVÁNDOLA",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "When American Brands Ruled the World",
+      "url": "https://www.youtube.com/@WhenBrandsRuledtheWorld",
+      "subs": 2040,
+      "monthlyViews": 480583,
+      "medianViews": 1000,
+      "videos": 29,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "30 Forgotten American Car Brands That Once Ruled the World's Roads",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Volter Granger",
+      "url": "https://www.youtube.com/@voltergranger",
+      "subs": 1440,
+      "monthlyViews": 418000,
+      "medianViews": 942,
+      "videos": 37,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "Why America Erased Its Biggest Discount Shoe Empire: Payless ShoeSource",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Six Strings",
+      "url": "https://www.youtube.com/@SixStringsYTB",
+      "subs": 9070,
+      "monthlyViews": 413980,
+      "medianViews": 10000,
+      "videos": 55,
+      "oldestVideo": "2026-08-08",
+      "topVideo": "10 Worst And 10 Best Acoustic Guitars You Can Buy (Some Will Shock You)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Built From Nothing",
+      "url": "https://www.youtube.com/@BuiltFromNothing259",
+      "subs": 2930,
+      "monthlyViews": 371491,
+      "medianViews": 573,
+      "videos": 8,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "The ENTIRE History of AI: The 8 Researchers Who Built Modern AI (And Why They Left)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "America's Richest Indians",
+      "url": "https://www.youtube.com/channel/UCz_At8E-l5mYvoJB9ovxRRA",
+      "subs": 5650,
+      "monthlyViews": 361854,
+      "medianViews": 36000,
+      "videos": 17,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "The Sikh Gas Station King of Milwaukee",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hasnain Toqeer",
+      "url": "https://www.youtube.com/channel/UCyChqUifJ1aJ3X6S02ieGeA",
+      "subs": 1580,
+      "monthlyViews": 348586,
+      "medianViews": 602,
+      "videos": 21,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "Inside Bill Gates' $130 Billion Empire… He OWNS More Farmland Than Anyone In America",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ingeniería Monumental",
+      "url": "https://www.youtube.com/@IngenieriaMonumental-1",
+      "subs": 12100,
+      "monthlyViews": 342925,
+      "medianViews": 46000,
+      "videos": 21,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "The World's Largest Aircraft Carrier: A 100,000-Ton Nuclear City on the High Seas",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hollywood Homes Untold",
+      "url": "https://www.youtube.com/channel/UCaleEeMbIQ13mlrW9McckPw",
+      "subs": 2540,
+      "monthlyViews": 299615,
+      "medianViews": 3500,
+      "videos": 23,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Inside Andy Griffith's MASSIVE Carolina Island Estate…He's Buried In His Own Backyard",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Shift Atlas",
+      "url": "https://www.youtube.com/@shiftatlas-p7n",
+      "subs": 1220,
+      "monthlyViews": 294229,
+      "medianViews": 2000,
+      "videos": 23,
+      "oldestVideo": "2026-08-30",
+      "topVideo": "BYD's 2027 SUV Lineup Is INSANE — This Will Blow Up the Entire Car Industry!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Vault & Status",
+      "url": "https://www.youtube.com/channel/UCnGo1ASqKWY-I_UH-iLVVRg",
+      "subs": 3580,
+      "monthlyViews": 288572,
+      "medianViews": 1400,
+      "videos": 43,
+      "oldestVideo": "2026-09-23",
+      "topVideo": "These Are The RICHEST Families That OWN The BIGGEST Ranches In FLORIDA...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Business Seagull",
+      "url": "https://www.youtube.com/@BusinessGull",
+      "subs": 989,
+      "monthlyViews": 271292,
+      "medianViews": 7600,
+      "videos": 13,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "The Dark Business of the Snap-on Truck",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Geek Origins",
+      "url": "https://www.youtube.com/@GeekOrigins",
+      "subs": 9840,
+      "monthlyViews": 265573,
+      "medianViews": 35000,
+      "videos": 33,
+      "oldestVideo": "2026-08-21",
+      "topVideo": "The Game That Invented Every Game You Play",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mentally Uncharted",
+      "url": "https://www.youtube.com/@Mentallyuncharted",
+      "subs": 2900,
+      "monthlyViews": 260131,
+      "medianViews": 1350,
+      "videos": 26,
+      "oldestVideo": "2026-08-01",
+      "topVideo": "The Hidden Chemical Shortage Threatening the Global Economy",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hindsight Capital",
+      "url": "https://www.youtube.com/@HindsightCapitalMedia",
+      "subs": 661,
+      "monthlyViews": 239998,
+      "medianViews": 548,
+      "videos": 17,
+      "oldestVideo": "2026-09-20",
+      "topVideo": "Jaguar: How a $130K Gamble Could Cost It 85% of Its Customers",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Faded Kingdom",
+      "url": "https://www.youtube.com/@TheFadedKingdom",
+      "subs": 7900,
+      "monthlyViews": 235437,
+      "medianViews": 3050,
+      "videos": 46,
+      "oldestVideo": "2026-08-30",
+      "topVideo": "Why Nobody Wants to Fly Britain's Second Airline Anymore: Virgin Atlantic",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Stalled Giants",
+      "url": "https://www.youtube.com/@StalledGiantsYT",
+      "subs": 1720,
+      "monthlyViews": 221908,
+      "medianViews": 896,
+      "videos": 14,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Mazda Is Losing Everything: The $1.6 Billion Mistake",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TheSkyLedger",
+      "url": "https://www.youtube.com/@TheSkyLedger",
+      "subs": 1000,
+      "monthlyViews": 218350,
+      "medianViews": 18000,
+      "videos": 24,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "The $1 Billion Runway St Louis Finished Anyway",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Levy Tamala",
+      "url": "https://www.youtube.com/channel/UCBHEq7R1jLdIB-R559QuQug",
+      "subs": 2000,
+      "monthlyViews": 218099,
+      "medianViews": 10000,
+      "videos": 17,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Inside Jimmy Page's MASSIVE Gothic Castle in London — The Rock Star Who Fought Robbie Williams",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Empire Keyhole",
+      "url": "https://www.youtube.com/channel/UCHBGqNo0q6or6N8ul0pwLIg",
+      "subs": 2360,
+      "monthlyViews": 216224,
+      "medianViews": 19000,
+      "videos": 23,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Inside Norman Wisdom's MASSIVE Isle Of Man Estate…Albania Treated Him Like A KING",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Back Then Stories",
+      "url": "https://www.youtube.com/@StoriesFromBackThen",
+      "subs": 2120,
+      "monthlyViews": 207685,
+      "medianViews": 18000,
+      "videos": 25,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "15 Forgotten New Zealand Shops We Still Miss",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 10
+}

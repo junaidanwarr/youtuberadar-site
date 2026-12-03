@@ -1,0 +1,602 @@
+{
+  "title": "Automotive: Breakout Channels",
+  "category": "automotive",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "45 new Automotive channels pulling around 342K monthly views within months of launch. Updated weekly.",
+  "intro": "These Automotive channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 45 Automotive channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/automotive-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "한국 자동차 세계 on YouTube",
+      "url": "https://www.youtube.com/channel/UCsBjC_dW__5ryQVd4AtQHkw",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Caralisa on YouTube",
+      "url": "https://www.youtube.com/@CaraLisa8K",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "MAXIMUS on YouTube",
+      "url": "https://www.youtube.com/@maximusli09",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Once This Was Normal on YouTube",
+      "url": "https://www.youtube.com/@OnceThisWasNormal",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Lemon Lane on YouTube",
+      "url": "https://www.youtube.com/@Lemon-Lane-t7k",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 342K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, 한국 자동차 세계, gets about 2M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "45 new channels in Automotive reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 2K subscribers, 28 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“한국이 방금 공개한 충격적인 엔진, 전기차 산업 전체를 파괴할 수도 있다!”: the most-viewed video on 한국 자동차 세계.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“10 Cars from the 2000s You Should Never Sell: They’re Practically Indestructible!🇧🇷🚘”: the most-viewed video on Caralisa.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“Honda Is Losing Everything: The $65 Billion Mistake”: the most-viewed video on MAXIMUS.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Why US Teens Stopped Getting Their License at 16”: the most-viewed video on Once This Was Normal.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“Americans Are Refusing to Give Up Their Old Cars… And Carmakers Are PANICKING”: the most-viewed video on Lemon Lane.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "한국 자동차 세계",
+      "url": "https://www.youtube.com/channel/UCsBjC_dW__5ryQVd4AtQHkw",
+      "subs": 8980,
+      "monthlyViews": 1967445,
+      "medianViews": 24500,
+      "videos": 50,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "한국이 방금 공개한 충격적인 엔진, 전기차 산업 전체를 파괴할 수도 있다!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Caralisa",
+      "url": "https://www.youtube.com/@CaraLisa8K",
+      "subs": 8210,
+      "monthlyViews": 1120967,
+      "medianViews": 70500,
+      "videos": 14,
+      "oldestVideo": "2026-11-06",
+      "topVideo": "10 Cars from the 2000s You Should Never Sell: They’re Practically Indestructible!🇧🇷🚘",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "MAXIMUS",
+      "url": "https://www.youtube.com/@maximusli09",
+      "subs": 2440,
+      "monthlyViews": 1105295,
+      "medianViews": 8900,
+      "videos": 9,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "Honda Is Losing Everything: The $65 Billion Mistake",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Once This Was Normal",
+      "url": "https://www.youtube.com/@OnceThisWasNormal",
+      "subs": 2340,
+      "monthlyViews": 1100000,
+      "medianViews": 22000,
+      "videos": 17,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "Why US Teens Stopped Getting Their License at 16",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lemon Lane",
+      "url": "https://www.youtube.com/@Lemon-Lane-t7k",
+      "subs": 1610,
+      "monthlyViews": 802948,
+      "medianViews": 43000,
+      "videos": 12,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Americans Are Refusing to Give Up Their Old Cars… And Carmakers Are PANICKING",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Veiculos Brasileiros",
+      "url": "https://www.youtube.com/@VeiculosBrasileiros",
+      "subs": 23400,
+      "monthlyViews": 711261,
+      "medianViews": 20000,
+      "videos": 53,
+      "oldestVideo": "2026-10-02",
+      "topVideo": "10 Dispositivos Eletrônicos Que São Ilegais Ter No Carro No Brasil Em 2027",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The repair girl",
+      "url": "https://www.youtube.com/channel/UCmzQTLV7pkE1zYDD3qytXVA",
+      "subs": 7790,
+      "monthlyViews": 693118,
+      "medianViews": 39500,
+      "videos": 44,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "The girl was determined to save the severely damaged truck that everyone thought was beyond repair!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Rusted Wings",
+      "url": "https://www.youtube.com/@RustedWings",
+      "subs": 1490,
+      "monthlyViews": 478008,
+      "medianViews": 15300,
+      "videos": 10,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Where Is the REAL Bell 222 That Played Airwolf Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Irish Automotive World",
+      "url": "https://www.youtube.com/@IrishAutomotiveWorld",
+      "subs": 2890,
+      "monthlyViews": 468210,
+      "medianViews": 6800,
+      "videos": 31,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "BYD Just Got CAUGHT in Ireland — Everyone Knew Something Was WRONG!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Industria Nuestra",
+      "url": "https://www.youtube.com/@IndustriaNuestra",
+      "subs": 16800,
+      "monthlyViews": 458251,
+      "medianViews": 38000,
+      "videos": 27,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "Estanciera IKA: ¿por qué dejaron de fabricarla?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PatentShift",
+      "url": "https://www.youtube.com/@PatentShift",
+      "subs": 3280,
+      "monthlyViews": 448841,
+      "medianViews": 21000,
+      "videos": 12,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "Goodbye EVs: The Crankless Engine Generating Direct Electricity",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "1AutoZone BR",
+      "url": "https://www.youtube.com/@NaPista26",
+      "subs": 3710,
+      "monthlyViews": 438072,
+      "medianViews": 8600,
+      "videos": 28,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "10 Worst SUVs to Buy in Brazil in 2026 (Ranked from Bad to Catastrophic)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Autos Mexico",
+      "url": "https://www.youtube.com/@AutosMexico-u6d",
+      "subs": 1510,
+      "monthlyViews": 438063,
+      "videos": 43,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "These 12 Major Dealership Networks Went Bankrupt in Mexico — Find Out Why!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TechDrive Daily",
+      "url": "https://www.youtube.com/@%EC%9D%B4%EC%98%81%EC%9D%B4-h9d",
+      "subs": 1250,
+      "monthlyViews": 432597,
+      "medianViews": 5900,
+      "videos": 20,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Why Are Modern Engines Failing So Often? Japanese Engineers FINALLY Explain!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Natahan misten",
+      "url": "https://www.youtube.com/@Natahanmisten",
+      "subs": 2700,
+      "monthlyViews": 396097,
+      "medianViews": 14000,
+      "videos": 15,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "Nadie Quiere Estos 7 AUTOS en Perú — ¡Se Están PUDRIENDO en los Concesionarios!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Drag Secrets",
+      "url": "https://www.youtube.com/@DragRacingSecrets",
+      "subs": 1490,
+      "monthlyViews": 394963,
+      "medianViews": 15000,
+      "videos": 11,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "At 85, Don Prudhomme Reveals 5 Drag Racing Legends He'll Never Forget",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NASCAR Trackzone",
+      "url": "https://www.youtube.com/@NASCARTrackzone",
+      "subs": 1150,
+      "monthlyViews": 387880,
+      "medianViews": 7500,
+      "videos": 28,
+      "oldestVideo": "2026-09-14",
+      "topVideo": "NASCAR in SHOCK! 🚨 Did Keselowski Just Secretly Buy Into RCR for 2027?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ruined America",
+      "url": "https://www.youtube.com/@RuinedAmerica",
+      "subs": 8520,
+      "monthlyViews": 382233,
+      "medianViews": 5000,
+      "videos": 203,
+      "oldestVideo": "2026-07-24",
+      "topVideo": "What Happened to the Tucker O-335? The Car Engine That Detroit Couldn’t Control",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fading Steel",
+      "url": "https://www.youtube.com/@FadingSteel",
+      "subs": 1940,
+      "monthlyViews": 375023,
+      "medianViews": 1032,
+      "videos": 32,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "Police Can't Stop This NEW Car Theft Method — 10 Models Are Targeted",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Motor Report",
+      "url": "https://www.youtube.com/@TheMotorReport-256",
+      "subs": 1540,
+      "monthlyViews": 370497,
+      "medianViews": 2100,
+      "videos": 23,
+      "oldestVideo": "2026-08-14",
+      "topVideo": "Land Rover Is Taking The Defender Out of Britain — Here's WHY",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lost Motion Archive",
+      "url": "https://www.youtube.com/@LostMotionArchive07",
+      "subs": 5760,
+      "monthlyViews": 364609,
+      "medianViews": 6700,
+      "videos": 36,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "What Happened to Mechanical Governors? The Devices That Controlled Engines Before Electronics",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Rides Exposed",
+      "url": "https://www.youtube.com/@RidesExposed",
+      "subs": 3790,
+      "monthlyViews": 360479,
+      "medianViews": 17000,
+      "videos": 15,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "This New Chinese Electric Motorcycle Will Leave You Speechless",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Jack Thompson",
+      "url": "https://www.youtube.com/@Jackthommpson",
+      "subs": 7220,
+      "monthlyViews": 341538,
+      "medianViews": 3800,
+      "videos": 31,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "6 Car Brands Collapsing in Canada — And You Won’t Guess Number One (2027)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten wheels",
+      "url": "https://www.youtube.com/@Forgottenwheels-l8q",
+      "subs": 1060,
+      "monthlyViews": 341395,
+      "medianViews": 7050,
+      "videos": 34,
+      "oldestVideo": "2026-08-30",
+      "topVideo": "10 Worst British Cars of the 1960s | Forgotten Wheels",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Drive South Africa News",
+      "url": "https://www.youtube.com/@DriveSouthAfricaNews-x1i",
+      "subs": 4260,
+      "monthlyViews": 334832,
+      "videos": 30,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "9 SUVs in South Africa That NEVER BREAK DOWN — Buy Once, Drive FOREVER!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "MadeToDrive",
+      "url": "https://www.youtube.com/@ItsMadeToDrive",
+      "subs": 7390,
+      "monthlyViews": 323615,
+      "medianViews": 86000,
+      "videos": 8,
+      "oldestVideo": "2026-09-05",
+      "topVideo": "The Absolute Insanity of The Carrera GT",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "RamGuru",
+      "url": "https://www.youtube.com/@RealRamGuru",
+      "subs": 2040,
+      "monthlyViews": 320785,
+      "medianViews": 17000,
+      "videos": 17,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "Do This NOW to Make Your RAM Last 300,000 Miles!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Car Worldy",
+      "url": "https://www.youtube.com/@CarWorldy",
+      "subs": 1450,
+      "monthlyViews": 311575,
+      "medianViews": 1000,
+      "videos": 21,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "China Is Selling Brand-New Classic Cars at SEMA 2026 — And Detroit Can't Stop It",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "살카말카",
+      "url": "https://www.youtube.com/channel/UCy9TVI8ZOOQnE8cdofzYGvA",
+      "subs": 14200,
+      "monthlyViews": 306622,
+      "medianViews": 20000,
+      "videos": 37,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "The Worst Driving Habits That Lead to Massive Repair Bills, According to a 30-Year Veteran Mechan...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "GLEY VEHICLES",
+      "url": "https://www.youtube.com/@gleyvehicles",
+      "subs": 2150,
+      "monthlyViews": 295518,
+      "medianViews": 5600,
+      "videos": 43,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "BYD Just Got CAUGHT in Philippines— Everyone Knew Something Was WRONG!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Frank Decker",
+      "url": "https://www.youtube.com/@FrankDeckerYT",
+      "subs": 2190,
+      "monthlyViews": 280945,
+      "medianViews": 2450,
+      "videos": 58,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "Used C8 Corvettes Just Got CHEAP. Here’s the One I’d Buy in Retirement",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sony Lewis",
+      "url": "https://www.youtube.com/@SonyLewis",
+      "subs": 4760,
+      "monthlyViews": 278134,
+      "medianViews": 3300,
+      "videos": 41,
+      "oldestVideo": "2026-08-08",
+      "topVideo": "5 Japanese Cars Nobody Is Buying in the UK (But Older Drivers Should!)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Vintage Bench",
+      "url": "https://www.youtube.com/@TheVintageBench",
+      "subs": 2020,
+      "monthlyViews": 272128,
+      "medianViews": 1200,
+      "videos": 41,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "What Happened to CB Radios? The Rule Change That Made Millions Obsolete Overnight",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Irish Vehicles",
+      "url": "https://www.youtube.com/@IrishVehicles1",
+      "subs": 1060,
+      "monthlyViews": 271635,
+      "medianViews": 6400,
+      "videos": 27,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "These 15 SUVs Are Now WORTHLESS in Ireland — Here’s Why!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Full Chrome",
+      "url": "https://www.youtube.com/@fullchrometv",
+      "subs": 2160,
+      "monthlyViews": 269295,
+      "medianViews": 3500,
+      "videos": 32,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "The Sleeper Bus That Bet Americans Would Rather Sleep Than Sit",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Frank Knows Cars",
+      "url": "https://www.youtube.com/@FrankKnowsCars",
+      "subs": 1410,
+      "monthlyViews": 263063,
+      "videos": 20,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "3 Worst And 4 Best Classic Sports Cars To Buy In Retirement",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Noah Tech",
+      "url": "https://www.youtube.com/@Noah-TechAU",
+      "subs": 1520,
+      "monthlyViews": 243000,
+      "medianViews": 4000,
+      "videos": 27,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "New Australian Road Rules Begin NOW — Millions of Drivers Could Face Instant Fines!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Philippine Vehicles",
+      "url": "https://www.youtube.com/@PhilippineVehicles",
+      "subs": 952,
+      "monthlyViews": 243000,
+      "medianViews": 3750,
+      "videos": 30,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "12 SUVs in the Philippines That CRASHED in Value from 2026 to 2027",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Amanda Leal Lopes",
+      "url": "https://www.youtube.com/@AmandaLealLopes",
+      "subs": 1200,
+      "monthlyViews": 239564,
+      "medianViews": 4350,
+      "videos": 22,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "New Zealand Just Unleashed a BOMBSHELL Engine That Could DESTROY the Entire EV Industry!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Eluxury Aftermath",
+      "url": "https://www.youtube.com/@EluxuryAftermath",
+      "subs": 2110,
+      "monthlyViews": 238000,
+      "videos": 46,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "10 Worst Purchases EVER At Barrett Jackson Ranked",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Australian Automotive Universe",
+      "url": "https://www.youtube.com/@AustralianAutomotiveUniverse",
+      "subs": 10500,
+      "monthlyViews": 232658,
+      "medianViews": 11000,
+      "videos": 67,
+      "oldestVideo": "2026-09-23",
+      "topVideo": "BYD Just Got CAUGHT in Australia — Everyone Knew Something Was WRONG!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ray Holloway",
+      "url": "https://www.youtube.com/@RayHollowayTrucks",
+      "subs": 3570,
+      "monthlyViews": 225259,
+      "medianViews": 8600,
+      "videos": 18,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "15 Things Inside Your Truck That Are ILLEGAL in America (Most Truck Owners Don't Know) (2026)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Adam Éxito",
+      "url": "https://www.youtube.com/channel/UCA5u9sdlk5OrAkWaF8dV9sw",
+      "subs": 2770,
+      "monthlyViews": 220083,
+      "medianViews": 15000,
+      "videos": 30,
+      "oldestVideo": "2026-09-05",
+      "topVideo": "How a Humble Bicycle Workshop Became KIA — the brand no one saw coming",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Casezero",
+      "url": "https://www.youtube.com/channel/UCPTymTslnMFQLbiW8uhOYzw",
+      "subs": 1790,
+      "monthlyViews": 217985,
+      "medianViews": 4000,
+      "videos": 19,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "10 worst SUV to Buy In United Kingdom 2026 (Ranked Bad to Catastrophic)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Moto Backtrack",
+      "url": "https://www.youtube.com/@MotoBacktrack",
+      "subs": 1610,
+      "monthlyViews": 203868,
+      "medianViews": 18000,
+      "videos": 21,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "At 82, Roger De Coster Reveals the 5 Greatest Motocross Riders He Ever Saw",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 9
+}

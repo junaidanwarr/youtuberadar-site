@@ -119,6 +119,7 @@ function demoNiche(d: DemoInput): Niche {
     sections,
     sources: platformReferences,
     relatedTemplates: d.relatedTemplates,
+    channels: [],
     order: counter++,
   };
 }

@@ -8,8 +8,8 @@ import { pushedTemplates } from './load';
  * reference frames and a walkthrough. The member brings a topic; Claude writes
  * the script, storyboards it and builds the scenes in that style.
  *
- * PRICES: each premium template has its own `price` in PKR. Every value
- * below is a PLACEHOLDER (1500) until the owner sets real prices.
+ * PRICES: every template is paid. Each has its own `price` in PKR; the owner
+ * set PKR 1,500 for all of them on 2026-11-30.
  *
  * All records below are DEMONSTRATION records describing the planned range.
  * Requirements, contents and example storyboards are indicative, and previews
@@ -33,7 +33,8 @@ const demoTemplates: Template[] = (
       format: 'Both',
       style: 'Illustrated',
       bestFor: 'Narrated explainers',
-      access: 'free',
+      access: 'premium',
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Caption style'],
@@ -61,7 +62,7 @@ const demoTemplates: Template[] = (
       style: 'Investigative',
       bestFor: 'Investigations and timelines',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Source-line style'],
@@ -89,7 +90,7 @@ const demoTemplates: Template[] = (
       style: 'Clinical',
       bestFor: 'Evidence-led health and science',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Reference card style'],
@@ -107,7 +108,7 @@ const demoTemplates: Template[] = (
       style: 'Cartographic',
       bestFor: 'Journeys and geography',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Map styling guide'],
@@ -125,7 +126,7 @@ const demoTemplates: Template[] = (
       style: 'Archival',
       bestFor: 'Historical documentaries',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Image credit style'],
@@ -143,7 +144,7 @@ const demoTemplates: Template[] = (
       style: 'Data-forward',
       bestFor: 'Scale and comparison videos',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: BASE,
@@ -161,7 +162,7 @@ const demoTemplates: Template[] = (
       style: 'Structured',
       bestFor: 'Levels and rankings',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: BASE,
@@ -189,7 +190,7 @@ const demoTemplates: Template[] = (
       style: 'Technical',
       bestFor: 'How-it-works explainers',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: BASE,
@@ -217,7 +218,7 @@ const demoTemplates: Template[] = (
       style: 'Data-forward',
       bestFor: 'Money and trend videos',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Chart style guide'],
@@ -235,7 +236,7 @@ const demoTemplates: Template[] = (
       style: 'Cinematic',
       bestFor: 'Premium documentaries',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Chapter title style'],
@@ -253,7 +254,7 @@ const demoTemplates: Template[] = (
       style: 'Bold',
       bestFor: 'Short-form explainers',
       access: 'premium',
-      price: 1500, // PLACEHOLDER: set the real PKR price
+      price: 1500, // owner set PKR 1,500 for every template (2026-11-30)
       worksWith: CODE,
       needs: NEEDS,
       includes: [...BASE, 'Hook card style'],

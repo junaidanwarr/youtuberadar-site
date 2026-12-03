@@ -1,0 +1,1195 @@
+{
+  "title": "Technology: Breakout Channels",
+  "category": "technology",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "99 new Technology channels pulling around 649K monthly views within months of launch. Updated weekly.",
+  "intro": "These Technology channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 99 Technology channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/technology-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "How it’s built on YouTube",
+      "url": "https://www.youtube.com/@Howitsbuilt11",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Sochify on YouTube",
+      "url": "https://www.youtube.com/@sochify12",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Dentro del Mecanismo on YouTube",
+      "url": "https://www.youtube.com/@DentrodelMecanismo26",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "reci on YouTube",
+      "url": "https://www.youtube.com/@reci-tv",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Anatomía de un Hackeo on YouTube",
+      "url": "https://www.youtube.com/@AnatomiaDeUnHackeo",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 649K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, How it’s built, gets about 16.5M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "99 new channels in Technology reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 4K subscribers, 20 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“Inside the Grey Brahman Bull Horn Factory | How Luxury Horn Eyeglasses Are Made”: the most-viewed video on How it’s built.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“China Just Revived CD Players! The Unexpected Comeback of a Forgotten Technology”: the most-viewed video on Sochify.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“5 Most Gigantic Machines of China That Exist Nowhere Else in the World”: the most-viewed video on Dentro del Mecanismo.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Learjet Crash Update: It Wasn’t What We Thought”: the most-viewed video on reci.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“How the North Korean hacker squad that stole $6.3 billion from Binance operates | Documentary”: the most-viewed video on Anatomía de un Hackeo.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "How it’s built",
+      "url": "https://www.youtube.com/@Howitsbuilt11",
+      "subs": 5800,
+      "monthlyViews": 16519799,
+      "medianViews": 29000,
+      "videos": 7,
+      "oldestVideo": "2026-11-07",
+      "topVideo": "Inside the Grey Brahman Bull Horn Factory | How Luxury Horn Eyeglasses Are Made",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sochify",
+      "url": "https://www.youtube.com/@sochify12",
+      "subs": 33000,
+      "monthlyViews": 6679873,
+      "medianViews": 457000,
+      "videos": 23,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "China Just Revived CD Players! The Unexpected Comeback of a Forgotten Technology",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dentro del Mecanismo",
+      "url": "https://www.youtube.com/@DentrodelMecanismo26",
+      "subs": 21200,
+      "monthlyViews": 4042608,
+      "medianViews": 130000,
+      "videos": 27,
+      "oldestVideo": "2026-08-31",
+      "topVideo": "5 Most Gigantic Machines of China That Exist Nowhere Else in the World",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "reci",
+      "url": "https://www.youtube.com/@reci-tv",
+      "subs": 8690,
+      "monthlyViews": 3114672,
+      "medianViews": 47000,
+      "videos": 9,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "Learjet Crash Update: It Wasn’t What We Thought",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Anatomía de un Hackeo",
+      "url": "https://www.youtube.com/@AnatomiaDeUnHackeo",
+      "subs": 21800,
+      "monthlyViews": 2851761,
+      "medianViews": 440000,
+      "videos": 5,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "How the North Korean hacker squad that stole $6.3 billion from Binance operates | Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Flight Investigator",
+      "url": "https://www.youtube.com/@flightinvestigator",
+      "subs": 7030,
+      "monthlyViews": 2527650,
+      "medianViews": 1200000,
+      "videos": 2,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "NTSB: Shocking New Details in Florida Learjet Crash",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Beyond Global Factory",
+      "url": "https://www.youtube.com/@beyondglobalfactory",
+      "subs": 3570,
+      "monthlyViews": 2519396,
+      "medianViews": 27000,
+      "videos": 25,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "Inside the Grasshopper Factory: How Grasshoppers Become Protein Powder, Snacks and Steamed Buns",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "crosssection",
+      "url": "https://www.youtube.com/@CrossSectionFiles",
+      "subs": 5300,
+      "monthlyViews": 2380417,
+      "medianViews": 627,
+      "videos": 24,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "How One Impact Stops a Heart: The Jesús de Miguel Collision Explained",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Невидимая Инженерия",
+      "url": "https://www.youtube.com/@невидимая_инженерия",
+      "subs": 17000,
+      "monthlyViews": 2343654,
+      "medianViews": 62000,
+      "videos": 40,
+      "oldestVideo": "2026-07-25",
+      "topVideo": "One Shift of a Locomotive Engineer in Siberia at -60",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lightbound",
+      "url": "https://www.youtube.com/@LightboundSpace",
+      "subs": 3930,
+      "monthlyViews": 2221480,
+      "medianViews": 51500,
+      "videos": 20,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "What TON 618 Would Look Like From Earth at Different Distances (Simulation)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "LAST SQUAWK",
+      "url": "https://www.youtube.com/@lastsquawk",
+      "subs": 2210,
+      "monthlyViews": 2081899,
+      "medianViews": 82000,
+      "videos": 7,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "The Ghost Learjet: 4 Hours, No Answer (Payne Stewart, 1999)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Carter Studios - Physics",
+      "url": "https://www.youtube.com/@CarterStudiosphysics",
+      "subs": 30500,
+      "monthlyViews": 1888623,
+      "medianViews": 59000,
+      "videos": 19,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "The Speed of Light Was NEVER About Light. Its About...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "InRecord",
+      "url": "https://www.youtube.com/@inrecordhq",
+      "subs": 32000,
+      "monthlyViews": 1717673,
+      "medianViews": 231000,
+      "videos": 7,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "How Modders Unlocked a $5,000 Chip Inside Normal Nvidia GPUs",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mente Mecánica",
+      "url": "https://www.youtube.com/@Mente_Mecanicaa",
+      "subs": 8690,
+      "monthlyViews": 1661504,
+      "medianViews": 4800,
+      "videos": 13,
+      "oldestVideo": "2026-09-21",
+      "topVideo": "The BIGGEST Trains in the World: HOW Do They Even Control Them?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Heading Unknown",
+      "url": "https://www.youtube.com/@HeadingUnknownDocs",
+      "subs": 1310,
+      "monthlyViews": 1588640,
+      "medianViews": 512,
+      "videos": 16,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "Learjet 60 Mayday Call: Real ATC Audio From the Final Moments (Florida Crash)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Proezas Aéreas",
+      "url": "https://www.youtube.com/@ProezasAereas",
+      "subs": 8900,
+      "monthlyViews": 1474758,
+      "medianViews": 40500,
+      "videos": 14,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "The Biggest Helicopter in the World: It Lifted a 23-Ton Mammoth in Siberia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Easy, AI",
+      "url": "https://www.youtube.com/@EasyAi528",
+      "subs": 3960,
+      "monthlyViews": 1463413,
+      "medianViews": 703100,
+      "videos": 2,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "Explaining how AI is killing the PhD in less than 10 minutes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Colossal Feats",
+      "url": "https://www.youtube.com/@ColossalFeats",
+      "subs": 5260,
+      "monthlyViews": 1459512,
+      "medianViews": 151000,
+      "videos": 8,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "Life Inside the World’s Biggest Oil Rig: 84-Hour Weeks Out in the Atlantic",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mr Expired",
+      "url": "https://www.youtube.com/@MrExpiredOfficial",
+      "subs": 4030,
+      "monthlyViews": 1452420,
+      "medianViews": 66000,
+      "videos": 16,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "China Just Revived CD Players! The Unexpected Comeback of a Forgotten Technology",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AI Abyss",
+      "url": "https://www.youtube.com/@intotheaiabyss",
+      "subs": 7980,
+      "monthlyViews": 1404128,
+      "medianViews": 12000,
+      "videos": 25,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "\"Do Not Have Conversations With AI\" — The Terrifying Rise Of 'Parasitic AI'",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Retraced",
+      "url": "https://www.youtube.com/@RetracedNews",
+      "subs": 10300,
+      "monthlyViews": 1382471,
+      "medianViews": 34000,
+      "videos": 16,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "The Spy Who Seduced Nvidia's CEO",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Air Crash Decoded | 航空事故調書",
+      "url": "https://www.youtube.com/@Air-Crash-Decoded",
+      "subs": 2810,
+      "monthlyViews": 1378062,
+      "medianViews": 34000,
+      "videos": 15,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "速報【実際の管制交信】悲痛な叫び声 リアジェット60 N722BD 墜落事故【解説】",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "INGENIUM",
+      "url": "https://www.youtube.com/channel/UCFeHoMRr-hku0hPZ-zst_JQ",
+      "subs": 8850,
+      "monthlyViews": 1327809,
+      "medianViews": 80000,
+      "videos": 17,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "China’s New 6th Gen Fighter Doesn’t Make Any Sense... Here’s Why",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Prodigios de Ingeniería",
+      "url": "https://www.youtube.com/@ProdigiosdeIngenieria",
+      "subs": 7550,
+      "monthlyViews": 1327344,
+      "medianViews": 32000,
+      "videos": 13,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "The Biggest Bulldozer in the World: 150 Tons That Push an Entire Hill",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Quietly Obsolete",
+      "url": "https://www.youtube.com/channel/UC7TMvUaB4khgunZC5siV_lA",
+      "subs": 6840,
+      "monthlyViews": 1214225,
+      "medianViews": 2900,
+      "videos": 55,
+      "oldestVideo": "2026-08-30",
+      "topVideo": "America's New Invention Turns Garbage Into Graphene and Could End Landfills Forever. $10,800 A TON?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Field Manual",
+      "url": "https://www.youtube.com/@FieldManualYT",
+      "subs": 8120,
+      "monthlyViews": 1069012,
+      "medianViews": 18000,
+      "videos": 19,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "Every Electrical Wire Color Explained",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Apex Builds",
+      "url": "https://www.youtube.com/@ApexBuilds-v8s",
+      "subs": 5880,
+      "monthlyViews": 1038723,
+      "medianViews": 19362,
+      "videos": 22,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "America’s New Rotating Detonation Engine Makes Traditional Rockets Obsolete",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "China Under Stress",
+      "url": "https://www.youtube.com/@ChinaUnderStress",
+      "subs": 1160,
+      "monthlyViews": 1020853,
+      "medianViews": 3900,
+      "videos": 32,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "China Built a 117-Story Megatower — And It's Already Falling Apart",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Row 13 Flight",
+      "url": "https://www.youtube.com/@Row13Flight",
+      "subs": 2740,
+      "monthlyViews": 1020424,
+      "medianViews": 77000,
+      "videos": 7,
+      "oldestVideo": "2026-11-03",
+      "topVideo": "Airbus A380 Level Up ⬆️",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hans Bender",
+      "url": "https://www.youtube.com/@Hans_Bender",
+      "subs": 9320,
+      "monthlyViews": 1007613,
+      "medianViews": 3700,
+      "videos": 35,
+      "oldestVideo": "2026-09-18",
+      "topVideo": "Germany's NEW Metal Breaks Every Rule Of Material Science",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ビルドニア【土建ゆっくり解説】",
+      "url": "https://www.youtube.com/@ビルドニア",
+      "subs": 4590,
+      "monthlyViews": 949844,
+      "medianViews": 72000,
+      "videos": 15,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "【ゆっくり解説】900トンを空中に吊った望遠鏡【アレシボ望遠鏡・プエルトリコ】",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Aviation Incidents",
+      "url": "https://www.youtube.com/@Aviation.Incidents",
+      "subs": 3400,
+      "monthlyViews": 943593,
+      "medianViews": 6600,
+      "videos": 11,
+      "oldestVideo": "2026-11-02",
+      "topVideo": "BREAKING: Learjet Pilots Were Warned 16 Minutes Before the Crash - Full ATC",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tool Craft",
+      "url": "https://www.youtube.com/@ToolCraft-o3q",
+      "subs": 2640,
+      "monthlyViews": 941493,
+      "medianViews": 8150,
+      "videos": 24,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "27 Harbor Freight Black Friday Deals YOU NEED To See! (Buy & Skip)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tragédias da Vida",
+      "url": "https://www.youtube.com/@Tragedias_da_vida",
+      "subs": 3910,
+      "monthlyViews": 890232,
+      "medianViews": 2500,
+      "videos": 49,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "The Prevented Tragedy of Flight 236: The Plane That Ran Out of Fuel Over the Ocean | Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Future Surge",
+      "url": "https://www.youtube.com/channel/UCQapY_MiedvXymSQqJUS3XA",
+      "subs": 1720,
+      "monthlyViews": 847113,
+      "medianViews": 427,
+      "videos": 33,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "China's $699 Robot Legs Are Making America's $95,000 Exoskeleton Look Ridiculous",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Universe Factory Tour",
+      "url": "https://www.youtube.com/@UniverseFactoryTour9T9",
+      "subs": 856,
+      "monthlyViews": 845187,
+      "medianViews": 26500,
+      "videos": 12,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "Inside The High-End Factory: Giant Brahman Bull Horns To Luxury Sunglasses Frames",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "MACHINEKIND",
+      "url": "https://www.youtube.com/@machinekindx",
+      "subs": 8320,
+      "monthlyViews": 843323,
+      "videos": 31,
+      "oldestVideo": "2026-07-30",
+      "topVideo": "China's New AI Synthetic Human Robots Shocked The World",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tech Meter",
+      "url": "https://www.youtube.com/@Techmeter0",
+      "subs": 4230,
+      "monthlyViews": 828715,
+      "medianViews": 2300,
+      "videos": 33,
+      "oldestVideo": "2026-08-22",
+      "topVideo": "DirecTV’s Black Sunday: The Update That Killed Pirate TV Cards",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "WIDER",
+      "url": "https://www.youtube.com/@WiderDocs",
+      "subs": 1740,
+      "monthlyViews": 798314,
+      "medianViews": 5900,
+      "videos": 17,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "We Rebuilt Spain’s Train Crash in 3D",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "CauseFrame",
+      "url": "https://www.youtube.com/@CauseFrame3D",
+      "subs": 2660,
+      "monthlyViews": 779025,
+      "medianViews": 11000,
+      "videos": 11,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "What the 20-Year-Old Co-Pilot Was Trying to Tell the Captain Before the Florida Learjet Crash",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Stickionaire",
+      "url": "https://www.youtube.com/@Stikko11",
+      "subs": 2460,
+      "monthlyViews": 771928,
+      "medianViews": 36000,
+      "videos": 9,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "I Upgraded a Rusty Boeing 747 Until It Reached Space",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Australia Orbit",
+      "url": "https://www.youtube.com/@australiaorbit",
+      "subs": 24100,
+      "monthlyViews": 765793,
+      "medianViews": 67000,
+      "videos": 20,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "Australia Just Found A Fuel That Shouldn't Exist",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "DNR FILES",
+      "url": "https://www.youtube.com/@DidNotReturn",
+      "subs": 4170,
+      "monthlyViews": 755176,
+      "medianViews": 25000,
+      "videos": 23,
+      "oldestVideo": "2026-08-22",
+      "topVideo": "WHY ALL INDONESIAN AIRLINES WERE ONCE BANNED IN EUROPE! Adam Air 172",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fault Line Fortunes",
+      "url": "https://www.youtube.com/@FaultLineFortunes",
+      "subs": 3890,
+      "monthlyViews": 740570,
+      "medianViews": 505,
+      "videos": 41,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "Pismo Beach's Shell Beach Bluff Broke Off Twice in Two Weeks — The City Says More Will Follow",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tradeoff Layer",
+      "url": "https://www.youtube.com/@TradeoffLayer",
+      "subs": 12700,
+      "monthlyViews": 724941,
+      "medianViews": 74000,
+      "videos": 10,
+      "oldestVideo": "2026-08-28",
+      "topVideo": "Can Google Beat Nvidia? TPU vs GPU Explained",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ronnie Wilkinson",
+      "url": "https://www.youtube.com/@RonnieWilkinson-k5t",
+      "subs": 7450,
+      "monthlyViews": 707146,
+      "medianViews": 28000,
+      "videos": 15,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "South Africa Just Found A Fuel That Shouldn't Exist",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ground Engineering",
+      "url": "https://www.youtube.com/@Ground-Engineering",
+      "subs": 1470,
+      "monthlyViews": 704720,
+      "medianViews": 1400,
+      "videos": 12,
+      "oldestVideo": "2026-09-14",
+      "topVideo": "A Soviet Drill Hit Something at 2.4 km. So They Nuked the Hole",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Future Shift",
+      "url": "https://www.youtube.com/@ArdellaPonzo",
+      "subs": 8430,
+      "monthlyViews": 699330,
+      "medianViews": 6100,
+      "videos": 19,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "China's New 1967 Mustang Bodies Are Not What You Think",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "日本の防衛テック解説",
+      "url": "https://www.youtube.com/@bouei_tech",
+      "subs": 6870,
+      "monthlyViews": 662857,
+      "medianViews": 92000,
+      "videos": 10,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "なぜ日本だけ？たいげい型を生んだ18年の執念",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Last Altitude",
+      "url": "https://www.youtube.com/@LastAltitude3D",
+      "subs": 1450,
+      "monthlyViews": 649461,
+      "medianViews": 42500,
+      "videos": 14,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "Could the Best Pilot Alive Have Saved the Florida Learjet?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Gearhead team",
+      "url": "https://www.youtube.com/@Gearheadteam",
+      "subs": 3590,
+      "monthlyViews": 638204,
+      "medianViews": 265000,
+      "videos": 3,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "Inside a $250M Supertanker",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AeroPulse",
+      "url": "https://www.youtube.com/channel/UCBuwPe5C1D2LVIX5MlITeCA",
+      "subs": 1410,
+      "monthlyViews": 619781,
+      "medianViews": 31000,
+      "videos": 31,
+      "oldestVideo": "2026-08-14",
+      "topVideo": "Moments Filmed Seconds Before Disasters | Most Unbelievable Aviation Moments #15",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Airspeed",
+      "url": "https://www.youtube.com/@AirspeedChannel",
+      "subs": 29500,
+      "monthlyViews": 592939,
+      "medianViews": 814000,
+      "videos": 11,
+      "oldestVideo": "2026-08-14",
+      "topVideo": "Why Did the Spirit of St. Louis Have No Front Window?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Italia Avanti",
+      "url": "https://www.youtube.com/@ItaliaAvanti2050",
+      "subs": 2970,
+      "monthlyViews": 566465,
+      "videos": 41,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Il Piano da 7 Miliardi di Euro per Completare il Tunnel Ferroviario Più Imponente d’Italia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mothballed",
+      "url": "https://www.youtube.com/@MothballedHQ",
+      "subs": 1320,
+      "monthlyViews": 561138,
+      "medianViews": 9700,
+      "videos": 16,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "The Only XB-70 Left: 83 Flights, Then 57 Years on the Ground",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Smells Good",
+      "url": "https://www.youtube.com/@Smellsgood1",
+      "subs": 1580,
+      "monthlyViews": 557229,
+      "medianViews": 16000,
+      "videos": 8,
+      "oldestVideo": "2026-11-10",
+      "topVideo": "The Learjet 60 Mystery SOLVED? | The Investigation Behind the Crash",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Beyond The Graph - Physics",
+      "url": "https://www.youtube.com/@beyondthegraphphysics",
+      "subs": 5240,
+      "monthlyViews": 544441,
+      "medianViews": 58000,
+      "videos": 9,
+      "oldestVideo": "2026-11-03",
+      "topVideo": "What Happens When Electrons Are Actually Forced Into Protons?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Black Box Flight",
+      "url": "https://www.youtube.com/@B.B.Flight",
+      "subs": 7800,
+      "monthlyViews": 534533,
+      "medianViews": 36000,
+      "videos": 19,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "Boeing 737 Level Up ⬆️",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Williamson",
+      "url": "https://www.youtube.com/@Williamson-x5d",
+      "subs": 8240,
+      "monthlyViews": 518116,
+      "medianViews": 7100,
+      "videos": 23,
+      "oldestVideo": "2026-09-13",
+      "topVideo": "America’s New Oil Discovery Is Shocking the Entire World!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PowerChip",
+      "url": "https://www.youtube.com/@PowerChip-b3f",
+      "subs": 19700,
+      "monthlyViews": 505853,
+      "medianViews": 12000,
+      "videos": 44,
+      "oldestVideo": "2026-08-02",
+      "topVideo": "China's $20 Sneakers Are Exposing a $250 Lie — Here's How",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Kagenou",
+      "url": "https://www.youtube.com/@KagenouKageo",
+      "subs": 2010,
+      "monthlyViews": 477991,
+      "medianViews": 13500,
+      "videos": 28,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Britain's Next Fighter Jet Is Already Being Built",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Working Man's Code",
+      "url": "https://www.youtube.com/channel/UCo7Ae1yNG-qICNH4H7cx48g",
+      "subs": 4550,
+      "monthlyViews": 474783,
+      "medianViews": 9500,
+      "videos": 57,
+      "oldestVideo": "2026-08-04",
+      "topVideo": "20 Things Old-School Ironworkers Did 200 Feet Above Ground Before Modern Harnesses",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "FRANCE 2050",
+      "url": "https://www.youtube.com/channel/UC6TV3BANju_9BOAHcoLmw2g",
+      "subs": 2910,
+      "monthlyViews": 469000,
+      "medianViews": 8250,
+      "videos": 18,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "La Nouvelle Invention Française Pourrait Remplacer Les Panneaux Solaires Pour Toujours",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Europa 2061",
+      "url": "https://www.youtube.com/channel/UCvfveLOtXdSugGdq1ej6ajg",
+      "subs": 5600,
+      "monthlyViews": 464043,
+      "medianViews": 12000,
+      "videos": 39,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "España Acaba de Presentar un Avión Que Está Sacudiendo a Boeing y Airbus",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tatium",
+      "url": "https://www.youtube.com/@TatiumOfficial",
+      "subs": 1510,
+      "monthlyViews": 461835,
+      "medianViews": 41000,
+      "videos": 7,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "The World Best Pilot Tried To Save The Learjet Flight",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Flightside Insider",
+      "url": "https://www.youtube.com/@theflightsideinsiderr",
+      "subs": 1310,
+      "monthlyViews": 437383,
+      "medianViews": 1600,
+      "videos": 17,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "What’s Really Hiding Inside An Emirates A380",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Captain Factory",
+      "url": "https://www.youtube.com/@CaptainFactoryYT",
+      "subs": 19400,
+      "monthlyViews": 436371,
+      "videos": 33,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "How It’s Made: BIC Pen, Crayons & Erasers",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Industrial Shift",
+      "url": "https://www.youtube.com/@IndustrialShift",
+      "subs": 1430,
+      "monthlyViews": 424882,
+      "medianViews": 1100,
+      "videos": 73,
+      "oldestVideo": "2026-08-26",
+      "topVideo": "Japan Dumped America for Britain’s Fighter Jet — Here’s WHY",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Needle & Tube",
+      "url": "https://www.youtube.com/@NeedleandTube",
+      "subs": 4060,
+      "monthlyViews": 405132,
+      "medianViews": 12000,
+      "videos": 30,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "The Radio Station Too Powerful for America: The XERF Story",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Waterwake",
+      "url": "https://www.youtube.com/@waterwakee",
+      "subs": 5330,
+      "monthlyViews": 389000,
+      "medianViews": 524,
+      "videos": 61,
+      "oldestVideo": "2026-08-10",
+      "topVideo": "Israel Is Now Pumping the Sea of Galilee Full Again",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "SILICON ROW",
+      "url": "https://www.youtube.com/@siliconrow",
+      "subs": 1320,
+      "monthlyViews": 384000,
+      "medianViews": 711,
+      "videos": 40,
+      "oldestVideo": "2026-09-19",
+      "topVideo": "30 Dumbest 1980s Gadgets Americans Actually Bought",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Italia in Costruzione",
+      "url": "https://www.youtube.com/channel/UCIYDUWSMCwIFVUxHwulk-jw",
+      "subs": 1980,
+      "monthlyViews": 381000,
+      "medianViews": 7400,
+      "videos": 35,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "10 Mega Opere Che Stanno Cambiando l Italia Proprio Ora",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Marcus Kellerman",
+      "url": "https://www.youtube.com/channel/UCnt4YwQKBPnFn4c1SkY8Cxw",
+      "subs": 2230,
+      "monthlyViews": 380480,
+      "medianViews": 4000,
+      "videos": 15,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "South Africa's New Electric Car Will Leave You Speechless",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Exploded Works",
+      "url": "https://www.youtube.com/@explodedworks",
+      "subs": 7060,
+      "monthlyViews": 370205,
+      "medianViews": 8600,
+      "videos": 17,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "How a Plane Works (3D Animation)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tyrone",
+      "url": "https://www.youtube.com/@Tyrone-h8n",
+      "subs": 26400,
+      "monthlyViews": 369443,
+      "medianViews": 4600,
+      "videos": 37,
+      "oldestVideo": "2026-09-01",
+      "topVideo": "America's INSANE BREAKTHROUGH Could Replace Solar Panels Forever",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Factory Flow Studio",
+      "url": "https://www.youtube.com/@FactoryFlowStudio-j3z",
+      "subs": 1180,
+      "monthlyViews": 365112,
+      "medianViews": 32000,
+      "videos": 9,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Inside The High-End Factory: Giant Brahman Bull Horns Into Luxury Leather Camera Bags",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Pop Theory",
+      "url": "https://www.youtube.com/@PopTheoryAi",
+      "subs": 1670,
+      "monthlyViews": 364643,
+      "medianViews": 15500,
+      "videos": 10,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "Before You Believe the Nvidia Spy Story, Watch This",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Joyller",
+      "url": "https://www.youtube.com/@Joylleryt-t3d",
+      "subs": 1890,
+      "monthlyViews": 351515,
+      "medianViews": 594,
+      "videos": 24,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "The New German Bicycles Could End the Entire Bicycle Industry!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AFRICA EXPLAINED",
+      "url": "https://www.youtube.com/@AfricaExplained-t2y",
+      "subs": 11200,
+      "monthlyViews": 329781,
+      "medianViews": 647,
+      "videos": 48,
+      "oldestVideo": "2026-08-31",
+      "topVideo": "BURKINA FASO’S MEGA PROJECTS WHAT IS CHANGING ON THE GROUND",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten Bases",
+      "url": "https://www.youtube.com/@ForgottenBases",
+      "subs": 2480,
+      "monthlyViews": 300006,
+      "medianViews": 4250,
+      "videos": 48,
+      "oldestVideo": "2026-09-09",
+      "topVideo": "Why the Army Closed Fort Ord — and What It Left Behind",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Part That Changed the World",
+      "url": "https://www.youtube.com/@TheHiddenPartsofHistory",
+      "subs": 4130,
+      "monthlyViews": 299700,
+      "medianViews": 6500,
+      "videos": 63,
+      "oldestVideo": "2026-07-25",
+      "topVideo": "The 8-Bit Problem That Nearly Stopped the Home Computer Revolution",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "MegaScale",
+      "url": "https://www.youtube.com/@MegaScaleBuilds",
+      "subs": 1150,
+      "monthlyViews": 294998,
+      "medianViews": 1300,
+      "videos": 24,
+      "oldestVideo": "2026-09-19",
+      "topVideo": "10 Giant Projects Being Built in the American West's Desert Right Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Unseen Arsenal",
+      "url": "https://www.youtube.com/@UnseenArsenal",
+      "subs": 2150,
+      "monthlyViews": 292184,
+      "medianViews": 63000,
+      "videos": 6,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Nobody Knew America Had Built This Bomb",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Giants in Motion",
+      "url": "https://www.youtube.com/@GiantsinMotion",
+      "subs": 4620,
+      "monthlyViews": 267480,
+      "medianViews": 9900,
+      "videos": 19,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "How Japan Quietly Built an Aircraft Carrier - Breaking Every Naval Rule",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wing by Wing",
+      "url": "https://www.youtube.com/@WingByWing",
+      "subs": 1310,
+      "monthlyViews": 262953,
+      "videos": 13,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "Boeing 737 Level Up ⬆️ LVL 1 to LVL 20",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "World Factory Journey",
+      "url": "https://www.youtube.com/@WlordFactoryjourney9T9",
+      "subs": 7930,
+      "monthlyViews": 257946,
+      "medianViews": 19000,
+      "videos": 36,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "Inside the High-Tech Factory: Giant Brahman Bull Horn & Luxury Leather Process",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Fatal Board",
+      "url": "https://www.youtube.com/@fatalboard",
+      "subs": 21300,
+      "monthlyViews": 233381,
+      "videos": 108,
+      "oldestVideo": "2026-07-22",
+      "topVideo": "The Fascinating Story of Garmin: The $7 Billion GPS Empire That Outsmarted Google Maps",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Technology America Left Behind",
+      "url": "https://www.youtube.com/@TheTechnologyAmericaLeftBehind",
+      "subs": 4270,
+      "monthlyViews": 231972,
+      "medianViews": 15000,
+      "videos": 37,
+      "oldestVideo": "2026-09-10",
+      "topVideo": "25 FORGOTTEN Electronics Every 1980s Family Thought Were the Future",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Circuit Relics",
+      "url": "https://www.youtube.com/@CircuitRelics-o6r",
+      "subs": 4500,
+      "monthlyViews": 231000,
+      "medianViews": 1600,
+      "videos": 122,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "What Happened to Twin-Lead Antenna Wire? The Flat Brown Ribbon That Ran From Every American Rooftop",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Unfolded",
+      "url": "https://www.youtube.com/@byunfolded",
+      "subs": 7540,
+      "monthlyViews": 228855,
+      "medianViews": 17500,
+      "videos": 36,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Why Nobody Stopped the Learjet From Flying Into That Storm",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fault Lines Official",
+      "url": "https://www.youtube.com/@FaultLinesOficial",
+      "subs": 11000,
+      "monthlyViews": 217947,
+      "medianViews": 2000,
+      "videos": 25,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Factory Pulse Studio",
+      "url": "https://www.youtube.com/@factorypulsestudio-1",
+      "subs": 1070,
+      "monthlyViews": 215924,
+      "medianViews": 8796,
+      "videos": 13,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "Inside The High-End Factory: Giant Brahman Bull Horns To Luxury Wooden Spoons",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Future Atlas 2050",
+      "url": "https://www.youtube.com/@FutureAtlas.2050",
+      "subs": 1280,
+      "monthlyViews": 214000,
+      "medianViews": 831,
+      "videos": 31,
+      "oldestVideo": "2026-09-13",
+      "topVideo": "Las Vegas Is Changing FAST — Here's What's Being Built",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NihoNix",
+      "url": "https://www.youtube.com/@Nihonix2026",
+      "subs": 6810,
+      "monthlyViews": 213160,
+      "medianViews": 2800,
+      "videos": 43,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "Japan’s Latest Technology Could Replace TVs Forever",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Telephone Graveyard",
+      "url": "https://www.youtube.com/channel/UCJ5SbLbnpiYPLoZH7g4UfMA",
+      "subs": 1870,
+      "monthlyViews": 206548,
+      "medianViews": 1729,
+      "videos": 24,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Why AT&T's Abandoned Microwave Towers Still Stand Across America Long After The Calls Stopped",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cruise Ship Uncovered",
+      "url": "https://www.youtube.com/@Cruise_Ship_Uncovered",
+      "subs": 12600,
+      "monthlyViews": 204998,
+      "medianViews": 6600,
+      "videos": 27,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Villa Vie Odyssey: The Truth About The Never-Ending Cruise That Ended",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Albion Invents",
+      "url": "https://www.youtube.com/@AlbionInvents",
+      "subs": 3530,
+      "monthlyViews": 204739,
+      "medianViews": 5641,
+      "videos": 43,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "Britain's New Oil Breakthrough Is Shocking The Entire Energy Industry",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cocarde Défense",
+      "url": "https://www.youtube.com/@CocardeDéfense",
+      "subs": 3200,
+      "monthlyViews": 203959,
+      "medianViews": 22000,
+      "videos": 39,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "Rafale vs F-35 in a dogfight at Ramstein: what the footage shows",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten Aircraft Engines",
+      "url": "https://www.youtube.com/@dungtafly",
+      "subs": 1180,
+      "monthlyViews": 202000,
+      "medianViews": 1500,
+      "videos": 28,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "What Happened to Inertia Starters? The Hand-Cranked Flywheel That Brought Warplanes to Life",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 2
+}

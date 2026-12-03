@@ -1,0 +1,1198 @@
+{
+  "title": "Science: Breakout Channels",
+  "category": "science",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "99 new Science channels pulling around 641K monthly views within months of launch. Updated weekly.",
+  "intro": "These Science channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 99 Science channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/science-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Depth Theory on YouTube",
+      "url": "https://www.youtube.com/@depththeoryofficial",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "ApexMorph on YouTube",
+      "url": "https://www.youtube.com/@ApexmorphOfficial",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Tracer Project on YouTube",
+      "url": "https://www.youtube.com/@TracerProject",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "O Mundo e Tudo ao Redor on YouTube",
+      "url": "https://www.youtube.com/@OMundoeTudoaoRedor",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "透視日本列島 on YouTube",
+      "url": "https://www.youtube.com/@japan_xray_3d",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 641K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Depth Theory, gets about 13.2M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "99 new channels in Science reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 5K subscribers, 20 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“Why You'd Never Want To Meet A Sperm Whale”: the most-viewed video on Depth Theory.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“The Only Animals That Make Orcas Run Away”: the most-viewed video on ApexMorph.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“What If Asteroid Apophis Hit Earth? Scientists Mapped Where It Lands”: the most-viewed video on Tracer Project.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Why doesn't the ocean DRAIN into the Earth?”: the most-viewed video on O Mundo e Tudo ao Redor.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“なぜ31本の川が流れ込むのに出口は「たった1つ」なのか？日本最大の2大断層がぶつかる諏訪湖の真実を3DCGで解明”: the most-viewed video on 透視日本列島.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Depth Theory",
+      "url": "https://www.youtube.com/@depththeoryofficial",
+      "subs": 32900,
+      "monthlyViews": 13223990,
+      "medianViews": 625000,
+      "videos": 11,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "Why You'd Never Want To Meet A Sperm Whale",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ApexMorph",
+      "url": "https://www.youtube.com/@ApexmorphOfficial",
+      "subs": 7710,
+      "monthlyViews": 7415870,
+      "medianViews": 42000,
+      "videos": 8,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "The Only Animals That Make Orcas Run Away",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tracer Project",
+      "url": "https://www.youtube.com/@TracerProject",
+      "subs": 3520,
+      "monthlyViews": 5587293,
+      "medianViews": 738,
+      "videos": 32,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "What If Asteroid Apophis Hit Earth? Scientists Mapped Where It Lands",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "O Mundo e Tudo ao Redor",
+      "url": "https://www.youtube.com/@OMundoeTudoaoRedor",
+      "subs": 25500,
+      "monthlyViews": 3641706,
+      "medianViews": 128000,
+      "videos": 19,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "Why doesn't the ocean DRAIN into the Earth?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "透視日本列島",
+      "url": "https://www.youtube.com/@japan_xray_3d",
+      "subs": 6700,
+      "monthlyViews": 3123053,
+      "medianViews": 1250,
+      "videos": 18,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "なぜ31本の川が流れ込むのに出口は「たった1つ」なのか？日本最大の2大断層がぶつかる諏訪湖の真実を3DCGで解明",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "OminiAM",
+      "url": "https://www.youtube.com/@OminiAM",
+      "subs": 8250,
+      "monthlyViews": 2880360,
+      "medianViews": 5550,
+      "videos": 18,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "What If Every Human Disappeared Right Now?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Epic Dinosaur Docs",
+      "url": "https://www.youtube.com/@EpicDinosaurDocs",
+      "subs": 7310,
+      "monthlyViews": 2390000,
+      "medianViews": 272000,
+      "videos": 8,
+      "oldestVideo": "2026-08-09",
+      "topVideo": "Titanoboa Wasn’t Alone: The Giant Snakes After the Dinosaurs",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Animal Nature Matrix",
+      "url": "https://www.youtube.com/@Animal-n9c",
+      "subs": 63300,
+      "monthlyViews": 2364137,
+      "medianViews": 793000,
+      "videos": 25,
+      "oldestVideo": "2026-08-28",
+      "topVideo": "Wild Dogs Hunt the Monitor Lizard with an Unexpected Strategy",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Critical Latitude",
+      "url": "https://www.youtube.com/@criticallatitudetv",
+      "subs": 95900,
+      "monthlyViews": 2308309,
+      "medianViews": 135000,
+      "videos": 31,
+      "oldestVideo": "2026-07-29",
+      "topVideo": "Everything We Know About AMOC Collapse — And the Threat to North America's Coast",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ifと.",
+      "url": "https://www.youtube.com/@ifと",
+      "subs": 4530,
+      "monthlyViews": 2297854,
+      "medianViews": 79500,
+      "videos": 8,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "What If Only Humans Vanished?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Primal Fase",
+      "url": "https://www.youtube.com/@primalfase",
+      "subs": 3970,
+      "monthlyViews": 1644182,
+      "medianViews": 2200,
+      "videos": 7,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "Why The Deadliest Predator in Every Ocean Refuses to Kill Humans?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "WildBrink",
+      "url": "https://www.youtube.com/@WildBrink",
+      "subs": 1090,
+      "monthlyViews": 1600000,
+      "medianViews": 16500,
+      "videos": 36,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Mother Goat Carries Baby to Escape Snow Leopard | Wildlife Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wolf — WILD",
+      "url": "https://www.youtube.com/@Wolfwild360",
+      "subs": 3900,
+      "monthlyViews": 1600000,
+      "medianViews": 10000,
+      "videos": 60,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "Shoebill – A Wetland Predator with a Prehistoric, Jurassic-Era Appearance! | Wild Animals",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Astro Garabato",
+      "url": "https://www.youtube.com/@AstroGarabato",
+      "subs": 4680,
+      "monthlyViews": 1568203,
+      "medianViews": 7400,
+      "videos": 40,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "Todos los tipos de AGUJEROS NEGROS explicados en 15 minutos",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "E de Espacio",
+      "url": "https://www.youtube.com/@EdeEspacio",
+      "subs": 6830,
+      "monthlyViews": 1514796,
+      "medianViews": 2800,
+      "videos": 68,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Lo Que Realmente Vieron los Astronautas del Apolo en la Luna — Y Es Increíble",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Teoria Abissal",
+      "url": "https://www.youtube.com/@teoriaabissal",
+      "subs": 1620,
+      "monthlyViews": 1374998,
+      "medianViews": 21000,
+      "videos": 5,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "Por Que Você Nunca Iria Querer Encontrar Um Cachalote",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Benny Goes Wild",
+      "url": "https://www.youtube.com/@BennyGoesWild3",
+      "subs": 8120,
+      "monthlyViews": 1298548,
+      "medianViews": 191000,
+      "videos": 12,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "From the Most Harmless House Spider to the One That Can Bite Through Your Shoe",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Anatomica",
+      "url": "https://www.youtube.com/@Anatomica_TV",
+      "subs": 7870,
+      "monthlyViews": 1290728,
+      "medianViews": 1400,
+      "videos": 58,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "What Happens to Your Body Under Anesthesia? (Minute-by-Minute)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "地球ミステリー紀行",
+      "url": "https://www.youtube.com/@chikyu-mystery-kiko",
+      "subs": 3500,
+      "monthlyViews": 1281800,
+      "medianViews": 8000,
+      "videos": 36,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "なぜ日本列島に巨大な割れ目が…？グーグルアースで見る日本に実在する大断層・7選｜地球の謎・未解明",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "BrainZap",
+      "url": "https://www.youtube.com/@BrainZap0099",
+      "subs": 3730,
+      "monthlyViews": 1266612,
+      "medianViews": 4600,
+      "videos": 12,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "What If Ancient Humans Evolved at Every Ocean Depth?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Apefully Extra",
+      "url": "https://www.youtube.com/@ApefullyExtra",
+      "subs": 11400,
+      "monthlyViews": 1266430,
+      "videos": 30,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "The Strange Reason Evolution Force Wild Animals To Humans For Help (Even Though We Hunt Them).",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Think Beyond",
+      "url": "https://www.youtube.com/@ThinkBeyond21",
+      "subs": 2770,
+      "monthlyViews": 1242615,
+      "medianViews": 3800,
+      "videos": 13,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "Why Did Ancient Humans Evolve In Africa? | इंसान सिर्फ़ Africa में ही क्यों?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Titly",
+      "url": "https://www.youtube.com/@TitlyMan",
+      "subs": 11800,
+      "monthlyViews": 1215416,
+      "medianViews": 6200,
+      "videos": 52,
+      "oldestVideo": "2026-08-30",
+      "topVideo": "What Happens When a Wasp Returns Home and Its Nest Is Gone?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "SwarmTheory",
+      "url": "https://www.youtube.com/@SwarmTheoryYT",
+      "subs": 25900,
+      "monthlyViews": 1214599,
+      "medianViews": 30000,
+      "videos": 21,
+      "oldestVideo": "2026-09-09",
+      "topVideo": "Why Wasps are Terrified of Dragonflies",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "IntoTheGreen",
+      "url": "https://www.youtube.com/@IntoTheGreenXS",
+      "subs": 2820,
+      "monthlyViews": 1198145,
+      "medianViews": 14569,
+      "videos": 14,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Why the Congo Basin Is Still Off Limits to Humans",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Professor Gusty",
+      "url": "https://www.youtube.com/@professorgusty",
+      "subs": 21200,
+      "monthlyViews": 1157398,
+      "medianViews": 47000,
+      "videos": 23,
+      "oldestVideo": "2026-08-01",
+      "topVideo": "Every INSANE Tornado Records Explained in 9 Minutes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Era Swap",
+      "url": "https://www.youtube.com/@Era-Swap",
+      "subs": 1720,
+      "monthlyViews": 1149822,
+      "medianViews": 84000,
+      "videos": 7,
+      "oldestVideo": "2026-11-07",
+      "topVideo": "How Long Would Ice Age Giants Survive in Today's World",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mapocalypse",
+      "url": "https://www.youtube.com/@MapocaIypse",
+      "subs": 11500,
+      "monthlyViews": 1104659,
+      "medianViews": 50000,
+      "videos": 15,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "I Simulated Yellowstone Erupting, Day by Day",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Climate Tracker USA",
+      "url": "https://www.youtube.com/@ClimateTrackerUSA",
+      "subs": 3090,
+      "monthlyViews": 1100643,
+      "medianViews": 6900,
+      "videos": 39,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "Shocking Images Of Hoover Dam Spillways ROARING - First Since 1983",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Squidium",
+      "url": "https://www.youtube.com/@SquidiumTV",
+      "subs": 5470,
+      "monthlyViews": 1082056,
+      "medianViews": 15000,
+      "videos": 23,
+      "oldestVideo": "2026-09-29",
+      "topVideo": "Why Orcas are Terrified of the Humpback Whales",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Earth Secrets",
+      "url": "https://www.youtube.com/@The_Earth_Secrets",
+      "subs": 4730,
+      "monthlyViews": 963022,
+      "medianViews": 7150,
+      "videos": 32,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "6 DISCOVERIES IN UZBEKISTAN That Science CAN'T Explain",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Before Technology",
+      "url": "https://www.youtube.com/@BeforeTechnology-tv",
+      "subs": 2320,
+      "monthlyViews": 957272,
+      "medianViews": 22500,
+      "videos": 16,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "The Last Day of an Ant: The Shocking Truth Behind Its Death",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Основа.Плюс",
+      "url": "https://www.youtube.com/@osnova_plus",
+      "subs": 19600,
+      "monthlyViews": 896579,
+      "medianViews": 291000,
+      "videos": 5,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "DARK MATTER PARTICLE: SURDIN, STERN, ASTASHENOK",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "地図探究隊",
+      "url": "https://www.youtube.com/@chizutankyutai",
+      "subs": 3290,
+      "monthlyViews": 893010,
+      "medianViews": 34500,
+      "videos": 14,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "なぜ名古屋の西だけ、海より低いのか？日本一広いゼロメートル地帯に水を戻してみた",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Planeta Tormenta",
+      "url": "https://www.youtube.com/@planetatormenta",
+      "subs": 8490,
+      "monthlyViews": 880601,
+      "medianViews": 52500,
+      "videos": 16,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "Todas las nubes que tememos SIN RAZÓN (y las que SÍ matan) en 10 minutos",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten Orbit",
+      "url": "https://www.youtube.com/@forgottenorbit",
+      "subs": 4460,
+      "monthlyViews": 869857,
+      "medianViews": 87000,
+      "videos": 29,
+      "oldestVideo": "2026-09-06",
+      "topVideo": "Where Is Apollo 11 Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lost Motion Archive",
+      "url": "https://www.youtube.com/@LostMotionArchive",
+      "subs": 2880,
+      "monthlyViews": 862000,
+      "medianViews": 5000,
+      "videos": 60,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "What Happened to Split-Rim Wheels? The Dangerous Truck Wheel Modern Rims Replaced",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Minute Zero",
+      "url": "https://www.youtube.com/@Minute_zero_real",
+      "subs": 23700,
+      "monthlyViews": 821056,
+      "medianViews": 50000,
+      "videos": 15,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "What If You Sped Up and Couldn’t Stop?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Math Fun",
+      "url": "https://www.youtube.com/@m4thfun",
+      "subs": 3790,
+      "monthlyViews": 820287,
+      "medianViews": 2800,
+      "videos": 16,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "What Happened to Sine? | Math Symbols Band 14 (My Theory)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dozeology",
+      "url": "https://www.youtube.com/@Dozeology-w9k",
+      "subs": 9420,
+      "monthlyViews": 818000,
+      "videos": 24,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "Platinum: The Rarest Metal That Shouldn't Exist",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "地球儀チャンネル",
+      "url": "https://www.youtube.com/@realofjapan",
+      "subs": 6970,
+      "monthlyViews": 811017,
+      "medianViews": 86000,
+      "videos": 24,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "I Drained the Tsugaru Strait and Walked to Hokkaido",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "科学の敗北録",
+      "url": "https://www.youtube.com/@haibokuroku",
+      "subs": 14600,
+      "monthlyViews": 776076,
+      "medianViews": 99000,
+      "videos": 26,
+      "oldestVideo": "2026-08-20",
+      "topVideo": "なぜ科学者は「人類が最初の文明」と言い切れないのか？",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fishing Documentary",
+      "url": "https://www.youtube.com/@fishingdocumentary91",
+      "subs": 8420,
+      "monthlyViews": 770234,
+      "medianViews": 32500,
+      "videos": 30,
+      "oldestVideo": "2026-08-17",
+      "topVideo": "Inside the 2026 Global Fishing Industry – 20 Massive Catches Worth Millions",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Par-Delà Les Créatures",
+      "url": "https://www.youtube.com/@Par-DelàLesCréatures",
+      "subs": 2290,
+      "monthlyViews": 759086,
+      "medianViews": 378000,
+      "videos": 2,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Les 4 Seuls Animaux qui CHASSENT les HUMAINS",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Motherly Wild",
+      "url": "https://www.youtube.com/@MotherlyWild",
+      "subs": 1820,
+      "monthlyViews": 751681,
+      "medianViews": 96000,
+      "videos": 7,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Their Father Was Gone. A Tiny Pygmy Marmoset Had to Protect the Twins | 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Silicon Up Close",
+      "url": "https://www.youtube.com/@SiliconUpClose",
+      "subs": 14100,
+      "monthlyViews": 736616,
+      "medianViews": 25000,
+      "videos": 13,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "What Happens Inside an AI Chip When You Ask a Question",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Frostwild Nature",
+      "url": "https://www.youtube.com/@FrostwildNature",
+      "subs": 3320,
+      "monthlyViews": 733954,
+      "medianViews": 21000,
+      "videos": 13,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "A Lynx Gives Birth … But Her Kittens Must Learn to Hunt Before Winter | 4K Wildlife Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Midnight Theorems",
+      "url": "https://www.youtube.com/@MidnightTheorems",
+      "subs": 7680,
+      "monthlyViews": 710000,
+      "medianViews": 5100,
+      "videos": 47,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Infinity Is More Terrifying Than You Think",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "QuantumEasyExplained",
+      "url": "https://www.youtube.com/@QuantumEasyExplained",
+      "subs": 3370,
+      "monthlyViews": 669990,
+      "medianViews": 2700,
+      "videos": 38,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "The Terrifying Reality Of Traveling 100 Years Into The Future",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Paleoz",
+      "url": "https://www.youtube.com/@paleozTR",
+      "subs": 27100,
+      "monthlyViews": 641473,
+      "medianViews": 192500,
+      "videos": 12,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "Titanoboa | How Did One of the World's Largest Snakes Live?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Space Mission",
+      "url": "https://www.youtube.com/@SpaceMission2026",
+      "subs": 2200,
+      "monthlyViews": 619000,
+      "medianViews": 4150,
+      "videos": 36,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "What It Was Like to Fly Inside a Project Mercury Capsule at 17,500 MPH",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ultima Terra",
+      "url": "https://www.youtube.com/@ultimaterra-1",
+      "subs": 2450,
+      "monthlyViews": 599626,
+      "medianViews": 1550,
+      "videos": 12,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "CONGO | The Largest and Most Dangerous Rainforest in Africa | 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Sunken Record",
+      "url": "https://www.youtube.com/@vominhquan-c2l",
+      "subs": 2890,
+      "monthlyViews": 586605,
+      "medianViews": 13000,
+      "videos": 3,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "They Saw a 112-Foot Megalodon Off Texas — And the Rig Divers Refused to Go Back Down",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "BN Animals",
+      "url": "https://www.youtube.com/@BNAnimals",
+      "subs": 2400,
+      "monthlyViews": 559848,
+      "medianViews": 5600,
+      "videos": 22,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Flying Fish Escape the Ocean, Only to Face Hunters Above",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Coral Reef 4K",
+      "url": "https://www.youtube.com/@CoralReef4K.03",
+      "subs": 2930,
+      "monthlyViews": 557881,
+      "medianViews": 11000,
+      "videos": 68,
+      "oldestVideo": "2026-08-18",
+      "topVideo": "Breathtaking 4K Aquarium 🪸 Journey Through Vibrant Coral Gardens & Peaceful Underwater Views",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Antariksha Kathalu",
+      "url": "https://www.youtube.com/@AntarikshaKathalu",
+      "subs": 5560,
+      "monthlyViews": 557186,
+      "medianViews": 3250,
+      "videos": 18,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "చలికాలంలో తొందరగా చీకటి ఎందుకు? | Why Winter Days Are Short",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "日本の骨組み",
+      "url": "https://www.youtube.com/@honegumi_jp",
+      "subs": 1200,
+      "monthlyViews": 550263,
+      "medianViews": 45000,
+      "videos": 8,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "Why Does Kusatsu Dump 55 Tons of Lime into the River Every Day? The \"River of Death\" Created by a...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "MAGNITUD",
+      "url": "https://www.youtube.com/@MAGNITUD-d3u",
+      "subs": 9520,
+      "monthlyViews": 548006,
+      "medianViews": 2300,
+      "videos": 23,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "¿Qué pasaría si el mundo se quedara sin electricidad una semana?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "BrainStortm Planet",
+      "url": "https://www.youtube.com/@brainstormplanet",
+      "subs": 1500,
+      "monthlyViews": 547850,
+      "medianViews": 21000,
+      "videos": 11,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "5 Black Holes That SHOULDN’T Exist",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Por Quê, Hein?",
+      "url": "https://www.youtube.com/@PorQuêHein",
+      "subs": 18600,
+      "monthlyViews": 545720,
+      "medianViews": 37500,
+      "videos": 42,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "A Verdadeira Razão pela Qual a Evolução Quer que Você Morra (Não É o Que Você Pensa)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Greenstone Europe",
+      "url": "https://www.youtube.com/@GreenstoneEurope",
+      "subs": 5470,
+      "monthlyViews": 527546,
+      "medianViews": 10000,
+      "videos": 38,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "We Drained Loch Ness. Here’s What Was Hidden at the Bottom.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sparkeology",
+      "url": "https://www.youtube.com/@Sparkeology",
+      "subs": 2490,
+      "monthlyViews": 507030,
+      "medianViews": 5900,
+      "videos": 26,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "The Absurd Engineering Required To See A Single Atom | Jim Al-Khalili Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "NebulaX",
+      "url": "https://www.youtube.com/@NebulaX_Spaceballs",
+      "subs": 3710,
+      "monthlyViews": 492147,
+      "medianViews": 22000,
+      "videos": 12,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "ANDROMEDA JUST COLLIDED THE MILKY WAY... THEN THIS HAPPENED?!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Global Life Lens",
+      "url": "https://www.youtube.com/@Globallife.documentary",
+      "subs": 47500,
+      "monthlyViews": 489588,
+      "medianViews": 69000,
+      "videos": 52,
+      "oldestVideo": "2026-08-07",
+      "topVideo": "Life Inside the 15 Worst URBAN HELLS on Earth: Brutal Poverty, Toxic Cities & Impossible Lives!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wildlife Odyssey 360",
+      "url": "https://www.youtube.com/@WildlifeOdyssey360",
+      "subs": 2990,
+      "monthlyViews": 489169,
+      "medianViews": 6000,
+      "videos": 33,
+      "oldestVideo": "2026-09-13",
+      "topVideo": "African Savannah | The Price of the Deadliest Battles | FULL EPISODE | Nature Animal Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "America Under Construction",
+      "url": "https://www.youtube.com/@Americaunderconstruction1",
+      "subs": 3350,
+      "monthlyViews": 458000,
+      "medianViews": 6300,
+      "videos": 40,
+      "oldestVideo": "2026-09-09",
+      "topVideo": "10 Billion-Dollar Bridges America Is Building Right Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ソラノシルシ",
+      "url": "https://www.youtube.com/@soranoshirushi",
+      "subs": 2530,
+      "monthlyViews": 455536,
+      "medianViews": 11000,
+      "videos": 28,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "宇宙の果てには何があるのか？「見える果て」と「本当の果て」の答え",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Prédateurs des Abysses",
+      "url": "https://www.youtube.com/@PredateursDesAbysses",
+      "subs": 1570,
+      "monthlyViews": 451611,
+      "medianViews": 10884,
+      "videos": 21,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "Rien n'est Normal chez le Requin du Groenland… Voici Pourquoi",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Magma Docs",
+      "url": "https://www.youtube.com/@magmadocs",
+      "subs": 10900,
+      "monthlyViews": 445108,
+      "medianViews": 38000,
+      "videos": 12,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Megatsunamis: las olas más altas jamás medidas | Documental",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "За синевой",
+      "url": "https://www.youtube.com/channel/UCdFg5tT6GfynOhWlsav9xAA",
+      "subs": 5270,
+      "monthlyViews": 415659,
+      "medianViews": 28000,
+      "videos": 13,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "Сколько бы ты продержался в каждом древнем океане",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "SupremeSpecies",
+      "url": "https://www.youtube.com/@SupremeSpecies",
+      "subs": 11700,
+      "monthlyViews": 409330,
+      "medianViews": 1600,
+      "videos": 34,
+      "oldestVideo": "2026-08-25",
+      "topVideo": "Tigers Are Impossibly Strong... Here’s Why",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Eureka Prime",
+      "url": "https://www.youtube.com/@EurekaPrime",
+      "subs": 2880,
+      "monthlyViews": 409000,
+      "medianViews": 5650,
+      "videos": 24,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "REACHING THE MOON ISN’T ENOUGH. WHAT’S STOPPING US FROM LANDING?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Deep Record",
+      "url": "https://www.youtube.com/@TheDeepRecord-q5t",
+      "subs": 5970,
+      "monthlyViews": 407392,
+      "medianViews": 33000,
+      "videos": 11,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "They Saw a 95-Foot Megalodon Off Florida — And the Charter Captains Signed a Pact Not to Run the",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ICE AGE SURVIVAL",
+      "url": "https://www.youtube.com/@ICEAGESURVIVAL25",
+      "subs": 3390,
+      "monthlyViews": 400637,
+      "medianViews": 9400,
+      "videos": 23,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "The Genius Ways Ancient Humans Survived Cold, Rainy Nights",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Jurassiko",
+      "url": "https://www.youtube.com/@Jurassiko11",
+      "subs": 4960,
+      "monthlyViews": 385017,
+      "medianViews": 98000,
+      "videos": 6,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "How Long Would Prehistoric Predators Survive in Today's World",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cave & Curious",
+      "url": "https://www.youtube.com/@CaveCurious-k6e",
+      "subs": 3070,
+      "monthlyViews": 383784,
+      "medianViews": 265,
+      "videos": 21,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "What Did Ancient Humans Do For Pleasure?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "COSMOS DOCS Hindi",
+      "url": "https://www.youtube.com/@Cosmosdocs-hindi",
+      "subs": 3400,
+      "monthlyViews": 375105,
+      "medianViews": 32000,
+      "videos": 15,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "शनि ग्रह की पूरी कहानी | Saturn Documentary in Hindi",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Flatline",
+      "url": "https://www.youtube.com/@flatlinebody",
+      "subs": 4850,
+      "monthlyViews": 356552,
+      "medianViews": 11200,
+      "videos": 18,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "What Getting Way Too High Actually Feels Like",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tailo",
+      "url": "https://www.youtube.com/@TailoStories",
+      "subs": 3040,
+      "monthlyViews": 353299,
+      "medianViews": 15000,
+      "videos": 21,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "He Spotted a Lifeless Speck on the Road—Days Later, It Grew Up and Did This!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Земля Наизнанку",
+      "url": "https://www.youtube.com/@ЗемляНаизнанку",
+      "subs": 1560,
+      "monthlyViews": 342248,
+      "medianViews": 14500,
+      "videos": 14,
+      "oldestVideo": "2026-11-01",
+      "topVideo": "Aral Sea: What was discovered on the bed of the vanished sea?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ScaleShock",
+      "url": "https://www.youtube.com/@ScaleShock-m2u",
+      "subs": 11800,
+      "monthlyViews": 320345,
+      "medianViews": 68000,
+      "videos": 20,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Can Doubling Destroy Everything? (Sand → Universe → Googolplex)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Space Time",
+      "url": "https://www.youtube.com/@SpaceXTime-f9p",
+      "subs": 4710,
+      "monthlyViews": 317677,
+      "medianViews": 1207,
+      "videos": 16,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Elon Musk Just Dropped A SpaceX Chip Factory Bombshell — And Estimated $500B From Space Data Centers",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wilder Australia",
+      "url": "https://www.youtube.com/@WilderAustralia",
+      "subs": 5590,
+      "monthlyViews": 312394,
+      "medianViews": 761,
+      "videos": 35,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "Australia’s Deadliest Bird Is Moving Into Towns — And It’s Not Afraid Of Anyone",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Oddly Elsewhere",
+      "url": "https://www.youtube.com/@oddlyelswhere",
+      "subs": 22500,
+      "monthlyViews": 305253,
+      "medianViews": 106000,
+      "videos": 11,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "What If You Were the Last Human on Earth?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Earth Origins",
+      "url": "https://www.youtube.com/@EarthOrigins03",
+      "subs": 2940,
+      "monthlyViews": 302201,
+      "medianViews": 10350,
+      "videos": 14,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "PLANET OCEAN | A Journey Through Earth’s Living Blue World",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Rocketyard",
+      "url": "https://www.youtube.com/@Rocketyard",
+      "subs": 772,
+      "monthlyViews": 300632,
+      "medianViews": 4700,
+      "videos": 14,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Why Did NASA Buried Challenger in Missile Silos?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "宇宙 案内人さき",
+      "url": "https://www.youtube.com/@saki_spaceguide",
+      "subs": 3700,
+      "monthlyViews": 297826,
+      "medianViews": 21000,
+      "videos": 8,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Andromeda in 2.5 Billion Pixels | A 4K Journey Through a Trillion Stars",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "大地の因果",
+      "url": "https://www.youtube.com/@大地の因果",
+      "subs": 3280,
+      "monthlyViews": 294748,
+      "medianViews": 3000,
+      "videos": 29,
+      "oldestVideo": "2026-09-23",
+      "topVideo": "460本の川が毎日埋めにくるのに、琵琶湖が埋まらない理由 #地理 #日本の地理 #琵琶湖 #滋賀県 #古代湖",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Overengineered",
+      "url": "https://www.youtube.com/@OverengineeredEN",
+      "subs": 13400,
+      "monthlyViews": 279181,
+      "medianViews": 82000,
+      "videos": 11,
+      "oldestVideo": "2026-08-19",
+      "topVideo": "The 400 km Wall Japan Built to Stop the Sea",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AbyssLab",
+      "url": "https://www.youtube.com/@AbyssLabYT",
+      "subs": 6210,
+      "monthlyViews": 267000,
+      "medianViews": 2400,
+      "videos": 41,
+      "oldestVideo": "2026-08-04",
+      "topVideo": "Why We Can't Truly Explore the Deep Amazon.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Barren Earth",
+      "url": "https://www.youtube.com/@BarrenEarth",
+      "subs": 1970,
+      "monthlyViews": 251665,
+      "medianViews": 37895,
+      "videos": 4,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "Why We Truly Can't Explore Deep Siberia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wildlife Documentary 8888",
+      "url": "https://www.youtube.com/@WildlifeDocumentary8888",
+      "subs": 11000,
+      "monthlyViews": 247141,
+      "medianViews": 6900,
+      "videos": 39,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "THE GREAT FOX DISASTER! Two Angry Eagles Chase One Thief! | Wildlife Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ultima Terra Travel",
+      "url": "https://www.youtube.com/@ultimaterratravel",
+      "subs": 2400,
+      "monthlyViews": 236098,
+      "medianViews": 6400,
+      "videos": 20,
+      "oldestVideo": "2026-08-10",
+      "topVideo": "Living in Foula | Home to Just 17 People Who Still Celebrate Christmas in January | 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Abismo Silencioso",
+      "url": "https://www.youtube.com/@abismosilenciosoo",
+      "subs": 2700,
+      "monthlyViews": 232000,
+      "medianViews": 8500,
+      "videos": 51,
+      "oldestVideo": "2026-09-21",
+      "topVideo": "Por que os ALIENÍGENAS nunca poderão chegar à TERRA?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Inside the Steel",
+      "url": "https://www.youtube.com/@InsideTheSteels",
+      "subs": 13700,
+      "monthlyViews": 226603,
+      "medianViews": 20000,
+      "videos": 36,
+      "oldestVideo": "2026-09-03",
+      "topVideo": "What It Was Like to Fight Inside a B-17 Tail Gunner Position at 25,000 Feet",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Karakulya vs The Universe",
+      "url": "https://www.youtube.com/@KarakulyaVsTheUniverse",
+      "subs": 1320,
+      "monthlyViews": 226395,
+      "medianViews": 32000,
+      "videos": 7,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Every Way To Reach Another Star Explained in 12 Minutes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wildlife Wonders 4K",
+      "url": "https://www.youtube.com/@WildlifeWonders_4K",
+      "subs": 6840,
+      "monthlyViews": 214058,
+      "medianViews": 21000,
+      "videos": 28,
+      "oldestVideo": "2026-08-25",
+      "topVideo": "Ocean Giants : The Massive Creatures Moving Through the Deep Pacific",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Scout's Theory",
+      "url": "https://www.youtube.com/@ScoutsTheory",
+      "subs": 3110,
+      "monthlyViews": 205346,
+      "medianViews": 12000,
+      "videos": 12,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "What If a Black Hole Kept Getting Closer?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Universo Curioso Astronomía",
+      "url": "https://www.youtube.com/@universocuriosoES",
+      "subs": 5870,
+      "monthlyViews": 203764,
+      "medianViews": 17000,
+      "videos": 19,
+      "oldestVideo": "2026-07-31",
+      "topVideo": "Jápeto está CHOCANDO contra un anillo de Saturno.",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 3
+}

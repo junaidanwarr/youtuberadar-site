@@ -1,0 +1,1209 @@
+{
+  "title": "Documentary: Breakout Channels",
+  "category": "documentary",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "100 new Documentary channels pulling around 506K monthly views within months of launch. Updated weekly.",
+  "intro": "These Documentary channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 100 Documentary channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/documentary-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Big 12 Conference on YouTube",
+      "url": "https://www.youtube.com/channel/UCLnfOCTbfqMy_3ah8OmTHEQ",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Science Inside on YouTube",
+      "url": "https://www.youtube.com/@CienciaPorDentroTV",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Reino Perdido on YouTube",
+      "url": "https://www.youtube.com/@ReinoPerdido",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "TomSmith on YouTube",
+      "url": "https://www.youtube.com/@Tomisheresmith",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Immersive Past on YouTube",
+      "url": "https://www.youtube.com/@ImmersivePast",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 506K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Big 12 Conference, gets about 8.4M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "100 new channels in Documentary reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 5K subscribers, 30 videos, a first video about 2 months old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“#14 Houston vs. Colorado Extended Highlights | 2026 Monster Energy Big 12 Football”: the most-viewed video on Big 12 Conference.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“How the Crew Lives Inside the World’s Largest Oil Tanker”: the most-viewed video on Science Inside.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“BEFORE THE DINOSAURS | The Lost Kingdom of Giant Monsters | Full Documentary”: the most-viewed video on Reino Perdido.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Nikola Tesla Said He Knew How To Speak To God — And Revealed The Exact Method”: the most-viewed video on TomSmith.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“A U-Boat Vanished in 1945. It Was Found 46 Years Later Off New Jersey.”: the most-viewed video on Immersive Past.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Big 12 Conference",
+      "url": "https://www.youtube.com/channel/UCLnfOCTbfqMy_3ah8OmTHEQ",
+      "subs": 120000,
+      "monthlyViews": 8400000,
+      "medianViews": 919,
+      "videos": 1495,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "#14 Houston vs. Colorado Extended Highlights | 2026 Monster Energy Big 12 Football",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Science Inside",
+      "url": "https://www.youtube.com/@CienciaPorDentroTV",
+      "subs": 28300,
+      "monthlyViews": 6876911,
+      "medianViews": 245000,
+      "videos": 27,
+      "oldestVideo": "2026-08-31",
+      "topVideo": "How the Crew Lives Inside the World’s Largest Oil Tanker",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Reino Perdido",
+      "url": "https://www.youtube.com/@ReinoPerdido",
+      "subs": 20000,
+      "monthlyViews": 2622703,
+      "medianViews": 132500,
+      "videos": 36,
+      "oldestVideo": "2026-08-01",
+      "topVideo": "BEFORE THE DINOSAURS | The Lost Kingdom of Giant Monsters | Full Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TomSmith",
+      "url": "https://www.youtube.com/@Tomisheresmith",
+      "subs": 6510,
+      "monthlyViews": 2126304,
+      "medianViews": 24000,
+      "videos": 10,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Nikola Tesla Said He Knew How To Speak To God — And Revealed The Exact Method",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Immersive Past",
+      "url": "https://www.youtube.com/@ImmersivePast",
+      "subs": 4530,
+      "monthlyViews": 2096248,
+      "medianViews": 5100,
+      "videos": 17,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "A U-Boat Vanished in 1945. It Was Found 46 Years Later Off New Jersey.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hidden Odyssey",
+      "url": "https://www.youtube.com/@HiddenOdyssey-016",
+      "subs": 20700,
+      "monthlyViews": 1905856,
+      "medianViews": 20000,
+      "videos": 65,
+      "oldestVideo": "2026-09-10",
+      "topVideo": "NAMIBIA: The African Land That Looks Like Another Planet | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "StarWard",
+      "url": "https://www.youtube.com/@StarW_W",
+      "subs": 4160,
+      "monthlyViews": 1731883,
+      "medianViews": 227000,
+      "videos": 5,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "The Edge of Our World NO ONE HAS SEEN | Oort Cloud - 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AP Way",
+      "url": "https://www.youtube.com/channel/UCIZ_UmT2U50YMtU0G-M2zfg",
+      "subs": 4310,
+      "monthlyViews": 1672771,
+      "medianViews": 5200,
+      "videos": 13,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "The REAL Cause of Deadly Learjet 60 Crash in Florida",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Impossible Horizons",
+      "url": "https://www.youtube.com/@1CiNti4",
+      "subs": 7740,
+      "monthlyViews": 1569821,
+      "medianViews": 19000,
+      "videos": 30,
+      "oldestVideo": "2026-09-20",
+      "topVideo": "The Most Extraordinary Tribes on Earth Whose Bodies Seem to Defy Science | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Natural Wildlife",
+      "url": "https://www.youtube.com/@naturalwildlife-m2q",
+      "subs": 8660,
+      "monthlyViews": 1488147,
+      "medianViews": 16000,
+      "videos": 56,
+      "oldestVideo": "2026-05-29",
+      "topVideo": "Wild Peru: APEX PREDATORS of the Amazon | Amazon Wildlife Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Jack Morgan",
+      "url": "https://www.youtube.com/@SlickRickyAoli",
+      "subs": 16100,
+      "monthlyViews": 1411273,
+      "medianViews": 132000,
+      "videos": 7,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "I Partied Till 5am to See Why People Don't Drink & Go Out Anymore",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Primal Buzz",
+      "url": "https://www.youtube.com/@primalbuzz",
+      "subs": 21800,
+      "monthlyViews": 1364958,
+      "medianViews": 31000,
+      "videos": 83,
+      "oldestVideo": "2026-06-09",
+      "topVideo": "Snow Leopard's Silent Ambush in the Mountains | Himalaya's Deadliest Predator | Wildlife Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Planet Beyond 100",
+      "url": "https://www.youtube.com/@planetbeyond100",
+      "subs": 1930,
+      "monthlyViews": 1238725,
+      "medianViews": 37000,
+      "videos": 9,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "ग्रीनलैंड में लोग कैसे रहते हैं | ग्रीनलैंड के लोग महीनों तक सूरज के बिना कैसे जीवित रह पाते हैं 4K",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "America With Amy",
+      "url": "https://www.youtube.com/@AmericaWithAmy",
+      "subs": 11000,
+      "monthlyViews": 1200000,
+      "medianViews": 917,
+      "videos": 46,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "Engineers Lowered a Camera Into the Fire Under Centralia — What It Filmed Was Beyond Terrifying",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wild States",
+      "url": "https://www.youtube.com/@wildstates-p4t",
+      "subs": 17100,
+      "monthlyViews": 1187103,
+      "videos": 114,
+      "oldestVideo": "2026-06-28",
+      "topVideo": "15 Most Dangerous Animals in the Appalachian Mountains You Never Knew Lived There",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Airliner Archive",
+      "url": "https://www.youtube.com/channel/UC1FPob-PFZAlw4nX5LmYddQ",
+      "subs": 4990,
+      "monthlyViews": 1149289,
+      "medianViews": 2650,
+      "videos": 24,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Everyone Reported 8,750 Feet. The Learjet's Own Data Says 325.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ЗАГАДОЧНАЯ ПЛАНЕТА",
+      "url": "https://www.youtube.com/@mysterious-planet-ru",
+      "subs": 6190,
+      "monthlyViews": 1147028,
+      "medianViews": 51500,
+      "videos": 8,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "Аляска: Последний Рубеж | Документальный Фильм",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Unfamous",
+      "url": "https://www.youtube.com/@theunfamousdocumentry",
+      "subs": 12700,
+      "monthlyViews": 1142968,
+      "medianViews": 223000,
+      "videos": 5,
+      "oldestVideo": "2026-08-29",
+      "topVideo": "From 6 AM to 11 PM : Running a Street Food Stall in India",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Upper Class Family",
+      "url": "https://www.youtube.com/@UpperClassFamily",
+      "subs": 20600,
+      "monthlyViews": 1134843,
+      "medianViews": 11500,
+      "videos": 54,
+      "oldestVideo": "2026-07-21",
+      "topVideo": "What Happened to Elizabeth Taylor's 4 Children? Their Lives Today",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Discover Animal Documentary",
+      "url": "https://www.youtube.com/@discoveranimaldocumentary",
+      "subs": 5620,
+      "monthlyViews": 1030763,
+      "medianViews": 6800,
+      "videos": 62,
+      "oldestVideo": "2026-04-17",
+      "topVideo": "Wild Amazon - When the Right Hunting Strategy Determines Survival | Nature Animal Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ground Floor USA",
+      "url": "https://www.youtube.com/@GroundFloorUSA",
+      "subs": 1790,
+      "monthlyViews": 997800,
+      "medianViews": 97,
+      "videos": 63,
+      "oldestVideo": "2026-09-14",
+      "topVideo": "Walmart Halloween Just Crossed The Line... Now OUTRAGED Americans Are BOYCOTTING!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Macht & Vermögen",
+      "url": "https://www.youtube.com/@MachtundVermogen",
+      "subs": 4380,
+      "monthlyViews": 967691,
+      "medianViews": 16000,
+      "videos": 21,
+      "oldestVideo": "2026-08-25",
+      "topVideo": "This is the RICHEST TURKISH family in Germany...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Untamed Planet",
+      "url": "https://www.youtube.com/@UntamedPlanet4k",
+      "subs": 2220,
+      "monthlyViews": 952513,
+      "medianViews": 48000,
+      "videos": 8,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Real Life in Japan | How Japanese Families Live in the Countryside | 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Checkout Revolt",
+      "url": "https://www.youtube.com/@CheckoutRevolt",
+      "subs": 1650,
+      "monthlyViews": 917855,
+      "medianViews": 5974,
+      "videos": 33,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "RESTAURANTS ARE NOW COMPLETELY EMPTY AND AMERICANS FEEL ZERO GUILT!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Aussie404Lens",
+      "url": "https://www.youtube.com/@Aussie404Lens",
+      "subs": 5700,
+      "monthlyViews": 906754,
+      "medianViews": 54000,
+      "videos": 9,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "11 Weirdest and Most Isolated Towns in the Karoo Most South Africans Don’t Know About",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Drowned States",
+      "url": "https://www.youtube.com/@drownedstates",
+      "subs": 6990,
+      "monthlyViews": 848589,
+      "medianViews": 6211,
+      "videos": 73,
+      "oldestVideo": "2026-07-10",
+      "topVideo": "The Dangerous Predators in Lake Erie That Grow Far Bigger Than They Should",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sumer Vault",
+      "url": "https://www.youtube.com/@SumerVault",
+      "subs": 3760,
+      "monthlyViews": 844467,
+      "medianViews": 6050,
+      "videos": 6,
+      "oldestVideo": "2026-11-02",
+      "topVideo": "5000-Year-Old Scorpion Men - And Archaeologists Have No Explanation",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lighthouse Mysteries",
+      "url": "https://www.youtube.com/@LighthouseMysteries",
+      "subs": 18300,
+      "monthlyViews": 832020,
+      "medianViews": 194000,
+      "videos": 9,
+      "oldestVideo": "2026-08-31",
+      "topVideo": "The 1955 Kentucky Alien Encounter",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Travel Cipher",
+      "url": "https://www.youtube.com/channel/UCSQfWTA4HzGr3FuGcG0VrVw",
+      "subs": 7300,
+      "monthlyViews": 824000,
+      "medianViews": 13000,
+      "videos": 31,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "Inside 10 Urban Hells You Won’t Believe Exist | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Nightlife Girl",
+      "url": "https://www.youtube.com/@nightlifegirl-k4s",
+      "subs": 4000,
+      "monthlyViews": 812366,
+      "medianViews": 35000,
+      "videos": 19,
+      "oldestVideo": "2026-07-30",
+      "topVideo": "What's it like inside Japanese most vibrant nightlife district after 1 AM | Nightlife .",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Midwest Back Roads",
+      "url": "https://www.youtube.com/@MidwestBackRoads",
+      "subs": 4300,
+      "monthlyViews": 808349,
+      "medianViews": 9200,
+      "videos": 59,
+      "oldestVideo": "2026-09-21",
+      "topVideo": "9 Best Amish Buffets in Indiana (#1 Isn't Where You'd Expect)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Landfall",
+      "url": "https://www.youtube.com/@Landfallyt1",
+      "subs": 14500,
+      "monthlyViews": 772358,
+      "medianViews": 139000,
+      "videos": 3,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "6 Boys Vanished at Sea, 15 Months Later They Were Found Alive",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "THE DARK ROYAL ARCHIVE",
+      "url": "https://www.youtube.com/@TheDarkRoyalArchive",
+      "subs": 3970,
+      "monthlyViews": 725800,
+      "medianViews": 4900,
+      "videos": 52,
+      "oldestVideo": "2026-08-19",
+      "topVideo": "What Happened to the Ottoman Royal Family After the Ottoman Empire Fell?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Арсений Столбовой — Династии и власть",
+      "url": "https://www.youtube.com/@%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B8%D0%B9%D0%A1%D1%82%D0%BE%D0%BB%D0%B1%D0%BE%D0%B2%D0%BE%D0%B91976",
+      "subs": 5870,
+      "monthlyViews": 719398,
+      "medianViews": 14000,
+      "videos": 44,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "ШЕРЕМЕТЕВЫ — Самый БОГАТЫЙ род России и граф, который ТАЙНО женился на крепостной | Док. фильм",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Beyond The Border",
+      "url": "https://www.youtube.com/@BeyondTheBorder-j6k",
+      "subs": 1880,
+      "monthlyViews": 716830,
+      "medianViews": 9000,
+      "videos": 28,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "You Were Born Into North Korea's Elite. This Is Your Life.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Aporica",
+      "url": "https://www.youtube.com/@Aporica",
+      "subs": 5810,
+      "monthlyViews": 712226,
+      "medianViews": 214000,
+      "videos": 4,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "The Man Who Broadcast Secrets the Government Tried to Bury",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Unseen Planet",
+      "url": "https://www.youtube.com/@UnseenPlanett",
+      "subs": 3190,
+      "monthlyViews": 691638,
+      "medianViews": 19000,
+      "videos": 19,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Living in DHAKA! - SLUM Life, LOW Wages & the HARSH Reality of Bangladesh’s Capital! | 4K",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Global Life Documentary",
+      "url": "https://www.youtube.com/@GlobalLifeDocumentary",
+      "subs": 2540,
+      "monthlyViews": 637564,
+      "medianViews": 13350,
+      "videos": 8,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "This is life in Iceland | The Strange Laws of the World’s Most Peaceful Nation | 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sans Boussole",
+      "url": "https://www.youtube.com/@sansboussole1",
+      "subs": 7120,
+      "monthlyViews": 616568,
+      "medianViews": 61500,
+      "videos": 14,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "CAMEROUN | La jungle la plus dangereuse et méconnue d’Afrique centrale | Documentaire 4K",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Remote Earth Journeys",
+      "url": "https://www.youtube.com/@RemoteEarthJourneys",
+      "subs": 8860,
+      "monthlyViews": 602043,
+      "medianViews": 11000,
+      "videos": 63,
+      "oldestVideo": "2026-06-23",
+      "topVideo": "Living in Tuvalu | How Life Works in a Country That Could Disappear | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "American Hometown",
+      "url": "https://www.youtube.com/@AmericanHometown",
+      "subs": 1810,
+      "monthlyViews": 586176,
+      "medianViews": 1050,
+      "videos": 52,
+      "oldestVideo": "2026-09-13",
+      "topVideo": "Why Nobody Lives in Butcher Holler Anymore: Home of the Coal Miner's Daughter",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Impossible Travel",
+      "url": "https://www.youtube.com/@ImpossibleTravel38",
+      "subs": 46300,
+      "monthlyViews": 582994,
+      "medianViews": 51000,
+      "videos": 93,
+      "oldestVideo": "2026-06-11",
+      "topVideo": "How People Live in Netherlands | The Dark Secret Behind 18 Million People Living Below Sea Level",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Object Unknown",
+      "url": "https://www.youtube.com/@LeviLedford1",
+      "subs": 7900,
+      "monthlyViews": 577112,
+      "medianViews": 7700,
+      "videos": 30,
+      "oldestVideo": "2026-09-02",
+      "topVideo": "A Man Vanished for Ten Days in 1989 — He Came Back Knowing How It Ends",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Canada Through Time",
+      "url": "https://www.youtube.com/@CanadaThroughTime1",
+      "subs": 2060,
+      "monthlyViews": 564000,
+      "medianViews": 13000,
+      "videos": 33,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "11 Ontario Cities You’ll NEVER Regret Moving To",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Before the Rust",
+      "url": "https://www.youtube.com/@BeforetheRust-c6m",
+      "subs": 2980,
+      "monthlyViews": 533000,
+      "medianViews": 2950,
+      "videos": 32,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "25 Disgusting Truths About Working the Kill Floor in Chicago's Meatpacking Plants",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Happy Travel 99",
+      "url": "https://www.youtube.com/@HappyTravel99",
+      "subs": 66300,
+      "monthlyViews": 532877,
+      "medianViews": 106000,
+      "videos": 57,
+      "oldestVideo": "2026-07-11",
+      "topVideo": "Living in Norway | The Truth About Life in the World's Richest and Most Beautiful Country | 4K",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Seconds Before",
+      "url": "https://www.youtube.com/channel/UC8OJRjyldqVnL9weW14PxMg",
+      "subs": 1980,
+      "monthlyViews": 521997,
+      "medianViews": 13000,
+      "videos": 7,
+      "oldestVideo": "2026-11-02",
+      "topVideo": "The Florida Learjet Story Just Got Worse",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Inspire Travel",
+      "url": "https://www.youtube.com/@InspireTravel77",
+      "subs": 7240,
+      "monthlyViews": 519764,
+      "medianViews": 68000,
+      "videos": 11,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "Living in Norway | How the World's Richest Country Lives Like It Never Got Rich | 4K Travel",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Expediente Millonario",
+      "url": "https://www.youtube.com/@ExpedienteMillonario",
+      "subs": 5610,
+      "monthlyViews": 510862,
+      "medianViews": 4400,
+      "videos": 19,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "La Familia MÁS RICA de MONTERREY… López Portillo les Quitó el BANCO y Hoy son DUEÑOS de cada OXXO",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Victor Ferreira",
+      "url": "https://www.youtube.com/@VictorFerreira-e4p",
+      "subs": 3880,
+      "monthlyViews": 508600,
+      "medianViews": 2900,
+      "videos": 33,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "15 Most HATED Towns in Nevada - #2 Will Genuinely Shock You",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ocean Logbook",
+      "url": "https://www.youtube.com/@OceanLogbook",
+      "subs": 1930,
+      "monthlyViews": 502447,
+      "medianViews": 1300,
+      "videos": 19,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "Scientists Found 60 Million Nests Under Antarctic Ice",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wisconsin Untold",
+      "url": "https://www.youtube.com/@WisconsinUntold",
+      "subs": 1880,
+      "monthlyViews": 476149,
+      "medianViews": 6250,
+      "videos": 34,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "12 Hole-in-the-Wall Wisconsin Burger Joints That Beat Every Chain",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sec by sec",
+      "url": "https://www.youtube.com/channel/UCy6StoSZiLLqSMzBfY2fsOA",
+      "subs": 1400,
+      "monthlyViews": 459131,
+      "medianViews": 120000,
+      "videos": 5,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "17 Other Jets Were in the Same Sky. Only the Florida Learjet Fell.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Notes From Afar",
+      "url": "https://www.youtube.com/@NotesFromAfar-n1e",
+      "subs": 1750,
+      "monthlyViews": 445554,
+      "medianViews": 16500,
+      "videos": 10,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "Finland : How People Endure Long and Harsh Winters | 4K Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Real Pennsylvania",
+      "url": "https://www.youtube.com/@TheRealPennsylvania",
+      "subs": 2230,
+      "monthlyViews": 435737,
+      "medianViews": 6250,
+      "videos": 40,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "The Most Famous Person From Every Pennsylvania County",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "National Documentary",
+      "url": "https://www.youtube.com/@ND_Films_4K",
+      "subs": 3470,
+      "monthlyViews": 433448,
+      "medianViews": 1300,
+      "videos": 15,
+      "oldestVideo": "2026-05-08",
+      "topVideo": "IRAN: The Ancient Empire That Refused to Be Erased | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "THE CAMBODIAN LIFE",
+      "url": "https://www.youtube.com/@TheCambodianLife",
+      "subs": 3600,
+      "monthlyViews": 423511,
+      "medianViews": 5400,
+      "videos": 10,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "EMPTY SIHANOUKVILLE — Its Condos Cost $25,000 But NOBODY Wants Them",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Inside Modern Europe",
+      "url": "https://www.youtube.com/@InsideModernEurope",
+      "subs": 3710,
+      "monthlyViews": 422813,
+      "medianViews": 6100,
+      "videos": 34,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "The Quiet Collapse Happening Across 10 French Cities — And Nobody Is Talking About It",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Travel Dimension",
+      "url": "https://www.youtube.com/@travel_dimension88",
+      "subs": 20500,
+      "monthlyViews": 416201,
+      "medianViews": 119000,
+      "videos": 15,
+      "oldestVideo": "2026-09-02",
+      "topVideo": "How People Live In Alaska | How People Live at the Edge of America | 4K Travel",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Nightwatch Files",
+      "url": "https://www.youtube.com/@Nightwatchytb",
+      "subs": 2510,
+      "monthlyViews": 406421,
+      "medianViews": 13000,
+      "videos": 13,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "The 1993 Dandenong UFO ENCOUNTER",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Vietnam Life",
+      "url": "https://www.youtube.com/@Vietnamlife26",
+      "subs": 5290,
+      "monthlyViews": 405375,
+      "medianViews": 98000,
+      "videos": 10,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "This Man Has Lived on a 2.5-Meter Boat for 10 Years: How He Eats and Sleeps on Board",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Finding Louisiana",
+      "url": "https://www.youtube.com/@findinglouisiana-b7f",
+      "subs": 2170,
+      "monthlyViews": 385971,
+      "medianViews": 46000,
+      "videos": 7,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "12 Small Town Louisiana Seafood Shacks Locals Drive 3 Hours For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Blue Highway",
+      "url": "https://www.youtube.com/@OfficialBlueHighway",
+      "subs": 975,
+      "monthlyViews": 376000,
+      "medianViews": 715,
+      "videos": 33,
+      "oldestVideo": "2026-08-15",
+      "topVideo": "Inside the Cruise Ship Where 360 People Live Full-Time",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Michigan Uncovered",
+      "url": "https://www.youtube.com/channel/UCEKELdiICI7ffzDgUo4zV3w",
+      "subs": 2420,
+      "monthlyViews": 375851,
+      "medianViews": 1800,
+      "videos": 23,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "10 Places in Michigan the Mob Used to Control",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cyprian Rawicki",
+      "url": "https://www.youtube.com/@CyprianRawicki111",
+      "subs": 4530,
+      "monthlyViews": 374000,
+      "medianViews": 7750,
+      "videos": 100,
+      "oldestVideo": "2026-08-01",
+      "topVideo": "Windsorowie — Niemiecki ród, który udawał Anglików przez sto lat",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Where America Went for Fun",
+      "url": "https://www.youtube.com/channel/UCCRQneGez7F3Q4ZV93czWkw",
+      "subs": 3280,
+      "monthlyViews": 371934,
+      "medianViews": 17000,
+      "videos": 30,
+      "oldestVideo": "2026-09-03",
+      "topVideo": "40 Things 1970s Carnival Workers Knew That Visitors Never Did",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Virginia Living",
+      "url": "https://www.youtube.com/@virginialivingg",
+      "subs": 4570,
+      "monthlyViews": 360802,
+      "medianViews": 7300,
+      "videos": 35,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "10 Virginia Towns Where Locals Warn You: \"Don't Even Stop for Gas\"",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Scattered Crown",
+      "url": "https://www.youtube.com/@scatteredcrown",
+      "subs": 12800,
+      "monthlyViews": 354999,
+      "medianViews": 15000,
+      "videos": 61,
+      "oldestVideo": "2026-06-29",
+      "topVideo": "Inside Barry and Honey Sherman’s $3.2 Billion Empire — And Why They Were Killed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Blue Book Nights",
+      "url": "https://www.youtube.com/@BlueBookNights",
+      "subs": 1860,
+      "monthlyViews": 349352,
+      "medianViews": 22000,
+      "videos": 5,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "A Farmer Met Two Martians in 1964 - They Named the Astronauts Who Would Die",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Frontline Weather",
+      "url": "https://www.youtube.com/@Frontline_Weather",
+      "subs": 1810,
+      "monthlyViews": 339694,
+      "medianViews": 1500,
+      "videos": 54,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "Anaheim Hills' $1.5M Homes Are Sliding on Groundwater — And 300 Homes Just Lost the Pumps",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Outlier Atlas",
+      "url": "https://www.youtube.com/@TheOutlierAtlas",
+      "subs": 3430,
+      "monthlyViews": 329885,
+      "medianViews": 1300,
+      "videos": 37,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "Living at the South Pole | 6 Months of Darkness at -94°F, Home to Just 40 People | Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Impossible Earth",
+      "url": "https://www.youtube.com/@ImpossibleEarth-4k",
+      "subs": 65500,
+      "monthlyViews": 314233,
+      "medianViews": 4250,
+      "videos": 58,
+      "oldestVideo": "2026-08-17",
+      "topVideo": "Impossible Places | How People Live in the World’s Loneliest and Most Dangerous Houses",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dynasty Secrets",
+      "url": "https://www.youtube.com/@DynastySecretsUS",
+      "subs": 3790,
+      "monthlyViews": 310670,
+      "medianViews": 794,
+      "videos": 62,
+      "oldestVideo": "2026-08-24",
+      "topVideo": "Warren Buffett’s Feud With His Granddaughter Was Far Crueler Than You Think",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "EON ATLAS",
+      "url": "https://www.youtube.com/@eonatlas",
+      "subs": 5900,
+      "monthlyViews": 302677,
+      "medianViews": 11000,
+      "videos": 38,
+      "oldestVideo": "2026-06-07",
+      "topVideo": "Living in North Korea: Inside the World’s Most Isolated Country | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lost American Christmas",
+      "url": "https://www.youtube.com/channel/UCndeMPkyAR2HU2uYDcWuW9g",
+      "subs": 2460,
+      "monthlyViews": 302398,
+      "medianViews": 2400,
+      "videos": 15,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "20 FORGOTTEN Christmas Party Foods Mom Served in the 1960s",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten British Cities",
+      "url": "https://www.youtube.com/@ForgottenBritishCities",
+      "subs": 3050,
+      "monthlyViews": 302000,
+      "medianViews": 2200,
+      "videos": 67,
+      "oldestVideo": "2026-07-25",
+      "topVideo": "Why Nobody Wants to Visit The Isle of Man Anymore",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lightbox Documentaries",
+      "url": "https://www.youtube.com/@LightboxDocumentaries",
+      "subs": 4570,
+      "monthlyViews": 301617,
+      "medianViews": 14000,
+      "videos": 18,
+      "oldestVideo": "2026-11-06",
+      "topVideo": "South Africa's ANC Is Losing Ground. The Beginning of the End? 1994-2029",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cryptid Archives",
+      "url": "https://www.youtube.com/@CryptidArchivesGLU",
+      "subs": 5640,
+      "monthlyViews": 300000,
+      "medianViews": 10450,
+      "videos": 24,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "Helicopter Pilot Filmed Hundreds of Dead Dogman Scattered Across a Valley.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Gilded Ground",
+      "url": "https://www.youtube.com/@GildedGround",
+      "subs": 3910,
+      "monthlyViews": 298000,
+      "medianViews": 4900,
+      "videos": 63,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "Carlsbad's $17M Beach Mansions Are Sliding — And the State Ordered the Walls Removed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "WashoutLine",
+      "url": "https://www.youtube.com/@TheWashoutLine",
+      "subs": 1300,
+      "monthlyViews": 291000,
+      "medianViews": 3700,
+      "videos": 27,
+      "oldestVideo": "2026-09-02",
+      "topVideo": "BC Built the Trans-Canada Around a Mountain by Hand in 1940. Then It Drowned It",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten New Zealand",
+      "url": "https://www.youtube.com/channel/UCiYAPxFiVkwFicKqVZxSK5g",
+      "subs": 2770,
+      "monthlyViews": 282020,
+      "medianViews": 13000,
+      "videos": 31,
+      "oldestVideo": "2026-09-13",
+      "topVideo": "The Rise and Fall of New Zealand's Richest Timber Town: Tokoroa",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Unusual History Files",
+      "url": "https://www.youtube.com/@UnusualHistoryFiles",
+      "subs": 5010,
+      "monthlyViews": 265048,
+      "medianViews": 2300,
+      "videos": 37,
+      "oldestVideo": "2026-07-24",
+      "topVideo": "The Most Inbred Princess Ever Born - And Her Body Paid The Price",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Maryland Living",
+      "url": "https://www.youtube.com/@MarylandLivingg",
+      "subs": 2550,
+      "monthlyViews": 263612,
+      "medianViews": 6800,
+      "videos": 15,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "11 Maryland Towns Losing People So Fast They May Not Exist by 2035",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "American Predators",
+      "url": "https://www.youtube.com/@AmericanPredators",
+      "subs": 8820,
+      "monthlyViews": 253000,
+      "medianViews": 1150,
+      "videos": 42,
+      "oldestVideo": "2026-07-08",
+      "topVideo": "7 Predators Hiding in North Carolina That Grow Far Bigger Than They Should",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Extreme Survival Stories",
+      "url": "https://www.youtube.com/@ExtremeSurvivalStories",
+      "subs": 33700,
+      "monthlyViews": 246914,
+      "medianViews": 27000,
+      "videos": 7,
+      "oldestVideo": "2026-10-03",
+      "topVideo": "117 Days Lost at Sea: The Incredible Survival of a Married Couple",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Plumb Line Report",
+      "url": "https://www.youtube.com/@PlumbLineReport",
+      "subs": 2020,
+      "monthlyViews": 244272,
+      "medianViews": 4300,
+      "videos": 63,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "Brickell's $20M Towers Are Flooding From Below — And the Water Is Rising Through the Garages",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Where People Live",
+      "url": "https://www.youtube.com/@WherePeopleLive8386",
+      "subs": 1090,
+      "monthlyViews": 237207,
+      "medianViews": 2500,
+      "videos": 27,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Living in Zambia | How People Live in the Land of 72 Tribes and Zero Wars in Africa | 4K Travel",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Planet Journal",
+      "url": "https://www.youtube.com/@ThePlanetJournalGlobe",
+      "subs": 20600,
+      "monthlyViews": 236499,
+      "medianViews": 9200,
+      "videos": 67,
+      "oldestVideo": "2026-06-03",
+      "topVideo": "Living in Scotland | How People Live at the \"Edge of the UK\" | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Floridian Life",
+      "url": "https://www.youtube.com/@floridianlife-g1v",
+      "subs": 7160,
+      "monthlyViews": 231636,
+      "medianViews": 3400,
+      "videos": 57,
+      "oldestVideo": "2026-07-28",
+      "topVideo": "Florida's Most Redneck Towns (Yes, They Exist)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cost of Living",
+      "url": "https://www.youtube.com/@costoflivingworld",
+      "subs": 9830,
+      "monthlyViews": 228791,
+      "medianViews": 7200,
+      "videos": 37,
+      "oldestVideo": "2026-08-20",
+      "topVideo": "This is REAL LIFE in JAMAICA: a J$17,000 weekly minimum wage, under $3 an hour – Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Florida Gilded",
+      "url": "https://www.youtube.com/@FloridaGilded",
+      "subs": 5800,
+      "monthlyViews": 228166,
+      "videos": 38,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "How Sarasota's Old Money Built a Coast of Mansions and Then Lost It All: Sapphire Shores",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Slow Countryside",
+      "url": "https://www.youtube.com/@TheSlowCountryside",
+      "subs": 2400,
+      "monthlyViews": 223507,
+      "medianViews": 19000,
+      "videos": 16,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "Rural Life in Germany, The Most Picture-Perfect Villages You Can Find.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Massachusetts Revealed",
+      "url": "https://www.youtube.com/@MassachusettsRevealed",
+      "subs": 2440,
+      "monthlyViews": 216646,
+      "medianViews": 15000,
+      "videos": 17,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "12 Places in Massachusetts the Mob Used to Control",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cryptid Center",
+      "url": "https://www.youtube.com/@CryptidCenter",
+      "subs": 23200,
+      "monthlyViews": 210721,
+      "medianViews": 27000,
+      "videos": 63,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "Drone Pilot Filmed Hundreds of Bigfoot Migrating Through the Mountains",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Skyline Fortune",
+      "url": "https://www.youtube.com/@SkylineFortuneTV",
+      "subs": 1380,
+      "monthlyViews": 210597,
+      "medianViews": 13000,
+      "videos": 17,
+      "oldestVideo": "2026-09-20",
+      "topVideo": "Living in Mumbai | The Luxury Lifestyle of India’s Richest People | 4K Travel Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "jktim",
+      "url": "https://www.youtube.com/@jktim-t4m",
+      "subs": 9220,
+      "monthlyViews": 209401,
+      "medianViews": 6900,
+      "videos": 51,
+      "oldestVideo": "2026-08-24",
+      "topVideo": "China's Insane Concrete Breakthrough Is Already Falling Apart — Engineers Are Calling It a Scam",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Uniform Years",
+      "url": "https://www.youtube.com/@TheUniformYears",
+      "subs": 4190,
+      "monthlyViews": 206338,
+      "medianViews": 3400,
+      "videos": 15,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "20 Things Every 1970s Firehouse Had That Are Completely Gone Today",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Abandoned Places",
+      "url": "https://www.youtube.com/@AbandonedPlaces10",
+      "subs": 8610,
+      "monthlyViews": 203357,
+      "medianViews": 6800,
+      "videos": 22,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "The 20 Most TERRIFYING ABANDONED Hotels in the World",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Forgotten Police Years",
+      "url": "https://www.youtube.com/channel/UCzo9ov8HW5H0rd0tkDFxzhQ",
+      "subs": 1190,
+      "monthlyViews": 200770,
+      "medianViews": 4400,
+      "videos": 19,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "15 Things Every 1970s Cop Did on Night Shift That Would Get You Fired Today",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "La Familia Italiana",
+      "url": "https://www.youtube.com/@lafamiliaitaliana.oficial",
+      "subs": 5020,
+      "monthlyViews": 200269,
+      "medianViews": 7750,
+      "videos": 76,
+      "oldestVideo": "2026-08-30",
+      "topVideo": "20 Cognomi Meridionali Antichissimi la Loro Origine, il Significato e la Storia",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 1
+}

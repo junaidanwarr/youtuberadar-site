@@ -13,7 +13,7 @@
  * The contract is documented in CONTENT-INTEGRATION.md.
  */
 import { categories } from './categories';
-import type { Evidence, Niche, NicheSection, Source, Statement, Template, TemplateExample } from './types';
+import type { Evidence, Niche, NicheSection, Source, Statement, Template, TemplateExample, RadarChannel } from './types';
 
 const EVIDENCE: Evidence[] = ['verified', 'estimate', 'editorial', 'pending'];
 const SECTION_IDS: NicheSection['id'][] = [
@@ -146,8 +146,33 @@ function parseNiche(path: string, raw: Raw, index: number): Niche {
     sections,
     sources,
     relatedTemplates: c.list(raw, 'relatedTemplates', { optional: true }),
+    channels: parseChannels(path, raw.channels),
     order: typeof raw.order === 'number' ? raw.order : index,
   };
+}
+
+function parseChannels(path: string, raw: unknown): RadarChannel[] {
+  if (raw === undefined || raw === null) return [];
+  const c = new Checker(path);
+  if (!Array.isArray(raw)) c.fail('"channels" must be an array');
+  if ((raw as unknown[]).length > 3000) c.fail('"channels" has more than 3000 entries');
+  const n = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? v : undefined);
+  return (raw as Raw[]).map((ch, i) => {
+    const cc = new Checker(`${path} channels[${i}]`);
+    const url = cc.str(ch, 'url', { max: 300 });
+    if (!/^https:\/\/(www\.)?youtube\.com\//.test(url)) cc.fail('"url" must be a https://www.youtube.com/ link');
+    return {
+      name: cc.str(ch, 'name', { max: 120 }),
+      url,
+      subs: n(ch.subs),
+      monthlyViews: n(ch.monthlyViews),
+      medianViews: n(ch.medianViews),
+      videos: n(ch.videos),
+      oldestVideo: ch.oldestVideo ? cc.date(ch, 'oldestVideo') : undefined,
+      topVideo: typeof ch.topVideo === 'string' ? ch.topVideo.slice(0, 200) : undefined,
+      found: ch.found ? cc.date(ch, 'found') : undefined,
+    };
+  });
 }
 
 const MEDIA = /^(https:\/\/|\/)/;

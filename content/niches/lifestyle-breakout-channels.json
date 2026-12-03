@@ -1,0 +1,145 @@
+{
+  "title": "Lifestyle: Breakout Channels",
+  "category": "lifestyle",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "4 new Lifestyle channels pulling around 456K monthly views within months of launch. Updated weekly.",
+  "intro": "These Lifestyle channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 4 Lifestyle channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/lifestyle-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "rooked. on YouTube",
+      "url": "https://www.youtube.com/@rooked1YT",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Průzkum Potravin on YouTube",
+      "url": "https://www.youtube.com/@PrůzkumPotravin",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Shylah unfiltered on YouTube",
+      "url": "https://www.youtube.com/@Shylahunfiltered",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Stoic Teachings on YouTube",
+      "url": "https://www.youtube.com/@StoicTeachings-98K",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 456K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, rooked., gets about 1.8M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "4 new channels in Lifestyle reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 5K subscribers, 27 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“The (Overdue) Collapse of Bullsh*t Restaurants”: the most-viewed video on rooked..",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“12 Produktů Z Lidlu A Kauflandu, Které Kupují Jen HLOUPÍ Lidé”: the most-viewed video on Průzkum Potravin.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“Signs You’re Dealing With a MALIGNANT NARCISSIST ‼️Most Dangerous Person You’ll Ever Date😱BEWARE ❗️”: the most-viewed video on Shylah unfiltered.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“Master These 5 Things Every Morning and Build Unbreakable Mental Strength | Stoicism Philosophy”: the most-viewed video on Stoic Teachings.",
+          "evidence": "verified",
+          "source": 4
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "rooked.",
+      "url": "https://www.youtube.com/@rooked1YT",
+      "subs": 8890,
+      "monthlyViews": 1836549,
+      "medianViews": 209000,
+      "videos": 8,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "The (Overdue) Collapse of Bullsh*t Restaurants",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Průzkum Potravin",
+      "url": "https://www.youtube.com/@PrůzkumPotravin",
+      "subs": 6810,
+      "monthlyViews": 474696,
+      "medianViews": 15000,
+      "videos": 44,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "12 Produktů Z Lidlu A Kauflandu, Které Kupují Jen HLOUPÍ Lidé",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Shylah unfiltered",
+      "url": "https://www.youtube.com/@Shylahunfiltered",
+      "subs": 1640,
+      "monthlyViews": 437232,
+      "medianViews": 10200,
+      "videos": 16,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "Signs You’re Dealing With a MALIGNANT NARCISSIST ‼️Most Dangerous Person You’ll Ever Date😱BEWARE ❗️",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Stoic Teachings",
+      "url": "https://www.youtube.com/@StoicTeachings-98K",
+      "subs": 3060,
+      "monthlyViews": 260465,
+      "medianViews": 5950,
+      "videos": 38,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "Master These 5 Things Every Morning and Build Unbreakable Mental Strength | Stoicism Philosophy",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 13
+}

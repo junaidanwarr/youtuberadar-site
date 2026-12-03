@@ -1,0 +1,1022 @@
+{
+  "title": "True Crime: Breakout Channels",
+  "category": "true-crime",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "83 new True Crime channels pulling around 485K monthly views within months of launch. Updated weekly.",
+  "intro": "These True Crime channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 83 True Crime channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/true-crime-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Bodycam C4 on YouTube",
+      "url": "https://www.youtube.com/@BodycamC4",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "DOCS 187 on YouTube",
+      "url": "https://www.youtube.com/@DOCS187s",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "TRACEFRAME on YouTube",
+      "url": "https://www.youtube.com/@TRACEFRAME-k1q",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Bodycam Rico on YouTube",
+      "url": "https://www.youtube.com/@BodycamRico",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Bodycam Horizon on YouTube",
+      "url": "https://www.youtube.com/@BodycamHorizon",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 485K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Bodycam C4, gets about 6.8M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "83 new channels in True Crime reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 4K subscribers, 19 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“Predator Brain Surgeon Caught Recording 50 Nurses in Restroom”: the most-viewed video on Bodycam C4.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“\"Friendly\" NYPD Officer Has No Idea The $7,000 Hitman She Paid Is An FBI Agent”: the most-viewed video on DOCS 187.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“Wife Hires A Hitman To Eliminate Her Husband — Realizes Too Late The 'Hitman' Was Undercover”: the most-viewed video on TRACEFRAME.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed”: the most-viewed video on Bodycam Rico.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“She Asked \"Where's the Victim?\" During a School Zone Stop - Then Cops Learned Her License Suspended”: the most-viewed video on Bodycam Horizon.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Bodycam C4",
+      "url": "https://www.youtube.com/@BodycamC4",
+      "subs": 28900,
+      "monthlyViews": 6843190,
+      "medianViews": 265000,
+      "videos": 23,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "Predator Brain Surgeon Caught Recording 50 Nurses in Restroom",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "DOCS 187",
+      "url": "https://www.youtube.com/@DOCS187s",
+      "subs": 19900,
+      "monthlyViews": 5053809,
+      "medianViews": 93500,
+      "videos": 18,
+      "oldestVideo": "2026-09-22",
+      "topVideo": "\"Friendly\" NYPD Officer Has No Idea The $7,000 Hitman She Paid Is An FBI Agent",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TRACEFRAME",
+      "url": "https://www.youtube.com/@TRACEFRAME-k1q",
+      "subs": 13400,
+      "monthlyViews": 4824063,
+      "medianViews": 2400,
+      "videos": 37,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "Wife Hires A Hitman To Eliminate Her Husband — Realizes Too Late The 'Hitman' Was Undercover",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Rico",
+      "url": "https://www.youtube.com/@BodycamRico",
+      "subs": 4900,
+      "monthlyViews": 4244474,
+      "videos": 9,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Horizon",
+      "url": "https://www.youtube.com/@BodycamHorizon",
+      "subs": 10000,
+      "monthlyViews": 4099999,
+      "medianViews": 13500,
+      "videos": 112,
+      "oldestVideo": "2026-08-21",
+      "topVideo": "She Asked \"Where's the Victim?\" During a School Zone Stop - Then Cops Learned Her License Suspended",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "HiddenFilesInterrogation",
+      "url": "https://www.youtube.com/@HiddenFilesInterrogation",
+      "subs": 10600,
+      "monthlyViews": 1982102,
+      "medianViews": 1600,
+      "videos": 15,
+      "oldestVideo": "2026-09-21",
+      "topVideo": "“Friendly” Cop Has No Idea His Career Will End With 25 Years in Prison",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "They Already Knew",
+      "url": "https://www.youtube.com/@TheyAlreadyKnew-q6s",
+      "subs": 2490,
+      "monthlyViews": 1939432,
+      "medianViews": 21000,
+      "videos": 31,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "\"I Have No Idea\" Police Already Had His DNA From a 1984 Murder",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Courtroom Alexa",
+      "url": "https://www.youtube.com/@CourtroomAlexa",
+      "subs": 2870,
+      "monthlyViews": 1907142,
+      "medianViews": 351,
+      "videos": 11,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Officer Hit a 9-Months-Pregnant Woman in Handcuffs… Then Gave Investigators 4 Excuses",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "RawCam Files",
+      "url": "https://www.youtube.com/channel/UC6wH9uHrlc71wC9y4YQai9w",
+      "subs": 3220,
+      "monthlyViews": 1668899,
+      "medianViews": 20000,
+      "videos": 10,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "Simple Traffic Stop Turns into $500,000 Dr*g Bust",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Exhibit Zero",
+      "url": "https://www.youtube.com/@Exhibitzeroo-z2i",
+      "subs": 5740,
+      "monthlyViews": 1640731,
+      "medianViews": 55000,
+      "videos": 7,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "She Murdered Her Boyfriend, Then Impersonated His Wife to Report",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PATROL WATCH",
+      "url": "https://www.youtube.com/@PATROLWATCH1",
+      "subs": 4010,
+      "monthlyViews": 1577076,
+      "medianViews": 6936,
+      "videos": 32,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "The Case of Hannah Fine – The 16-Year-Old Sent to Kill",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Guilty Frame",
+      "url": "https://www.youtube.com/@GuiltyFrame98",
+      "subs": 5660,
+      "monthlyViews": 1525061,
+      "medianViews": 10400,
+      "videos": 46,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "Watch Her Face When The Prosecutor Asks \"Where Is It?\"",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dark Case Files",
+      "url": "https://www.youtube.com/@byhu-v2e",
+      "subs": 4560,
+      "monthlyViews": 1336894,
+      "medianViews": 17000,
+      "videos": 52,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "Snapped NEW 2026 💀💥Sasha Skare🌹 True Crime Documentary ID Podcast",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Detective Brad",
+      "url": "https://www.youtube.com/@DetectiveBrad",
+      "subs": 12400,
+      "monthlyViews": 1312347,
+      "medianViews": 30000,
+      "videos": 13,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Pyscho Ex Stalker Plants GPS & Shows Up on Her Date",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Insight TV",
+      "url": "https://www.youtube.com/channel/UCM_GDCfOvE6fPr0ipmuySuQ",
+      "subs": 2890,
+      "monthlyViews": 1060000,
+      "medianViews": 4400,
+      "videos": 48,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Driver at 97 MPH Is Told Her License Is Revoked - Then Says \"I Didn't Even Know I Had a Warrant\"",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "File 187",
+      "url": "https://www.youtube.com/@File-187-Crime",
+      "subs": 3270,
+      "monthlyViews": 1014665,
+      "medianViews": 12000,
+      "videos": 13,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Killer Couple Has No Idea Police Matched Their DNA After 21 Years",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Crime cam",
+      "url": "https://www.youtube.com/@CrimeCamInterrogations",
+      "subs": 2040,
+      "monthlyViews": 996651,
+      "medianViews": 9800,
+      "videos": 15,
+      "oldestVideo": "2026-08-27",
+      "topVideo": "🍿 Wife and Her Pastor Lover Realize Cops Solved Her Husband’s Murder",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "VP Bodycam",
+      "url": "https://www.youtube.com/@vpbodycam",
+      "subs": 3830,
+      "monthlyViews": 985528,
+      "medianViews": 177000,
+      "videos": 6,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Evil Mom Has No Idea Police Discovered Her Horrifying Secret",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Realstack Bodycam",
+      "url": "https://www.youtube.com/@Realstack_Bodycam",
+      "subs": 4320,
+      "monthlyViews": 952791,
+      "medianViews": 13500,
+      "videos": 10,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Cops Search A Missing Mom's House, Then Read What Her Son's Girlfriend Texted | Police Bodycam",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "AI再捜査【実験検証】",
+      "url": "https://www.youtube.com/@AIsaisousa",
+      "subs": 13900,
+      "monthlyViews": 918442,
+      "medianViews": 69000,
+      "videos": 19,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "[30-Year Cold Case] AI Gives Shocking Answer to the JonBenét Murder: \"The Perpetrator is Identifi...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Entropy Files",
+      "url": "https://www.youtube.com/@EntropyFilesYT",
+      "subs": 2820,
+      "monthlyViews": 885818,
+      "medianViews": 1000,
+      "videos": 15,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "They Hid in Siberia for 40 Years. Then Pilots Saw Their Garden.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Knox Moto",
+      "url": "https://www.youtube.com/channel/UCaxIdBWqF06OP4PDnyboJQw",
+      "subs": 2490,
+      "monthlyViews": 838079,
+      "medianViews": 23000,
+      "videos": 39,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "When Motorcycle Chases Get OUT OF CONTROL! Most Dangerous High-Speed Police Chases #3",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Case187",
+      "url": "https://www.youtube.com/@Case187-l6p",
+      "subs": 7740,
+      "monthlyViews": 825412,
+      "medianViews": 59000,
+      "videos": 25,
+      "oldestVideo": "2026-10-02",
+      "topVideo": "\"Friendly\" Colonel Has No Idea Police Matched His Tire Tracks To The Crime Scene",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "dúrún",
+      "url": "https://www.youtube.com/@durun_ie",
+      "subs": 1790,
+      "monthlyViews": 822248,
+      "medianViews": 131000,
+      "videos": 5,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "The Rise And Fall Of Mr. Flashy | Gucci Gang | Ireland Gangland Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Law Decoded",
+      "url": "https://www.youtube.com/@LawDecoded500kUS",
+      "subs": 2840,
+      "monthlyViews": 759000,
+      "medianViews": 6650,
+      "videos": 44,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "Drunk Woman Climbs Into Stranger’s Jeep, Denies Everything | Legal Analysis",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "宇宙と深海の記録",
+      "url": "https://www.youtube.com/@uchu-shinkai-kiroku",
+      "subs": 3680,
+      "monthlyViews": 734826,
+      "medianViews": 94000,
+      "videos": 13,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "[Real Footage] Zoom Into Andromeda at 2.5 Billion Pixels — Why a Trillion Stars Look Like One Glow",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Iron Crime Files",
+      "url": "https://www.youtube.com/@IronCrimeFiles",
+      "subs": 1630,
+      "monthlyViews": 726000,
+      "medianViews": 1850,
+      "videos": 30,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "\"Worried\" Husband Has No Idea 350 Walmart Cameras Saw Him Buy KNIVES",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "RED DOCS 187",
+      "url": "https://www.youtube.com/@REDDOCS187",
+      "subs": 1260,
+      "monthlyViews": 708030,
+      "medianViews": 26000,
+      "videos": 7,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "“Friendly” Wife Kills Husband, Has No Idea Her $1,000,000 Murder Plot Just Backfired",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Twists HQ",
+      "url": "https://www.youtube.com/@BodycamTwistsHQ",
+      "subs": 4920,
+      "monthlyViews": 706793,
+      "medianViews": 9700,
+      "videos": 21,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "\"Lawyer\" Woman Has No Idea Bank Staff Already Called Police Over Her $50,000 Fake ID & Check!!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Uncommon Families",
+      "url": "https://www.youtube.com/channel/UCNhHkXnPWIV3fI7UmhmEZqQ",
+      "subs": 6910,
+      "monthlyViews": 702742,
+      "medianViews": 10000,
+      "videos": 17,
+      "oldestVideo": "2026-09-01",
+      "topVideo": "What Happened to the Dionne Quintuplets? The Last of the Five Is Gone",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ProfessorMotive",
+      "url": "https://www.youtube.com/@ProfessorMotive",
+      "subs": 2820,
+      "monthlyViews": 700852,
+      "medianViews": 1200,
+      "videos": 18,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "One Dollar General Receipt Exposed Their Killer",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Lockup",
+      "url": "https://www.youtube.com/channel/UC5j2n6H-bjof1p4Wt4cPmrg",
+      "subs": 32500,
+      "monthlyViews": 686490,
+      "medianViews": 51500,
+      "videos": 94,
+      "oldestVideo": "2026-07-22",
+      "topVideo": "Man Drives Away Mid-Traffic Stop So Officers Can’t Check His Trunk, Ends Terribly",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Police Encounters TV",
+      "url": "https://www.youtube.com/channel/UC9Z45mjNJdcKq5nmuj8scqA",
+      "subs": 30800,
+      "monthlyViews": 675916,
+      "medianViews": 112000,
+      "videos": 49,
+      "oldestVideo": "2026-09-04",
+      "topVideo": "Woman Tries Buying a $12,300 Rolex With Fake ID - Scanner Changes Everything | Bodycam Analysis",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "atL - AboveTheLaw",
+      "url": "https://www.youtube.com/channel/UCR5Y5sNxPhN1MBm5F_V4cWw",
+      "subs": 7690,
+      "monthlyViews": 656076,
+      "medianViews": 2350,
+      "videos": 22,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "Abusive Fiancé Gets Himself and His Mom Arrested",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Real Crime Consequences",
+      "url": "https://www.youtube.com/@RealCrimeConsequences",
+      "subs": 8900,
+      "monthlyViews": 641821,
+      "medianViews": 69000,
+      "videos": 16,
+      "oldestVideo": "2026-11-06",
+      "topVideo": "Mom Accused in 3-Year-Old Son's Death… The Basement Discovery That Shocked Everyone",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cuentos del Juan",
+      "url": "https://www.youtube.com/@CuentosdelJuan-l9i",
+      "subs": 3510,
+      "monthlyViews": 629732,
+      "medianViews": 7500,
+      "videos": 38,
+      "oldestVideo": "2026-07-24",
+      "topVideo": "Cómo Comen, se Bañan y Duermen los Reclusos en la Prisión Más Estricta Del Mundo (EL SALVADOR CECOT)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Mob Next Door",
+      "url": "https://www.youtube.com/@TheMobNextDoor",
+      "subs": 1700,
+      "monthlyViews": 627306,
+      "medianViews": 68000,
+      "videos": 10,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "11 Infamous American Mob Houses That Are Still Standing Today",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Captured",
+      "url": "https://www.youtube.com/@Bodycamcaptured-y7z",
+      "subs": 17500,
+      "monthlyViews": 615742,
+      "medianViews": 48000,
+      "videos": 23,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Woman Returns to Refund $1,000 Worth of Groceries She Stole the Day Before for Cash, Fails Miserably",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Exhibit A Cam",
+      "url": "https://www.youtube.com/@ExhibitACam",
+      "subs": 2380,
+      "monthlyViews": 547242,
+      "medianViews": 15000,
+      "videos": 13,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "Police Booked a 5'7\" Woman on a 4'11\" Warrant, Then Fingerprints Came Back",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hushed Case",
+      "url": "https://www.youtube.com/@HushedCase",
+      "subs": 4020,
+      "monthlyViews": 527852,
+      "medianViews": 10000,
+      "videos": 21,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "\"Friendly\" Wife Has No Clue The $50,000 Hitman Is An Undercover COP",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Solved Crimes",
+      "url": "https://www.youtube.com/@solvedcrimes88",
+      "subs": 4190,
+      "monthlyViews": 519000,
+      "medianViews": 13500,
+      "videos": 32,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Cops Expose Son's DISTURBING Secret Behind His Parents' Horrific Deaths",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Criminal District",
+      "url": "https://www.youtube.com/@CriminalDistrictYT",
+      "subs": 3680,
+      "monthlyViews": 484620,
+      "medianViews": 11000,
+      "videos": 11,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "10 Most Wanted Female Fugitives In America Right Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "LADETECTIVE",
+      "url": "https://www.youtube.com/@LA-DETECTIVE",
+      "subs": 2290,
+      "monthlyViews": 484303,
+      "medianViews": 15500,
+      "videos": 14,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "The Case That Shocked Even The Most Seasoned Detectives - True Crime Documentary",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "National Bodycam Media",
+      "url": "https://www.youtube.com/@NationalBodycamMedia",
+      "subs": 1640,
+      "monthlyViews": 473000,
+      "medianViews": 7250,
+      "videos": 12,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "Olive Garden Employee Gets Fired — Then Returns and Gets Arrested",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Boonie Hat Stories",
+      "url": "https://www.youtube.com/@Fame-j1r",
+      "subs": 1260,
+      "monthlyViews": 471839,
+      "medianViews": 1900,
+      "videos": 38,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "9 Weapons Grunts Carried in Vietnam That the Army Never Gave Them",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "LawFile360",
+      "url": "https://www.youtube.com/@LawFile360",
+      "subs": 1470,
+      "monthlyViews": 463776,
+      "medianViews": 52000,
+      "videos": 15,
+      "oldestVideo": "2026-11-03",
+      "topVideo": "These Shoplifting Arrests Are ABSOLUTELY Hilarious",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Denial Tapes",
+      "url": "https://www.youtube.com/@TheDenialTapes",
+      "subs": 9230,
+      "monthlyViews": 461886,
+      "medianViews": 56500,
+      "videos": 32,
+      "oldestVideo": "2026-08-27",
+      "topVideo": "Hospital Maintenance Man Has No Idea Police Just Matched His DNA to a 1991 Murder",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Blue Evidence",
+      "url": "https://www.youtube.com/@blueeviidence",
+      "subs": 2480,
+      "monthlyViews": 461428,
+      "medianViews": 6850,
+      "videos": 50,
+      "oldestVideo": "2026-09-14",
+      "topVideo": "The WORST Walmart Karens Try to Outsmart Walmart Security",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Quietly Deranged",
+      "url": "https://www.youtube.com/@QuietlyDerangedTC",
+      "subs": 4680,
+      "monthlyViews": 410000,
+      "medianViews": 16000,
+      "videos": 22,
+      "oldestVideo": "2026-09-01",
+      "topVideo": "A murder that took 6 years to solve! The Case of Michelle Young | True Crime Documentary.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Interrogation Uninterrupted",
+      "url": "https://www.youtube.com/@InterrogationUninterrupted",
+      "subs": 2200,
+      "monthlyViews": 407000,
+      "medianViews": 12000,
+      "videos": 13,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "Walmart Predator Has No Idea His Subway Receipt Led Police Straight to Him",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "DEADLY SINS Bodycam",
+      "url": "https://www.youtube.com/@dsinsbodycam",
+      "subs": 6780,
+      "monthlyViews": 402428,
+      "medianViews": 4600,
+      "videos": 14,
+      "oldestVideo": "2026-09-30",
+      "topVideo": "Toddler Falls to Death From Window While Mom’s At Boyfriend’s House",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Cases",
+      "url": "https://www.youtube.com/@TheCases-solved",
+      "subs": 2090,
+      "monthlyViews": 390158,
+      "medianViews": 19950,
+      "videos": 6,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "Husband Arrested In Front Of Family After Police Exposed His Secret CP Activities",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Underworld Capital",
+      "url": "https://www.youtube.com/@UnderworldCapital",
+      "subs": 1160,
+      "monthlyViews": 386156,
+      "medianViews": 477,
+      "videos": 15,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "Bukele Sent 2,000 Soldiers Into Haiti. Here's Who They're Fighting.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Prison Profile",
+      "url": "https://www.youtube.com/@PrisonProfile",
+      "subs": 5010,
+      "monthlyViews": 384109,
+      "medianViews": 11000,
+      "videos": 19,
+      "oldestVideo": "2026-10-03",
+      "topVideo": "7 Inmates Too Dangerous for Any Other Prison",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Notorious Cases",
+      "url": "https://www.youtube.com/channel/UCvJqDqc6kB731IqEIrhyTDg",
+      "subs": 2440,
+      "monthlyViews": 370241,
+      "medianViews": 6500,
+      "videos": 19,
+      "oldestVideo": "2026-09-09",
+      "topVideo": "10 Most Wanted Fugitives In America Right Now",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Final Record",
+      "url": "https://www.youtube.com/@finalrecord7",
+      "subs": 20300,
+      "monthlyViews": 356327,
+      "videos": 21,
+      "oldestVideo": "2026-08-29",
+      "topVideo": "Teen Girls Have No Idea Police Are About To Arrest Them For MURDER",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Courtroom Central",
+      "url": "https://www.youtube.com/@CourtroomCentral-s4l",
+      "subs": 1220,
+      "monthlyViews": 354805,
+      "medianViews": 5300,
+      "videos": 31,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Unstable Trainwreck DEFIES the Judge to His Face… Judge DESTROYS Him Instantly",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Crimewake",
+      "url": "https://www.youtube.com/@Crimewake",
+      "subs": 2130,
+      "monthlyViews": 346846,
+      "medianViews": 4500,
+      "videos": 18,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "“Love” Wife Has No Idea Police Already Know What Was In Her Husband’s DRINK",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "RNB SPOTLIGHT",
+      "url": "https://www.youtube.com/@RNBSPOTLIGHTS",
+      "subs": 4340,
+      "monthlyViews": 345732,
+      "medianViews": 11000,
+      "videos": 16,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "The 12 Bass Players Behind Every Soul Hit You Love (1960–1980)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Crime Case Review",
+      "url": "https://www.youtube.com/@crimecase-review",
+      "subs": 4380,
+      "monthlyViews": 344265,
+      "medianViews": 39000,
+      "videos": 18,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "They Were Already Waiting: NYPD Chief REVEALS Chilling Detail in Javits Frimpong Case",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "LingoDude",
+      "url": "https://www.youtube.com/@LingoDude",
+      "subs": 3220,
+      "monthlyViews": 341000,
+      "medianViews": 10000,
+      "videos": 51,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "Languages That Sound Like a Different Language (Part 1)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Harlan Pierce",
+      "url": "https://www.youtube.com/@Harlan_Pierce",
+      "subs": 4030,
+      "monthlyViews": 337572,
+      "medianViews": 25000,
+      "videos": 18,
+      "oldestVideo": "2026-09-22",
+      "topVideo": "The Most EVIL Cop in Ohio Kills an Innocent Man — FINALLY Convicted of Murder!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "CleoBrooks",
+      "url": "https://www.youtube.com/channel/UCS4y1eYnX6bznAv3lye_SVg",
+      "subs": 1530,
+      "monthlyViews": 337052,
+      "medianViews": 20500,
+      "videos": 14,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "Amazon Return Scammers Got CAUGHT on Camera",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Max Wilson",
+      "url": "https://www.youtube.com/@maxwilson-f4z",
+      "subs": 2210,
+      "monthlyViews": 331797,
+      "medianViews": 43000,
+      "videos": 15,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "Why Britain's Most Feared Gangland Fell Apart: Salford",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "CRIME VAULT TV",
+      "url": "https://www.youtube.com/@crimevaulttv-j7p",
+      "subs": 1830,
+      "monthlyViews": 324857,
+      "medianViews": 2300,
+      "videos": 11,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "They Went For an Halloween Party... 3 Shootings, 4 Killed and 19 Injured in Deep Ellum Dallas",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "DashCam Impact 47",
+      "url": "https://www.youtube.com/channel/UCipNk-sUgJH-8U36TeK0Qbw",
+      "subs": 3580,
+      "monthlyViews": 324445,
+      "medianViews": 10000,
+      "videos": 82,
+      "oldestVideo": "2026-08-09",
+      "topVideo": "They Thought FHP Couldn’t Catch Them — What Happened Next Was Insane..",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Law & Street",
+      "url": "https://www.youtube.com/@law-street",
+      "subs": 2260,
+      "monthlyViews": 311500,
+      "medianViews": 9750,
+      "videos": 24,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "When Entitled \"Rich\" Shoplifters Claim: 'Stealing Is Only When You Have No Money'",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Case Zero",
+      "url": "https://www.youtube.com/@case-zero-crime",
+      "subs": 23600,
+      "monthlyViews": 305192,
+      "medianViews": 34973,
+      "videos": 26,
+      "oldestVideo": "2026-08-26",
+      "topVideo": "Teens Assault Pregnant Mom, Think They’re Going Home",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Memory-Lane-YT",
+      "url": "https://www.youtube.com/@Memory-Lane-Official",
+      "subs": 1640,
+      "monthlyViews": 302902,
+      "medianViews": 48500,
+      "videos": 22,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "The Absurd Story of Eurythmics | Annie Lennox & Dave Stewart",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Black Tape",
+      "url": "https://www.youtube.com/@BlackTapeCases1",
+      "subs": 3090,
+      "monthlyViews": 299000,
+      "medianViews": 3900,
+      "videos": 24,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "\"Grieving\" Wife Has No Clue Police Already Know There Was No Intruder",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Crime Verdict Files",
+      "url": "https://www.youtube.com/@verdictfile-e",
+      "subs": 3350,
+      "monthlyViews": 294000,
+      "medianViews": 3200,
+      "videos": 75,
+      "oldestVideo": "2026-08-27",
+      "topVideo": "Breaking news: DAY 72: FBI RETURNS to Her Friend’s Home — SHOCKING New Turn in Nolan Wells Mystery!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "StayAlert Interrogation",
+      "url": "https://www.youtube.com/@StayAlertInterrogation",
+      "subs": 6900,
+      "monthlyViews": 293840,
+      "medianViews": 8200,
+      "videos": 45,
+      "oldestVideo": "2026-07-27",
+      "topVideo": "Killer Grandma Throws 2 Year Old From Mall Walkway—Then Says She Wanted Her Gone",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sleepy Crime Stories",
+      "url": "https://www.youtube.com/channel/UCW8kXw2JyssU0g40XwuNsGg",
+      "subs": 3160,
+      "monthlyViews": 277674,
+      "medianViews": 14000,
+      "videos": 33,
+      "oldestVideo": "2026-09-18",
+      "topVideo": "6 Disturbing True Crime Stories For Sleep With Rain Sound Black Screen Vol 07",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Receipts",
+      "url": "https://www.youtube.com/channel/UCOCtnQzDgHOBnumw98qUMaA",
+      "subs": 1160,
+      "monthlyViews": 277012,
+      "medianViews": 10500,
+      "videos": 24,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "COP SUSPENDED After Bodycam Proves She Never Said It",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "DOCU.",
+      "url": "https://www.youtube.com/@docu.youtube",
+      "subs": 24800,
+      "monthlyViews": 265361,
+      "medianViews": 80000,
+      "videos": 10,
+      "oldestVideo": "2026-09-23",
+      "topVideo": "Remember Kenneka Jenkins? This Is What Actually Happened To Her",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cold Case Reckoning",
+      "url": "https://www.youtube.com/@ColdCaseReckoning1",
+      "subs": 5740,
+      "monthlyViews": 260000,
+      "medianViews": 5550,
+      "videos": 38,
+      "oldestVideo": "2026-08-21",
+      "topVideo": "TORONTO 1936 Cold Case Solved After 90 Years — DNA Named the Husband Who Buried Her",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hayvenhurst Stories",
+      "url": "https://www.youtube.com/channel/UCYw-89Lc5Wr6oqO-YpzywIA",
+      "subs": 1540,
+      "monthlyViews": 258081,
+      "medianViews": 6700,
+      "videos": 28,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Janet Jackson Today: The Moment She Joined Her Grieving Brothers",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bloodline Case Detectives",
+      "url": "https://www.youtube.com/@IDontTrustAnyone97",
+      "subs": 1870,
+      "monthlyViews": 250205,
+      "medianViews": 3550,
+      "videos": 92,
+      "oldestVideo": "2026-08-17",
+      "topVideo": "Bloodline Detectives 2026 🎬🚨🕵🏻‍♂️ Death of an Angel 🎬🚨🕵🏻‍♂️ True Crime Document",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "VANTAGE",
+      "url": "https://www.youtube.com/@VANTAGEOFFICIALYT",
+      "subs": 1710,
+      "monthlyViews": 242461,
+      "medianViews": 18950,
+      "videos": 6,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "The Man Who Bombed Oklahoma City",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "CASEVANE",
+      "url": "https://www.youtube.com/@CASEVANE",
+      "subs": 3360,
+      "monthlyViews": 236980,
+      "medianViews": 16000,
+      "videos": 16,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "Missing Nurse's Husband Has No Idea Cameras Recorded His Trash Runs",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Crime Uncovered 247",
+      "url": "https://www.youtube.com/@crimeuncovered247",
+      "subs": 9690,
+      "monthlyViews": 221727,
+      "medianViews": 6200,
+      "videos": 29,
+      "oldestVideo": "2026-10-03",
+      "topVideo": "He Brought Her Flowers… Then Pushed Her and His baby off the 15th-Floor | Nathaly Ramirez",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Bodycam Confessional",
+      "url": "https://www.youtube.com/@bodycamconfessional",
+      "subs": 3280,
+      "monthlyViews": 212675,
+      "medianViews": 9700,
+      "videos": 27,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Teens Have No Idea Their Campus Ambush Is Caught On Camera",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Crime Abode",
+      "url": "https://www.youtube.com/@CrimeAbode",
+      "subs": 3870,
+      "monthlyViews": 210245,
+      "medianViews": 4500,
+      "videos": 13,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "Deputies Came to Check on a 6-Year-Old… She Said “Get a Warrant.” By Morning, He Was Dead",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 4
+}

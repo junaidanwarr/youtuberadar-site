@@ -2,10 +2,11 @@ import type { Ctx } from '../../server/env';
 import { handle, json, fail } from '../../server/http';
 import { getUser } from '../../server/auth';
 import { entitlements, loadCatalog, purchasesFor } from '../../server/catalog';
+import { filesConfigured, listFiles } from '../../server/files';
 
 /**
  * GET /api/library — each unlocked item with the files available for it.
- * Files live in R2 under niches/<slug>/... and templates/<slug>/...
+ * Files come from the private data repo (template-files/<slug>/), or R2.
  */
 export const onRequestGet = ({ env, request }: Ctx) =>
   handle(async () => {
@@ -16,15 +17,12 @@ export const onRequestGet = ({ env, request }: Ctx) =>
 
     const withFiles = await Promise.all(
       items.map(async (item) => {
-        if (!env.FILES) return { ...item, files: [] as { name: string; size: number }[] };
-        const prefix = `${item.type === 'niche' ? 'niches' : 'templates'}/${item.slug}/`;
-        const listed = await env.FILES.list({ prefix, limit: 100 });
-        return {
-          ...item,
-          files: listed.objects
-            .filter((o) => !o.key.endsWith('/'))
-            .map((o) => ({ name: o.key.slice(prefix.length), size: o.size })),
-        };
+        // One item's storage error must not hide the rest of the library.
+        const files = await listFiles(env, item.type, item.slug).catch((e) => {
+          console.error('listFiles', item.type, item.slug, e);
+          return [] as { name: string; size: number }[];
+        });
+        return { ...item, files };
       }),
     );
     // Templates bought on their own that are still demonstration records: listed so the buyer
@@ -35,5 +33,5 @@ export const onRequestGet = ({ env, request }: Ctx) =>
       .map((p) => catalog.templates.find((t) => t.slug === p.resource_slug))
       .filter((t) => !!t)
       .map((t) => ({ type: 'template' as const, slug: t!.slug, title: t!.name, files: [] as { name: string; size: number }[], demo: true }));
-    return json({ ok: true, storage: !!env.FILES, items: [...withFiles, ...boughtDemos] });
+    return json({ ok: true, storage: filesConfigured(env), items: [...withFiles, ...boughtDemos] });
   });

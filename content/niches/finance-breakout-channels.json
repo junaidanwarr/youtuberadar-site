@@ -1,0 +1,851 @@
+{
+  "title": "Finance: Breakout Channels",
+  "category": "finance",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "68 new Finance channels pulling around 480K monthly views within months of launch. Updated weekly.",
+  "intro": "These Finance channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 68 Finance channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/finance-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Scott Harrison on YouTube",
+      "url": "https://www.youtube.com/@ScottHarrison-d2h",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "TSCS on YouTube",
+      "url": "https://www.youtube.com/@TSCS-Research",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Gloam on YouTube",
+      "url": "https://www.youtube.com/@Gloamdocs",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Federal Desk on YouTube",
+      "url": "https://www.youtube.com/@FederalDeskUS",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Econ in a Nutshell on YouTube",
+      "url": "https://www.youtube.com/@EconInANutshell",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 480K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Scott Harrison, gets about 3.1M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "68 new channels in Finance reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 3K subscribers, 22 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“13 BIG CHANGES Coming To Amazon In 2027! What Prime Members Need to Know”: the most-viewed video on Scott Harrison.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“WTF Just Happened to Indonesia? (Worst Crash Since 1998)”: the most-viewed video on TSCS.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“How Binance Lost $6,300,000,000 in One Night”: the most-viewed video on Gloam.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“$53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing”: the most-viewed video on Federal Desk.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“Every Money Laundering Technique Explained”: the most-viewed video on Econ in a Nutshell.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Scott Harrison",
+      "url": "https://www.youtube.com/@ScottHarrison-d2h",
+      "subs": 17200,
+      "monthlyViews": 3085147,
+      "medianViews": 4450,
+      "videos": 60,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "13 BIG CHANGES Coming To Amazon In 2027! What Prime Members Need to Know",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TSCS",
+      "url": "https://www.youtube.com/@TSCS-Research",
+      "subs": 15900,
+      "monthlyViews": 2798584,
+      "medianViews": 303000,
+      "videos": 5,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "WTF Just Happened to Indonesia? (Worst Crash Since 1998)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Gloam",
+      "url": "https://www.youtube.com/@Gloamdocs",
+      "subs": 8460,
+      "monthlyViews": 2641560,
+      "medianViews": 31000,
+      "videos": 5,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "How Binance Lost $6,300,000,000 in One Night",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Federal Desk",
+      "url": "https://www.youtube.com/@FederalDeskUS",
+      "subs": 7690,
+      "monthlyViews": 2189740,
+      "medianViews": 59000,
+      "videos": 22,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "$53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Econ in a Nutshell",
+      "url": "https://www.youtube.com/@EconInANutshell",
+      "subs": 6600,
+      "monthlyViews": 1995757,
+      "medianViews": 1053,
+      "videos": 22,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "Every Money Laundering Technique Explained",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Money Timeline",
+      "url": "https://www.youtube.com/@MoneyTimelineHQ",
+      "subs": 8510,
+      "monthlyViews": 1670962,
+      "medianViews": 11000,
+      "videos": 11,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "Who Really Wanted Jensen Huang Out of Nvidia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Finance Stack",
+      "url": "https://www.youtube.com/@FinanceStackOfficial",
+      "subs": 8870,
+      "monthlyViews": 1491733,
+      "medianViews": 133000,
+      "videos": 21,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "OpenAI is F*cked And Sam Altman is Panicking",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Receipt Rebellion",
+      "url": "https://www.youtube.com/@TheReceiptRebellion",
+      "subs": 1280,
+      "monthlyViews": 1270901,
+      "videos": 38,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Americans Are FURIOUS With Grocery Stores — “We’ve Had Enough!”",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Marrow",
+      "url": "https://www.youtube.com/@marrow-d3w",
+      "subs": 20600,
+      "monthlyViews": 1250093,
+      "medianViews": 13500,
+      "videos": 22,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "Bukele's Invasion of Haiti Has Nothing to Do With Gangs",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "How They Make Billions",
+      "url": "https://www.youtube.com/@HowTheyMakeBillions",
+      "subs": 2920,
+      "monthlyViews": 1117943,
+      "medianViews": 6200,
+      "videos": 3,
+      "oldestVideo": "2026-11-01",
+      "topVideo": "The Real Reason SpaceX Makes Billions (It's Not Rockets)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "POV Simple Finance",
+      "url": "https://www.youtube.com/@POVSimpleFinance",
+      "subs": 23400,
+      "monthlyViews": 1062776,
+      "medianViews": 10000,
+      "videos": 43,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "POV: She Left You a Rusty Garage in the Divorce — 10 Years Later, She Found Out What You Built",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Diverged",
+      "url": "https://www.youtube.com/@DivergedYT",
+      "subs": 2680,
+      "monthlyViews": 1033375,
+      "medianViews": 36500,
+      "videos": 16,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "Why American Fast Food Keeps Failing in Britain..",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Receipt Regret",
+      "url": "https://www.youtube.com/@ReceiptRegretYT",
+      "subs": 2100,
+      "monthlyViews": 881075,
+      "medianViews": 9700,
+      "videos": 37,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Home Sellers Asked WAY Too Much... Now Buyers Are Making Them Pay",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cartor Raay",
+      "url": "https://www.youtube.com/@cartorraay",
+      "subs": 8520,
+      "monthlyViews": 874178,
+      "medianViews": 7500,
+      "videos": 33,
+      "oldestVideo": "2026-08-09",
+      "topVideo": "Why So Many Americans REGRET Buying Tiny Homes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TWEE",
+      "url": "https://www.youtube.com/@TheWorldEconomyExplained",
+      "subs": 2150,
+      "monthlyViews": 873042,
+      "medianViews": 185,
+      "videos": 46,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "How China's $15 Smartwatch Broke Garmin's $35 Billion Empire",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dollar Store Lorraine",
+      "url": "https://www.youtube.com/@DollarStoreLorraine",
+      "subs": 5900,
+      "monthlyViews": 819000,
+      "medianViews": 6800,
+      "videos": 23,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "15 Dollar Tree’s SHOPPING SECRETS ONLY The Employees Know!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "History Insight",
+      "url": "https://www.youtube.com/@Hindsight01",
+      "subs": 1180,
+      "monthlyViews": 817721,
+      "medianViews": 6700,
+      "videos": 15,
+      "oldestVideo": "2026-09-12",
+      "topVideo": "How Millions of Euro Banknotes Are Produced 💶🔥 | Inside a High-Security Money Printing Factory",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Plain Joe Levels",
+      "url": "https://www.youtube.com/@ItsPlainJoe",
+      "subs": 3500,
+      "monthlyViews": 810747,
+      "medianViews": 79000,
+      "videos": 10,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Your Life at Every Level of Buying a $3,000 Quonset Hut",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Retiree Math",
+      "url": "https://www.youtube.com/@RetireeMath",
+      "subs": 28300,
+      "monthlyViews": 734000,
+      "medianViews": 9650,
+      "videos": 34,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "Renting Vs Buying a Home After 60 — The Real Math",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Sinking Assets",
+      "url": "https://www.youtube.com/channel/UC-GqlI1tz6nTbDB4W9nE-9Q",
+      "subs": 10300,
+      "monthlyViews": 713622,
+      "medianViews": 7550,
+      "videos": 32,
+      "oldestVideo": "2026-09-13",
+      "topVideo": "Miami’s $500M “Billionaire Bunker” Is Flooding From Below — And No Seawall Can Stop It",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Singapore Products",
+      "url": "https://www.youtube.com/@Singapore_Foods",
+      "subs": 2190,
+      "monthlyViews": 706920,
+      "videos": 9,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "9 Coffee Brands in Singapore To AVOID (And The 3 That Are ACTUALLY SAFE!)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "South Africa Products",
+      "url": "https://www.youtube.com/@SouthAfricaProducts",
+      "subs": 2920,
+      "monthlyViews": 687336,
+      "videos": 10,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "Former Pick n Pay Employees in South Africa Warn You Not To Buy These 12 Items",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fired Carl",
+      "url": "https://www.youtube.com/@FiredCarl",
+      "subs": 13100,
+      "monthlyViews": 678342,
+      "medianViews": 15000,
+      "videos": 45,
+      "oldestVideo": "2026-07-30",
+      "topVideo": "Amazon Just Got Caught… Americans Knew Something Was Wrong",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Savannah Savannah",
+      "url": "https://www.youtube.com/@SavannahSavannah-r9o",
+      "subs": 3220,
+      "monthlyViews": 667448,
+      "medianViews": 6400,
+      "videos": 37,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "12 Things Goodwill Cashiers Secretly Notice About You at Checkout",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Marcus Retires",
+      "url": "https://www.youtube.com/@MarcusRetires",
+      "subs": 7550,
+      "monthlyViews": 643000,
+      "medianViews": 1550,
+      "videos": 36,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "Never Keep More Than This in the Bank After 65 — Most Seniors Miss These",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Behind The Strip",
+      "url": "https://www.youtube.com/@behindthestripyt",
+      "subs": 4230,
+      "monthlyViews": 615754,
+      "medianViews": 5000,
+      "videos": 23,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "The $500M Casino Town Nobody Can Save — Laughlin’s Collapse Is Already Too Late",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PENNY",
+      "url": "https://www.youtube.com/@pennyexplainsfinance",
+      "subs": 11500,
+      "monthlyViews": 593509,
+      "medianViews": 16000,
+      "videos": 17,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Who Does America Owe $40 Trillion? (Explained Like You’re 5)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "BacktoFundamentals",
+      "url": "https://www.youtube.com/@BackToFundamentalsYT",
+      "subs": 6200,
+      "monthlyViews": 568789,
+      "medianViews": 12700,
+      "videos": 20,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Why Alibaba Is Paying the Price for Jensen Huang's Exit: A Life-or-Death Moment for Open-Source AI",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Best & Worst SA",
+      "url": "https://www.youtube.com/@BestWorstSA",
+      "subs": 4650,
+      "monthlyViews": 557671,
+      "medianViews": 68000,
+      "videos": 6,
+      "oldestVideo": "2026-11-04",
+      "topVideo": "DO NOT buy these 10 juice brands in South Africa (and 4 that are, in fact, safe)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Undercover Index",
+      "url": "https://www.youtube.com/channel/UCT5XI4s3Md3D-vrrMj3yqnA",
+      "subs": 1830,
+      "monthlyViews": 522000,
+      "medianViews": 763,
+      "videos": 27,
+      "oldestVideo": "2026-09-02",
+      "topVideo": "What Happened To The Winners of 7 Billion-Dollar Powerball Jackpots?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Thomas Reed",
+      "url": "https://www.youtube.com/@SeniorBenefitsThomas",
+      "subs": 6990,
+      "monthlyViews": 516702,
+      "medianViews": 7000,
+      "videos": 23,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "Social Security Just Changed for Anyone Born Before 1967 One Group Gets Nothing in January",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Last Store Standing",
+      "url": "https://www.youtube.com/@LastStoreStanding",
+      "subs": 1450,
+      "monthlyViews": 503866,
+      "medianViews": 1653,
+      "videos": 33,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Americans Are Finally Saying NO to Tipping - And Businesses Are Outraged!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wealth Unframed",
+      "url": "https://www.youtube.com/@WealthUnframed",
+      "subs": 1550,
+      "monthlyViews": 490389,
+      "medianViews": 223,
+      "videos": 22,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Learjet Crash Update: The Black Box Is Out. Who Was Flying?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Leinad Levels",
+      "url": "https://www.youtube.com/@LeinadLevels",
+      "subs": 9980,
+      "monthlyViews": 485821,
+      "medianViews": 33500,
+      "videos": 24,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "What An RV Really Costs You At Every Level",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Benny Barlow",
+      "url": "https://www.youtube.com/@BennyBarlowShow",
+      "subs": 1210,
+      "monthlyViews": 474144,
+      "medianViews": 17000,
+      "videos": 11,
+      "oldestVideo": "2026-10-29",
+      "topVideo": "Landlords Wanted More Rent… Now Their Tenants Are LEAVING",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Industrie Akte",
+      "url": "https://www.youtube.com/channel/UCO042gc6Nn6fVqx6dmsKcIQ",
+      "subs": 8820,
+      "monthlyViews": 468095,
+      "videos": 29,
+      "oldestVideo": "2026-08-05",
+      "topVideo": "12 German Farm and Construction Machinery Makers Facing Collapse in 2026",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Priced Out America",
+      "url": "https://www.youtube.com/@PricedOutAmericaTV",
+      "subs": 1180,
+      "monthlyViews": 453852,
+      "medianViews": 7700,
+      "videos": 23,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Number Of Homeless Americans Has Exploded! People Are On The Streets With No Hope!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "JackpotKompass",
+      "url": "https://www.youtube.com/channel/UCtu16fbW0atU3xXh3ux9TJw",
+      "subs": 3120,
+      "monthlyViews": 430433,
+      "medianViews": 20000,
+      "videos": 19,
+      "oldestVideo": "2026-08-23",
+      "topVideo": "Lottogewinn? Diese 8 Dinge musst du in den ersten 24 Stunden tun!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "True North Law",
+      "url": "https://www.youtube.com/@TrueNorthLaw",
+      "subs": 4900,
+      "monthlyViews": 429007,
+      "medianViews": 112,
+      "videos": 47,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "\"You're Never Going to Get That Deal Again\", Navarro Told Canada. Then Trump Sat Down With Carney",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Work Uncovered",
+      "url": "https://www.youtube.com/@WorkUncovered2026",
+      "subs": 1840,
+      "monthlyViews": 425369,
+      "medianViews": 2400,
+      "videos": 33,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Why Nobody Wants to Work at Publix Anymore",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Singapore Exposed",
+      "url": "https://www.youtube.com/@Singapore-Exposed",
+      "subs": 1390,
+      "monthlyViews": 416488,
+      "videos": 16,
+      "oldestVideo": "2026-11-05",
+      "topVideo": "Ex-NTUC FairPrice Staff WARN You: Don’t Buy These 12 Items",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Once Britain",
+      "url": "https://www.youtube.com/@OnceBritain",
+      "subs": 1520,
+      "monthlyViews": 410330,
+      "medianViews": 240,
+      "videos": 29,
+      "oldestVideo": "2026-08-26",
+      "topVideo": "Inside the Vincent Motorcycle Factory: How the World's Fastest Motorcycle Maker Went Broke",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TNB Reports",
+      "url": "https://www.youtube.com/@TNB_Reports",
+      "subs": 2230,
+      "monthlyViews": 406376,
+      "medianViews": 873,
+      "videos": 21,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "This Is PRECISELY Why Indonesia Crashed 11.6%… While India Didn’t",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Angry Wallet",
+      "url": "https://www.youtube.com/@AngryWallet",
+      "subs": 1390,
+      "monthlyViews": 387518,
+      "medianViews": 973,
+      "videos": 22,
+      "oldestVideo": "2026-10-24",
+      "topVideo": "Music Acts Are Scrapping Tours Because They Can't Fill the Seats",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Quiet Assets",
+      "url": "https://www.youtube.com/@QuietAssetsUS",
+      "subs": 1970,
+      "monthlyViews": 381975,
+      "medianViews": 25000,
+      "videos": 19,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Your Family Divided Grandma’s Business Without You… Not Knowing You Owned 53% of the Shares",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fallen Tickers",
+      "url": "https://www.youtube.com/@FallenTickers",
+      "subs": 2060,
+      "monthlyViews": 380220,
+      "medianViews": 1100,
+      "videos": 19,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "Why KFC Dumped Pepsi",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "House Math",
+      "url": "https://www.youtube.com/@HouseMath-usa",
+      "subs": 2770,
+      "monthlyViews": 369324,
+      "medianViews": 2100,
+      "videos": 25,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "Amendment 3 PASSED. Now Who Pays for Florida's $12 Billion Hole?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "BushTalks",
+      "url": "https://www.youtube.com/@bushtalksau",
+      "subs": 3320,
+      "monthlyViews": 356379,
+      "medianViews": 5000,
+      "videos": 22,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "The Last Recession Wiped Up to 22% Off Australian Houses",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fault Line Docs",
+      "url": "https://www.youtube.com/@FaultLine-documentary",
+      "subs": 1560,
+      "monthlyViews": 354831,
+      "medianViews": 837,
+      "videos": 10,
+      "oldestVideo": "2026-09-25",
+      "topVideo": "The Largest Ship Ever Lost at Sea | Stellar Daisy",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Cold Ledger",
+      "url": "https://www.youtube.com/@The-Cold-Ledger",
+      "subs": 2770,
+      "monthlyViews": 353484,
+      "videos": 7,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "How Los Zetas Built a Criminal Empire",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TheEconomyUnpacked",
+      "url": "https://www.youtube.com/channel/UCL14fAI13TGlEKUh7zUuC_Q",
+      "subs": 1380,
+      "monthlyViews": 348734,
+      "medianViews": 19000,
+      "videos": 5,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "Something Is Wrong With Saudi Arabia's Money",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ireland Products",
+      "url": "https://www.youtube.com/@Ireland_Products",
+      "subs": 1450,
+      "monthlyViews": 344359,
+      "videos": 10,
+      "oldestVideo": "2026-11-08",
+      "topVideo": "Never Buy These 8 Brands of Butter in Ireland (And 4 That Are ACTUALLY Real Butter)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dominomics",
+      "url": "https://www.youtube.com/@dominomics",
+      "subs": 3680,
+      "monthlyViews": 343992,
+      "medianViews": 13000,
+      "videos": 26,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Is the Philippines Heading for a Crisis?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Steadfast Larder",
+      "url": "https://www.youtube.com/@SteadfastLarder",
+      "subs": 1820,
+      "monthlyViews": 328182,
+      "medianViews": 6954,
+      "videos": 30,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "Home Sellers REGRET Rejecting Cash Offers - Now Their Houses WON'T SELL | Housing Crisis",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dirt Cheap Levels",
+      "url": "https://www.youtube.com/@DirtCheapLevels",
+      "subs": 1920,
+      "monthlyViews": 326942,
+      "medianViews": 21000,
+      "videos": 18,
+      "oldestVideo": "2026-11-02",
+      "topVideo": "Your Life at Every Level of Retiring to Costa Rica on $1,900 a Month",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Signals Across America",
+      "url": "https://www.youtube.com/@SignalsAcrossAmerica",
+      "subs": 1870,
+      "monthlyViews": 321149,
+      "videos": 48,
+      "oldestVideo": "2026-09-27",
+      "topVideo": "Restaurants Are Losing Customers FAST... And Americans Have ZERO Regrets About It",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Chart Origins",
+      "url": "https://www.youtube.com/@chartorigins",
+      "subs": 1710,
+      "monthlyViews": 306522,
+      "medianViews": 522,
+      "videos": 34,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "Why Is Crypto Crashing? Bitcoin Just Lost Half Its Value",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Nest Egg Decoded",
+      "url": "https://www.youtube.com/@NestEggDecoded",
+      "subs": 4620,
+      "monthlyViews": 300093,
+      "medianViews": 27000,
+      "videos": 23,
+      "oldestVideo": "2026-10-18",
+      "topVideo": "Parents With No Retirement Savings — Who PAYS Now?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Maven Life",
+      "url": "https://www.youtube.com/@MavenLifee",
+      "subs": 1480,
+      "monthlyViews": 286727,
+      "medianViews": 11000,
+      "videos": 21,
+      "oldestVideo": "2026-10-03",
+      "topVideo": "Your Life at Every Level of Living in a Storage Unit",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Money Question",
+      "url": "https://www.youtube.com/@MoneyQuestion23",
+      "subs": 3300,
+      "monthlyViews": 286150,
+      "medianViews": 7100,
+      "videos": 12,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "How a $12B Company Bought a $110B? | Story of Paramount Buying Warner Bros.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Joan Whitaker",
+      "url": "https://www.youtube.com/@AskJoanWhitaker",
+      "subs": 6260,
+      "monthlyViews": 285006,
+      "medianViews": 15000,
+      "videos": 18,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "My First Night in Assisted Living at 76—What Nobody Prepares You For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Life in Levels",
+      "url": "https://www.youtube.com/@LifeInLevelsTV_YT",
+      "subs": 1580,
+      "monthlyViews": 282500,
+      "medianViews": 9050,
+      "videos": 18,
+      "oldestVideo": "2026-11-03",
+      "topVideo": "Your Life at Every Level of a Reverse Mortgage With $0 Payments",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Last Level",
+      "url": "https://www.youtube.com/@TheLastLevelTV",
+      "subs": 4540,
+      "monthlyViews": 258637,
+      "medianViews": 22000,
+      "videos": 30,
+      "oldestVideo": "2026-08-24",
+      "topVideo": "Your Life at Every Level of Working Two Jobs",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Fifth Tiger",
+      "url": "https://www.youtube.com/@FifthTiger",
+      "subs": 2330,
+      "monthlyViews": 248201,
+      "medianViews": 18000,
+      "videos": 18,
+      "oldestVideo": "2026-10-22",
+      "topVideo": "Singapore Dug an Oil Vault 150 m Deep. Saudi Arabia Wants In.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Old Man Miller Finance",
+      "url": "https://www.youtube.com/@OldManMillerFinance",
+      "subs": 1120,
+      "monthlyViews": 230629,
+      "medianViews": 4700,
+      "videos": 43,
+      "oldestVideo": "2026-09-24",
+      "topVideo": "How Many Retirees Actually Have $500,000? Federal Reserve Data",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Greenback Stories",
+      "url": "https://www.youtube.com/channel/UCJBtZsbKrhEJh09pnqYAB-g",
+      "subs": 1660,
+      "monthlyViews": 218000,
+      "medianViews": 460,
+      "videos": 41,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "The 1929 Crash Didn't Cause The Great Depression. This Did.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Back Porch Ledger",
+      "url": "https://www.youtube.com/@BackPorchLedger",
+      "subs": 2030,
+      "monthlyViews": 217054,
+      "medianViews": 7250,
+      "videos": 12,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "Your Life If You Retire Broke at 65, What Nobody Tells You",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Finance District",
+      "url": "https://www.youtube.com/@FinanceDistrictYT",
+      "subs": 2010,
+      "monthlyViews": 207606,
+      "medianViews": 1250,
+      "videos": 34,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "The Midterms Are Over. Every Election Since 1946 Says Stocks Do This Next.",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 6
+}

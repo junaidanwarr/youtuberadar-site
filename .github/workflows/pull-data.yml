@@ -1,5 +1,7 @@
-# Weekly data update: pulls niches and templates from the data repository
-# (Moshsin1991/utube-radar) into content/, checks them by building the site,
+# Weekly data update: pulls the Radar data from the data repository
+# (Moshsin1991/utube-radar). Its data.json becomes one niche page per category
+# (scripts/radar-to-niches.mjs); niches/ and templates/ folders of ready-made
+# records are used if present. Everything is checked by building the site,
 # and commits only if everything is valid. The commit makes Cloudflare Pages
 # rebuild and publish. If any file is invalid, nothing is committed, the live
 # site stays as it was, and this run fails (GitHub emails you the reason).
@@ -8,7 +10,8 @@
 #   Settings -> Secrets and variables -> Actions -> New repository secret
 #     DATA_REPO_TOKEN = a fine-grained personal access token that can READ
 #                       Moshsin1991/utube-radar (Contents: Read-only, nothing else).
-#   Optional, same page -> Variables tab (only if the data repo uses other folders):
+#   Optional, same page -> Variables tab (only if the data repo uses other names):
+#     DATA_FILE           default: data.json
 #     DATA_NICHES_DIR     default: niches
 #     DATA_TEMPLATES_DIR  default: templates
 #     DATA_BRANCH         default: the data repo's default branch
@@ -32,52 +35,51 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     env:
+      DATA_FILE: ${{ vars.DATA_FILE || 'data.json' }}
       NICHES_DIR: ${{ vars.DATA_NICHES_DIR || 'niches' }}
       TEMPLATES_DIR: ${{ vars.DATA_TEMPLATES_DIR || 'templates' }}
     steps:
       - name: Check out website repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: site
 
       - name: Check out data repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: Moshsin1991/utube-radar
           ref: ${{ vars.DATA_BRANCH }}
           token: ${{ secrets.DATA_REPO_TOKEN }}
           path: data
 
-      - name: Check the data repo has the expected folders
-        run: |
-          missing=0
-          for d in "$NICHES_DIR" "$TEMPLATES_DIR"; do
-            if [ ! -d "data/$d" ]; then
-              echo "::warning::The data repo has no '$d' folder. Set DATA_NICHES_DIR / DATA_TEMPLATES_DIR if it uses other names."
-              missing=$((missing+1))
-            fi
-          done
-          if [ "$missing" = 2 ]; then
-            echo "::error::Neither folder exists in the data repo, so nothing would be published. Stopping to keep the site unchanged."
-            exit 1
-          fi
-
-      - name: Mirror records (a file deleted there is deleted here)
-        run: |
-          mkdir -p site/content/niches site/content/templates
-          for pair in "$NICHES_DIR:niches" "$TEMPLATES_DIR:templates"; do
-            src="data/${pair%%:*}"; dst="site/content/${pair##*:}"
-            # Skip a folder the data repo does not have, rather than wiping the site's copy.
-            [ -d "$src" ] || continue
-            rsync -a --delete --include='*.json' --exclude='*' "$src/" "$dst/"
-          done
-          touch site/content/niches/.gitkeep site/content/templates/.gitkeep
-
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: site/package-lock.json
+
+      - name: Bring in the data
+        run: |
+          mkdir -p site/content/niches site/content/templates
+          found=0
+          # The Radar's data.json: one niche page per category with its breakout channels.
+          if [ -f "data/$DATA_FILE" ]; then
+            node site/scripts/radar-to-niches.mjs "data/$DATA_FILE" site/content/niches
+            found=1
+          elif [ -d "data/$NICHES_DIR" ]; then
+            # Ready-made niche records (one JSON file each). A file deleted there is deleted here.
+            rsync -a --delete --include='*.json' --exclude='*' "data/$NICHES_DIR/" site/content/niches/
+            found=1
+          fi
+          if [ -d "data/$TEMPLATES_DIR" ]; then
+            rsync -a --delete --include='*.json' --exclude='*' "data/$TEMPLATES_DIR/" site/content/templates/
+            found=1
+          fi
+          if [ "$found" = 0 ]; then
+            echo "::error::The data repo has no $DATA_FILE, '$NICHES_DIR' or '$TEMPLATES_DIR'. Stopping to keep the site unchanged."
+            exit 1
+          fi
+          touch site/content/niches/.gitkeep site/content/templates/.gitkeep
 
       - name: Validate by building the site
         working-directory: site

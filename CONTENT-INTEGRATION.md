@@ -4,8 +4,11 @@ How a separate data repository publishes niches and templates to this website.
 
 ## How it works
 
-1. The data repository, **Moshsin1991/utube-radar** (private), holds one JSON file per record in
-   `niches/` and `templates/`.
+1. The data repository, **Moshsin1991/utube-radar** (private), holds the Radar's `data.json`:
+   breakout YouTube channels grouped by category. `scripts/radar-to-niches.mjs` turns it into one
+   niche record per category (`content/niches/<category>-breakout-channels.json`) with a channel
+   table. Ready-made records in `niches/` and `templates/` folders, described below, are also
+   accepted.
 2. Every **Monday at 09:00 Pakistan time**, this repo's Action `.github/workflows/pull-data.yml`
    copies those files into `content/niches/` and `content/templates/`, builds the site to check
    them, and commits only if the build passes.
@@ -95,8 +98,8 @@ software. Full example: `docs/examples/template.example.json`.
 | `format` | yes | `Long-form`, `Shorts` or `Both` |
 | `style` | yes | Look label, e.g. `Archival`, `Investigative` |
 | `bestFor` | yes | The kind of video it suits, up to 80 characters |
-| `access` | yes | `free` (any signed-in account can download it) or `premium` (bought on its own, or included in Premium Membership) |
-| `price` | premium only | Whole PKR, e.g. `1500`: the one-time price to buy this template on its own. Leave it out and the template shows "Not on sale yet". Not allowed on free templates |
+| `access` | yes | Use `premium`: every template on the site is paid (bought on its own, or included in Premium Membership). `free` still exists but is not used |
+| `price` | yes | Whole PKR, e.g. `1500`: the one-time price to buy this template on its own. Leave it out and the template shows "Not on sale yet". Not allowed on free templates |
 | `worksWith` | yes | Where it runs, e.g. `["Claude Code"]`; becomes the "Works with" filter |
 | `needs` | yes | What the member needs, e.g. `"A paid Claude plan that includes Claude Code"` |
 | `includes` | yes | What is in the download, e.g. `"Claude skill (SKILL.md)"` |
@@ -108,9 +111,10 @@ software. Full example: `docs/examples/template.example.json`.
 | `order` | no | Lower comes first |
 
 Only the description goes in the JSON. The template files (the skill, scene library, references,
-walkthrough) go in the private R2 bucket, flat in the template's folder with no subfolders, e.g.
-`templates/<slug>/SKILL.md`, `templates/<slug>/scene-library.zip`. Members download them from their
-account: free templates with any account, premium ones once bought or during a Premium Membership term.
+walkthrough) stay in the private data repo in `template-files/<slug>/`, flat with no subfolders and
+under 100 MB each. The website fetches them from there with `DATA_REPO_TOKEN` when a buyer downloads
+(`server/files.ts`); they are never copied into this repo. Members download them from their
+account once bought, or during a Premium Membership term.
 
 Keep `example` and `video` honest: use output the template really produced, not a mock-up.
 

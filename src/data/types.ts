@@ -42,6 +42,21 @@ export interface NicheSection {
 
 export type RecordStatus = 'demo' | 'published';
 
+/** A YouTube channel found by the Radar. Numbers are left out when the data has none. */
+export interface RadarChannel {
+  name: string;
+  url: string;
+  subs?: number;
+  monthlyViews?: number;
+  medianViews?: number;
+  videos?: number;
+  /** ISO date of the channel's oldest video. */
+  oldestVideo?: string;
+  topVideo?: string;
+  /** ISO date the channel was found. */
+  found?: string;
+}
+
 export interface Niche {
   slug: string;
   title: string;
@@ -56,6 +71,8 @@ export interface Niche {
   sources: Source[];
   /** Template slugs. */
   relatedTemplates: string[];
+  /** Breakout channels from the Radar, biggest first. Empty for research-only records. */
+  channels: RadarChannel[];
   /** Position on the radar sort ("editor's order"); lower comes first. */
   order: number;
 }

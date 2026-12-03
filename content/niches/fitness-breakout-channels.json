@@ -1,0 +1,177 @@
+{
+  "title": "Fitness: Breakout Channels",
+  "category": "fitness",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "6 new Fitness channels pulling around 488K monthly views within months of launch. Updated weekly.",
+  "intro": "These Fitness channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 6 Fitness channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/fitness-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "Riku on YouTube",
+      "url": "https://www.youtube.com/channel/UCTq9u3hMcqOEohlxLRC0FAQ",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "arata on YouTube",
+      "url": "https://www.youtube.com/@arata.training",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Kaizo on YouTube",
+      "url": "https://www.youtube.com/@kaizotraining",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Titan Coach on YouTube",
+      "url": "https://www.youtube.com/@TitanCoachOfficial",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Ink Gains on YouTube",
+      "url": "https://www.youtube.com/@InkGains",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 488K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, Riku, gets about 1.5M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "6 new channels in Fitness reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 6K subscribers, 19 videos, a first video about 2 months old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“Reemplacé las dominadas por estos 3 ejercicios de FORZUDO”: the most-viewed video on Riku.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“Do This for 20 Seconds to Get Stronger Than Big Guys”: the most-viewed video on arata.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“How I Forced My Stomach To Be Flat”: the most-viewed video on Kaizo.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“What 1 Year of Training Actually Does to Your Body”: the most-viewed video on Titan Coach.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“How To Force Your Traps To Grow”: the most-viewed video on Ink Gains.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "Riku",
+      "url": "https://www.youtube.com/channel/UCTq9u3hMcqOEohlxLRC0FAQ",
+      "subs": 14300,
+      "monthlyViews": 1515000,
+      "medianViews": 4800,
+      "videos": 23,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "Reemplacé las dominadas por estos 3 ejercicios de FORZUDO",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "arata",
+      "url": "https://www.youtube.com/@arata.training",
+      "subs": 5290,
+      "monthlyViews": 835197,
+      "medianViews": 1200,
+      "videos": 15,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "Do This for 20 Seconds to Get Stronger Than Big Guys",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Kaizo",
+      "url": "https://www.youtube.com/@kaizotraining",
+      "subs": 7400,
+      "monthlyViews": 577938,
+      "medianViews": 32500,
+      "videos": 14,
+      "oldestVideo": "2026-09-15",
+      "topVideo": "How I Forced My Stomach To Be Flat",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Titan Coach",
+      "url": "https://www.youtube.com/@TitanCoachOfficial",
+      "subs": 3160,
+      "monthlyViews": 397700,
+      "medianViews": 5600,
+      "videos": 72,
+      "oldestVideo": "2026-08-25",
+      "topVideo": "What 1 Year of Training Actually Does to Your Body",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ink Gains",
+      "url": "https://www.youtube.com/@InkGains",
+      "subs": 3160,
+      "monthlyViews": 308900,
+      "medianViews": 2800,
+      "videos": 59,
+      "oldestVideo": "2026-09-19",
+      "topVideo": "How To Force Your Traps To Grow",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mr. Well",
+      "url": "https://www.youtube.com/@Askmrwell",
+      "subs": 20000,
+      "monthlyViews": 229200,
+      "medianViews": 31000,
+      "videos": 8,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "What 20 Push-Ups a Day Does to Your Body",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 12
+}

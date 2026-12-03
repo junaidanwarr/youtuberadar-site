@@ -1,0 +1,847 @@
+{
+  "title": "Education: Breakout Channels",
+  "category": "education",
+  "status": "published",
+  "researchDate": "2026-11-26",
+  "summary": "67 new Education channels pulling around 418K monthly views within months of launch. Updated weekly.",
+  "intro": "These Education channels are only a few months old and already get large view counts. Each was found by the Utube Radar team and re-checked on 2026-11-26. Study what they make, then pick a Claude editing template to make your own version.",
+  "sources": [
+    {
+      "label": "Utube Radar channel scan: 67 Education channels, re-checked 2026-11-26. Every channel is listed with a link in the table on this page.",
+      "url": "https://utuberadar.com/niches/education-breakout-channels/#channels",
+      "checked": "2026-11-26"
+    },
+    {
+      "label": "ジオマニア【3D地理雑学】 on YouTube",
+      "url": "https://www.youtube.com/@ジオマニア",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Latos Charts on YouTube",
+      "url": "https://www.youtube.com/@terra-videos",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "nobodycareswhatiswrittenhere on YouTube",
+      "url": "https://www.youtube.com/@nobodycareswhatiswrittenhere",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "チリノナゾ on YouTube",
+      "url": "https://www.youtube.com/@チリノナゾ",
+      "checked": "2026-11-20"
+    },
+    {
+      "label": "Alishia Sharp on YouTube",
+      "url": "https://www.youtube.com/@AlishiaSharp-n4u",
+      "checked": "2026-11-20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market overview",
+      "statements": [
+        {
+          "text": "The median channel here gets about 418K views a month (monthly views are approximate).",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "The biggest, ジオマニア【3D地理雑学】, gets about 2.8M views a month.",
+          "evidence": "estimate",
+          "source": 1
+        },
+        {
+          "text": "67 new channels in Education reached this level within months of launching, which shows what viewers in this category are watching right now.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition assessment",
+      "statements": [
+        {
+          "text": "A typical channel on this list has 3K subscribers, 24 videos, a first video about 1 month old.",
+          "evidence": "estimate",
+          "source": 0
+        },
+        {
+          "text": "New channels are still breaking through in this category, so it is not closed to newcomers. That is not a guarantee that a new channel will grow.",
+          "evidence": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "title": "Breakout video examples",
+      "statements": [
+        {
+          "text": "“【地理】なぜ北米と南米は陸続きなのに、車で行けない？道路が途切れる理由”: the most-viewed video on ジオマニア【3D地理雑学】.",
+          "evidence": "verified",
+          "source": 1
+        },
+        {
+          "text": "“JERUSALEM - 3D Timelapse”: the most-viewed video on Latos Charts.",
+          "evidence": "verified",
+          "source": 2
+        },
+        {
+          "text": "“3D Timelapse – Buenos Aires (1536–2026) (NO AI IMAGES)”: the most-viewed video on nobodycareswhatiswrittenhere.",
+          "evidence": "verified",
+          "source": 3
+        },
+        {
+          "text": "“なぜ電気も水も本土に頼らない島がある？自給自足で暮らせる日本の離島7選”: the most-viewed video on チリノナゾ.",
+          "evidence": "verified",
+          "source": 4
+        },
+        {
+          "text": "“愛知の尾張と三河は、ほとんどの日本人が存在すら知らない何かを隠している”: the most-viewed video on Alishia Sharp.",
+          "evidence": "verified",
+          "source": 5
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "ジオマニア【3D地理雑学】",
+      "url": "https://www.youtube.com/@ジオマニア",
+      "subs": 1810,
+      "monthlyViews": 2793644,
+      "medianViews": 305500,
+      "videos": 6,
+      "oldestVideo": "2026-10-25",
+      "topVideo": "【地理】なぜ北米と南米は陸続きなのに、車で行けない？道路が途切れる理由",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Latos Charts",
+      "url": "https://www.youtube.com/@terra-videos",
+      "subs": 120000,
+      "monthlyViews": 1448279,
+      "medianViews": 328500,
+      "videos": 30,
+      "oldestVideo": "2026-08-15",
+      "topVideo": "JERUSALEM - 3D Timelapse",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "nobodycareswhatiswrittenhere",
+      "url": "https://www.youtube.com/@nobodycareswhatiswrittenhere",
+      "subs": 3440,
+      "monthlyViews": 1309784,
+      "medianViews": 6850,
+      "videos": 36,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "3D Timelapse – Buenos Aires (1536–2026) (NO AI IMAGES)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "チリノナゾ",
+      "url": "https://www.youtube.com/@チリノナゾ",
+      "subs": 2410,
+      "monthlyViews": 1256116,
+      "medianViews": 92000,
+      "videos": 8,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "なぜ電気も水も本土に頼らない島がある？自給自足で暮らせる日本の離島7選",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Alishia Sharp",
+      "url": "https://www.youtube.com/@AlishiaSharp-n4u",
+      "subs": 5080,
+      "monthlyViews": 1252070,
+      "medianViews": 88000,
+      "videos": 9,
+      "oldestVideo": "2026-10-28",
+      "topVideo": "愛知の尾張と三河は、ほとんどの日本人が存在すら知らない何かを隠している",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Dylan Sinclair",
+      "url": "https://www.youtube.com/@dylan-sinclair-canada",
+      "subs": 7220,
+      "monthlyViews": 1201000,
+      "medianViews": 258,
+      "videos": 26,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "The Ottawa River Is Not What You Think",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Echoes of History",
+      "url": "https://www.youtube.com/@TarihinYankilariOfficial",
+      "subs": 4410,
+      "monthlyViews": 1105000,
+      "medianViews": 29500,
+      "videos": 18,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "İstanbul: 250.000 Yıl 17 Dakikada | 3D Timelapse (Taş Devri–2026)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tesoros del Subsuelo",
+      "url": "https://www.youtube.com/@TesorosdelSubsuelo",
+      "subs": 10000,
+      "monthlyViews": 989190,
+      "medianViews": 30500,
+      "videos": 34,
+      "oldestVideo": "2026-09-16",
+      "topVideo": "El Mayor Campo De Petróleo Jamás Descubierto En Colombia",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "PsychDoodle",
+      "url": "https://www.youtube.com/@PsychDoodleTV",
+      "subs": 14400,
+      "monthlyViews": 954913,
+      "medianViews": 12500,
+      "videos": 16,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Psychology of Verbal Intelligence: How To Articulate Your Thoughts Intelligently",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Mapnificent",
+      "url": "https://www.youtube.com/@Mapnificents_stories",
+      "subs": 5690,
+      "monthlyViews": 915695,
+      "medianViews": 173000,
+      "videos": 11,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "SAN FRANCISCO - 3D TIMELAPSE",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Vue de dessus",
+      "url": "https://www.youtube.com/@ORVANI-d7l",
+      "subs": 5720,
+      "monthlyViews": 912506,
+      "medianViews": 78000,
+      "videos": 12,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "Pourquoi l'Indonésie est l'endroit le plus meurtrier de la Terre ?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Wakanda",
+      "url": "https://www.youtube.com/@nescands",
+      "subs": 4830,
+      "monthlyViews": 901000,
+      "medianViews": 7450,
+      "videos": 32,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "Canada Is Building Its Own Fighter Jets And Lockheed Martin Isn t Invited",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Panic Maps",
+      "url": "https://www.youtube.com/@PanicMaps",
+      "subs": 3460,
+      "monthlyViews": 868235,
+      "medianViews": 41500,
+      "videos": 14,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "If a Line Touches Your Country, It's Deleted. Only 1 Survives",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "El Mapa Dice",
+      "url": "https://www.youtube.com/@elmapadice",
+      "subs": 1820,
+      "monthlyViews": 837965,
+      "medianViews": 5500,
+      "videos": 35,
+      "oldestVideo": "2026-09-11",
+      "topVideo": "The Countries That ENVY MEXICO in the World and the One That Copies It Most (one gave us a World ...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Curiosito",
+      "url": "https://www.youtube.com/@CuriositoO",
+      "subs": 4130,
+      "monthlyViews": 814900,
+      "medianViews": 11500,
+      "videos": 16,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "¿Por qué Argentina dejó de ser potencia? La historia real",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Rundown Stories",
+      "url": "https://www.youtube.com/@RundownStories9",
+      "subs": 2800,
+      "monthlyViews": 798362,
+      "medianViews": 63500,
+      "videos": 10,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "Godavari Water for Andhra, Telangana and Tamil Nadu? | River Interlinking Explained",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Deutsche Territorien",
+      "url": "https://www.youtube.com/@khuongnguyenxuan1801",
+      "subs": 1910,
+      "monthlyViews": 765000,
+      "medianViews": 2800,
+      "videos": 41,
+      "oldestVideo": "2026-10-12",
+      "topVideo": "The south of Rhineland-Palatinate hides something most Germans never notice",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Yorp",
+      "url": "https://www.youtube.com/@Yorpcat",
+      "subs": 13000,
+      "monthlyViews": 758358,
+      "medianViews": 47000,
+      "videos": 37,
+      "oldestVideo": "2026-08-19",
+      "topVideo": "Every Legendary Sword in Mythology Explained in 25 Minutes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "africaregions",
+      "url": "https://www.youtube.com/@africaregions",
+      "subs": 15600,
+      "monthlyViews": 731841,
+      "medianViews": 45500,
+      "videos": 12,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "The Kalahari Is Hiding Something Most South Africans Never Notice",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "世界の謎地図",
+      "url": "https://www.youtube.com/@世界の謎地図",
+      "subs": 1740,
+      "monthlyViews": 722856,
+      "medianViews": 164500,
+      "videos": 4,
+      "oldestVideo": "2026-10-31",
+      "topVideo": "【絶対行くな】世界の立入禁止エリア10選。入ったら二度と戻れない...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Finding California",
+      "url": "https://www.youtube.com/@findingcalifornia1",
+      "subs": 2840,
+      "monthlyViews": 643050,
+      "medianViews": 33000,
+      "videos": 13,
+      "oldestVideo": "2026-10-15",
+      "topVideo": "12 Legendary Small-Town California Restaurants Locals Drive Hours For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "British Columbia Backstory",
+      "url": "https://www.youtube.com/@BritishColumbiaBackstory",
+      "subs": 2920,
+      "monthlyViews": 587000,
+      "medianViews": 7800,
+      "videos": 25,
+      "oldestVideo": "2026-09-26",
+      "topVideo": "British Columbia Megaprojects That Are Going To Transform the Province",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Simple Mind Plict",
+      "url": "https://www.youtube.com/@SimpleMindPlict",
+      "subs": 9310,
+      "monthlyViews": 545476,
+      "medianViews": 598,
+      "videos": 30,
+      "oldestVideo": "2026-10-05",
+      "topVideo": "Your Time is Running Out (How to Stop Wasting Your Life)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "TimeLoop",
+      "url": "https://www.youtube.com/@TimeLoopStory",
+      "subs": 1610,
+      "monthlyViews": 527158,
+      "medianViews": 83000,
+      "videos": 8,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "MÁLAGA, Spain - 2,700 Years in 9 Minutes | 3D Timelapse",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "その土地には理由がある | 地理解説",
+      "url": "https://www.youtube.com/@sonotochi",
+      "subs": 29700,
+      "monthlyViews": 515551,
+      "medianViews": 138000,
+      "videos": 28,
+      "oldestVideo": "2026-10-23",
+      "topVideo": "アメリカ中部の広大なエリアに誰も住んでいない理由",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hidden New England",
+      "url": "https://www.youtube.com/@HiddenNewEngland",
+      "subs": 2190,
+      "monthlyViews": 508000,
+      "medianViews": 10500,
+      "videos": 24,
+      "oldestVideo": "2026-10-11",
+      "topVideo": "10 Legendary Small-Town New England Eateries Worth Driving Hours For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "土地の理由",
+      "url": "https://www.youtube.com/@tochinoriyuu",
+      "subs": 2060,
+      "monthlyViews": 497554,
+      "medianViews": 3550,
+      "videos": 32,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "Why Japan Built Hokkaido's 2nd City in a Landlocked Basin",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "africansulregion",
+      "url": "https://www.youtube.com/@africansulregion",
+      "subs": 2970,
+      "monthlyViews": 476354,
+      "medianViews": 34000,
+      "videos": 7,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "The Wild Coast Is Hiding Something Most South Africans Never Notice",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Graham Bennett",
+      "url": "https://www.youtube.com/@GrahamBennett-u1g",
+      "subs": 5910,
+      "monthlyViews": 473000,
+      "medianViews": 7150,
+      "videos": 20,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Melbourne, Victoria Is Hiding Something Nobody Talks About",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ChronoCity",
+      "url": "https://www.youtube.com/@ChronoCity",
+      "subs": 3340,
+      "monthlyViews": 463983,
+      "medianViews": 65500,
+      "videos": 14,
+      "oldestVideo": "2026-10-08",
+      "topVideo": "LAS VEGAS - 3D Timelapse",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Geografía Desde Arriba",
+      "url": "https://www.youtube.com/@GeografiaDesdeArriba",
+      "subs": 1750,
+      "monthlyViews": 454892,
+      "medianViews": 71500,
+      "videos": 8,
+      "oldestVideo": "2026-10-16",
+      "topVideo": "¿Por qué la MITAD de los PUEBLOS de España están en GALICIA?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "North Carolina Living",
+      "url": "https://www.youtube.com/@NorthCarolina_Living",
+      "subs": 5120,
+      "monthlyViews": 426000,
+      "medianViews": 9300,
+      "videos": 34,
+      "oldestVideo": "2026-07-28",
+      "topVideo": "EMPTY NORTH CAROLINA — Homes Cost $73,000 But Nobody Wants Them",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Glooboo",
+      "url": "https://www.youtube.com/@GlooboMaps",
+      "subs": 7160,
+      "monthlyViews": 421129,
+      "medianViews": 11000,
+      "videos": 25,
+      "oldestVideo": "2026-10-27",
+      "topVideo": "Who Really LOVES and HATES Singapore? 🇸🇬 (2026 Map)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "地球の記憶",
+      "url": "https://www.youtube.com/@地球の記憶-s5c",
+      "subs": 36100,
+      "monthlyViews": 417574,
+      "medianViews": 58500,
+      "videos": 44,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "なぜ私たちはアマゾンの奥地を本当に探検できないのか？",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ryan Geography",
+      "url": "https://www.youtube.com/@ryangeographyyt",
+      "subs": 2690,
+      "monthlyViews": 391000,
+      "medianViews": 2700,
+      "videos": 18,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "Central Texas Is Hiding Something Most Americans Never Notice",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Odd Atlas Files",
+      "url": "https://www.youtube.com/@OddAtlasFiles",
+      "subs": 8440,
+      "monthlyViews": 378322,
+      "medianViews": 7850,
+      "videos": 30,
+      "oldestVideo": "2026-07-29",
+      "topVideo": "Michigan's Upper Peninsula Is More Dangerous Than You Think...",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lost With Steve Europe",
+      "url": "https://www.youtube.com/@lostwithsteveeurope",
+      "subs": 2890,
+      "monthlyViews": 378000,
+      "medianViews": 7400,
+      "videos": 45,
+      "oldestVideo": "2026-08-24",
+      "topVideo": "Why Britain Is Sitting On The Most Valuable Land In Human History",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "The Legends WGU",
+      "url": "https://www.youtube.com/@LegendsWeGrewUpWith-h7u",
+      "subs": 1940,
+      "monthlyViews": 373000,
+      "medianViews": 9900,
+      "videos": 28,
+      "oldestVideo": "2026-10-21",
+      "topVideo": "Sidney Poitier Won the Oscar. Then Came Mississippi",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Alabama Untold",
+      "url": "https://www.youtube.com/@AlabamaUntoldEn",
+      "subs": 3410,
+      "monthlyViews": 363000,
+      "medianViews": 7000,
+      "videos": 39,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "10 Alabama Towns Where Locals Warn You: “Don’t Even stop for Gas\"",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Psycho Forge",
+      "url": "https://www.youtube.com/@PsychoForgeTV",
+      "subs": 1790,
+      "monthlyViews": 347543,
+      "medianViews": 2700,
+      "videos": 23,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "Psychology of Articulation: Turn Your Thoughts Into Clear Words",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Contour Atlas",
+      "url": "https://www.youtube.com/@contouratlas",
+      "subs": 1540,
+      "monthlyViews": 347150,
+      "medianViews": 913,
+      "videos": 13,
+      "oldestVideo": "2026-09-29",
+      "topVideo": "We Drained the Chesapeake Bay. Here's What Was Hidden at the Bottom.",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Urbavision",
+      "url": "https://www.youtube.com/@Urbavision",
+      "subs": 3940,
+      "monthlyViews": 346792,
+      "medianViews": 25000,
+      "videos": 21,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "São Paulo: 500 Years in 7 Minutes | 3D Timelapse (1500–2026)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "시간도시",
+      "url": "https://www.youtube.com/@시간도시",
+      "subs": 1830,
+      "monthlyViews": 346315,
+      "medianViews": 2100,
+      "videos": 21,
+      "oldestVideo": "2026-10-26",
+      "topVideo": "대구 4,700년 3D 타임랩스 | 금호강가 불자리에서 경상감영, 낙동강 방어선, 오늘의 대구까지",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "DataShark",
+      "url": "https://www.youtube.com/@datasharkyt",
+      "subs": 19100,
+      "monthlyViews": 327614,
+      "medianViews": 5600,
+      "videos": 33,
+      "oldestVideo": "2026-10-01",
+      "topVideo": "How Tokyo Became a Megalopolis - 3D Timelapse",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "minerales ocultos",
+      "url": "https://www.youtube.com/@HoaPham-xy7xe",
+      "subs": 6720,
+      "monthlyViews": 327092,
+      "medianViews": 55000,
+      "videos": 23,
+      "oldestVideo": "2026-10-14",
+      "topVideo": "The Largest Oil Field Ever Discovered in Cuba",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Судьбы наций | Анимация",
+      "url": "https://www.youtube.com/@СудьбынацийАнимация",
+      "subs": 3460,
+      "monthlyViews": 314674,
+      "medianViews": 45000,
+      "videos": 15,
+      "oldestVideo": "2026-10-13",
+      "topVideo": "Почему Швейцария богатая, хотя должна быть бедной?",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Psych Loop",
+      "url": "https://www.youtube.com/@PsychLoopTV",
+      "subs": 5590,
+      "monthlyViews": 313524,
+      "medianViews": 5450,
+      "videos": 18,
+      "oldestVideo": "2026-11-02",
+      "topVideo": "Psychology of Life (And How To Spend It Wisely)",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "ぶちゆっくり広島散歩",
+      "url": "https://www.youtube.com/@広島ゆっくり旅",
+      "subs": 1220,
+      "monthlyViews": 303221,
+      "medianViews": 17500,
+      "videos": 24,
+      "oldestVideo": "2026-09-01",
+      "topVideo": "【衝撃】広島県はなぜここまで強い？全国トップクラスの実力を持つ理由【ゆっくり解説】",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Lost With Steve",
+      "url": "https://www.youtube.com/@Lostwithsteve",
+      "subs": 4390,
+      "monthlyViews": 302078,
+      "medianViews": 3700,
+      "videos": 59,
+      "oldestVideo": "2026-07-27",
+      "topVideo": "Why Kansas Is Sitting On The Most Valuable Land In Human History",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Golden State Uncovered",
+      "url": "https://www.youtube.com/@goldenstateuncovered",
+      "subs": 1200,
+      "monthlyViews": 287158,
+      "medianViews": 3800,
+      "videos": 19,
+      "oldestVideo": "2026-10-17",
+      "topVideo": "12 Legendary Northern California Eateries Worth Driving Hours For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Oregon Reality",
+      "url": "https://www.youtube.com/@OregonReality",
+      "subs": 2370,
+      "monthlyViews": 278194,
+      "medianViews": 23500,
+      "videos": 10,
+      "oldestVideo": "2026-10-20",
+      "topVideo": "12 Oregon Towns Everyone is suddenly leaving The Exodus No one saw coming!",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "地理を解く",
+      "url": "https://www.youtube.com/@地理を解く",
+      "subs": 4780,
+      "monthlyViews": 275751,
+      "medianViews": 34500,
+      "videos": 36,
+      "oldestVideo": "2026-09-29",
+      "topVideo": "なぜこんな離島に数千人も暮らせる？日本の巨大集落がある離島7選",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Finding NJ",
+      "url": "https://www.youtube.com/@findingnewjersey1",
+      "subs": 2380,
+      "monthlyViews": 273742,
+      "medianViews": 25000,
+      "videos": 17,
+      "oldestVideo": "2026-10-09",
+      "topVideo": "12 Most HATED Towns in New Jersey — #2 Will Genuinely Shock You",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Ohio Off the Map",
+      "url": "https://www.youtube.com/@OhioOfftheMap",
+      "subs": 3910,
+      "monthlyViews": 266393,
+      "medianViews": 10000,
+      "videos": 25,
+      "oldestVideo": "2026-09-20",
+      "topVideo": "17 FORBIDDEN Places in Ohio You're Not Allowed To Visit",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Hidden Washington",
+      "url": "https://www.youtube.com/@HiddenWashington",
+      "subs": 2500,
+      "monthlyViews": 252765,
+      "medianViews": 21000,
+      "videos": 20,
+      "oldestVideo": "2026-09-28",
+      "topVideo": "10 Washington Towns Where Locals Warn You: “Don’t Even stop for Gas\"",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Florida Faded",
+      "url": "https://www.youtube.com/@FloridaFaded",
+      "subs": 2700,
+      "monthlyViews": 239638,
+      "medianViews": 3450,
+      "videos": 24,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "1950s: Miami Beach Before It Changed Forever",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Colorado Revealed",
+      "url": "https://www.youtube.com/@coloradorevealed",
+      "subs": 1030,
+      "monthlyViews": 238000,
+      "medianViews": 6950,
+      "videos": 22,
+      "oldestVideo": "2026-10-07",
+      "topVideo": "10 Places in Colorado the Mob Used to Control",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Beneath the Islands",
+      "url": "https://www.youtube.com/@BeneaththeIslands",
+      "subs": 4400,
+      "monthlyViews": 232156,
+      "videos": 41,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "Barbados Is Hiding Something Nobody Talks About",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Greenmark Geo",
+      "url": "https://www.youtube.com/@GreenmarkGeography",
+      "subs": 10400,
+      "monthlyViews": 228837,
+      "medianViews": 20000,
+      "videos": 25,
+      "oldestVideo": "2026-10-04",
+      "topVideo": "Why California Can’t Fix the 91",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Beyond the Islands",
+      "url": "https://www.youtube.com/@BeyondtheIslands2026",
+      "subs": 2280,
+      "monthlyViews": 228586,
+      "medianViews": 8500,
+      "videos": 13,
+      "oldestVideo": "2026-10-30",
+      "topVideo": "The Sierra Madre Is Hiding Something Most Filipinos Don't Know Exists",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Karakulya Explains Reality",
+      "url": "https://www.youtube.com/@KarakulyaExplainsReality",
+      "subs": 1350,
+      "monthlyViews": 227782,
+      "medianViews": 50000,
+      "videos": 6,
+      "oldestVideo": "2026-10-19",
+      "topVideo": "Every DIMENSION Explained in 11 Minutes",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Canada Rebuilt",
+      "url": "https://www.youtube.com/@CanadaRebuilt",
+      "subs": 2950,
+      "monthlyViews": 226481,
+      "medianViews": 8250,
+      "videos": 44,
+      "oldestVideo": "2026-09-29",
+      "topVideo": "Canada’s 30 MEGAPROJECTS to END America’s GRIP",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Signal & Nonsense",
+      "url": "https://www.youtube.com/@SignalNonsense",
+      "subs": 5870,
+      "monthlyViews": 218563,
+      "medianViews": 9600,
+      "videos": 44,
+      "oldestVideo": "2026-10-10",
+      "topVideo": "The World If Countries Were Sized By McDonald's Locations🍔",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Tennessee Insider",
+      "url": "https://www.youtube.com/@TennesseeInsiderguide",
+      "subs": 1550,
+      "monthlyViews": 212269,
+      "medianViews": 2200,
+      "videos": 32,
+      "oldestVideo": "2026-09-07",
+      "topVideo": "13 Legendary Small Town Tennessee Eateries Worth Driving Hours For",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "GeoCurioso",
+      "url": "https://www.youtube.com/@FactsdelMundo",
+      "subs": 10700,
+      "monthlyViews": 211988,
+      "medianViews": 21000,
+      "videos": 47,
+      "oldestVideo": "2026-10-06",
+      "topVideo": "Who LOVES and HATES Mexico 🇲🇽 2026",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "history monitored",
+      "url": "https://www.youtube.com/@historymonitored",
+      "subs": 4330,
+      "monthlyViews": 208000,
+      "medianViews": 750,
+      "videos": 39,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "Beneath Malaysia Lies a Lost World Older Than the Pyramids",
+      "found": "2026-11-20"
+    },
+    {
+      "name": "Northern Grounds",
+      "url": "https://www.youtube.com/@NorthernGrounds",
+      "subs": 1130,
+      "monthlyViews": 204274,
+      "medianViews": 1200,
+      "videos": 34,
+      "oldestVideo": "2026-09-17",
+      "topVideo": "We Drained Lake Superior. Here’s What Was Hidden at the Bottom.",
+      "found": "2026-11-20"
+    }
+  ],
+  "order": 7
+}
